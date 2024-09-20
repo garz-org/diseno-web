@@ -20,10 +20,15 @@
     font-weight: 600;
 }
 
+.normal-text{
+    font-size: small;
+}
+
 .section-title{
-    color: black;
+    color: #000000;
     font-size: notmal;
     font-weight: 600;   
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.226);
 }
 
 a,
@@ -71,7 +76,6 @@ main {
     display: flex;
     justify-content: space-around;
     flex-direction: row;
-    align-items: center;
     flex-grow: 3;
     margin: 1vw;
     padding: 1vw;
@@ -112,21 +116,25 @@ header nav {
 .right-sidebar {
     display: flex;
     flex-direction: column;
-    flex-wrap: nowrap;
     border-radius: 2vw;
     min-width: 20vw;
-    min-height: 100%;
-    padding: 0%;
+    min-height: 80vh;
+    max-height: fit-content;
     margin: 1vw;
 }
 
 .left-sidebar{
+    position:sticky;
+    left: 0;
+    top: 4rem;
     box-shadow: 2px -2px 2px -1px rgba(0, 0, 0, 0.2);
 }
 
 .right-sidebar{
     box-shadow: -2px 2px 2px 1px rgba(0, 0, 0, 0.2);
-
+    position:sticky;
+    right: 0;
+    top: 4rem;
 }
 
 .messages {
@@ -151,7 +159,7 @@ header nav {
 }
 .post{
     box-shadow: -2px 2px 2px 1px rgba(0, 0, 0, 0.2);
-    background-color: white;
+    background-color: #f6f6f6;
     margin: 10px;
     border-radius: 2rem;
 }
@@ -172,11 +180,14 @@ header nav {
 .actions svg{
     margin: 0 0.2rem;
 }
+.actions svg:hover{
+    fill:rgba(0, 0, 0, 0.2);;
+}
+
 
 .post-caption{
     text-align: left;
     padding: 0px 1rem 1rem 1.5rem;
-    font-size: small;
 }
 
 .post-media{
@@ -188,6 +199,12 @@ header nav {
     margin: .5rem;
     display: flex;
     align-items: center;
+    justify-content: left;
+    text-overflow: clip;
+}
+
+.user:hover{
+    background-color: #00000014;
 }
 
 .pfp {
@@ -223,5 +240,5 @@ footer {
     justify-content: space-between;
     background-color: #CF6839;
     color: #f8f4e3;
-    padding: 1vw;
+    padding: 1rem;
 }
