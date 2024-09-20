@@ -16,12 +16,8 @@ a:visited {
     text-decoration: none;
 }
 
-a:hover {
-    color: #539987;
-}
-
 .searchbar{
-    width: max-content;
+    width: 16rem;
     display: flex;
     align-items: center;
     padding: 0.5rem 0.9rem;
@@ -65,15 +61,23 @@ main {
 }
 
 header {
+
+    background-color: #CF6839;
+    padding: 5px;
+}
+
+nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #CF6839;
-    padding: 1vw;
 }
 
-#logo {
-    width: 6vw;
+#logo{
+    height: 45px;
+}
+
+.nav-pfp {
+    width: 40px;
 }
 
 header nav {
