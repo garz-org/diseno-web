@@ -9,6 +9,17 @@
     src: url(../fonts/Poppins-Regular.ttf);
 }
 
+.text-muted{
+    color: grey;
+    font-size: x-small;
+}
+
+.text-bold{
+    color: black;
+    font-size: x-small;
+    font-weight: 600;
+}
+
 a,
 a:active,
 a:visited {
@@ -61,7 +72,6 @@ main {
 }
 
 header {
-
     background-color: #CF6839;
     padding: 5px;
 }
@@ -110,32 +120,43 @@ header nav {
     margin: 1vw;
     border: 2px solid #CF6839;
 }
-
-.post {
-    margin: 2vw;
-    border-radius: 2vw;
-    padding: 1rem;
-    border: solid 2px white;
-
+.post{
+    background-color: white;
+    margin: 10px;
+    border-radius: 2rem;
 }
 
-.photo-container {
-    border-color: #539987;
-    border-radius: 2vw;
-    border: solid 2px white;
-
+.post-header, .post-header div{
+    margin: 10px 14px 4px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
-.photo {
-    width: 40vw;
-    border-radius: 2vw;
+.post p{
+    margin: 2px;
 }
 
-.actions {
-display: flex;
- justify-content: space-evenly;
+.actions{
+    margin: 4px 14px;
+    display: flex;
+    justify-content: flex-start;
 }
 
+.actions svg{
+    margin: 0 2px;
+}
+
+.post-caption{
+    text-align: left;
+    padding: 0px 10px 10px 18px;
+    font-size: x-small;
+}
+
+.post-media{
+    width: 90%;
+    border-radius: .5rem;
+}
 
 .user-info {
     margin: 1vw;
@@ -145,7 +166,7 @@ display: flex;
 
 .pfp {
     border-radius: 50%;
-    width: 4vw;
+    width: 30px;
 }
 
 .trending {
