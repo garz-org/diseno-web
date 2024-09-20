@@ -7,7 +7,7 @@
     border-radius: 15px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     padding: 20px;
-    max-width: 800px;
+    max-width: 900px;
     margin: 20px auto;
 }
 
@@ -18,8 +18,8 @@
     margin-top: 20px;
 }
 
-.drop-area {
-    width: 300px;
+.file-area {
+    width: 500px;
     height: 300px;
     border: 2px dashed #9e98b3;
     border-radius: 10px;
@@ -88,4 +88,9 @@
 
 .caption-location .post-button {
     margin-top: 10px;
+}
+
+.post-button{
+    font-family: "Poppins";
+    background-color: #CF6839;
 }

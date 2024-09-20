@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="GARZ">
     <link rel="stylesheet" href="../css/home-navbar.css">
-    <link rel="stylesheet" href="create-post.html">
+    <link rel="stylesheet" href="../css/create-post.css">
     <link rel="icon" href="../images/examples/pfp.pnglogo.jpg">
     <title>PinEat - Crear</title>
 </head>
@@ -44,27 +44,33 @@
     </header>
 
     <div class="post-container">
-        <div class="upload-section">
-            <div class="drop-area">
-                <h3>Arrastra y suelta tu imagen</h3>
-                <span>o</span>
-                <button>Selecciona tu imagen</button>
-                <input type="file" id="input-file" hidden>
+        <forms method="POST">
+            <div class="file-area">
+                <div class="upload-section">
+                    <input type="file" id="input-file" name="image" aria-label="Subir imagen" required>
+                </div>
             </div>
-        </div>
 
-        <div class="caption-location">
-            <label for="caption">Descripción</label>
-            <input type="text" id="caption" >
 
-            <label for="location">Ubicación</label>
-            <input type="text" id="location" >
+            <div class="caption-location">
+                <label for="caption">Descripción</label>
+                <input type="text" id="caption" name="caption" placeholder="Añadir una descripción" required>
 
-            <button class="post-button" id="post-btn">Publicar</button>
-        </div>
+                <label for="location">Ubicación</label>
+                <input type="text" id="location" name="location" placeholder="Añadir ubicación" required>
+            </div>
+
+            <div class="submit-section">
+                <button type="submit" class="post-button" id="post-btn">Publicar</button>
+            </div>
+            </form>
     </div>
-    
-    <script src="../js/create-post.js"></script>
+
+    <footer>
+        <p>Derechos Reservados PinEat</p>
+        <p>Sobre Nosotros</p>
+    </footer>
+
 </body>
 
 </html>

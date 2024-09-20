@@ -180,10 +180,9 @@ header nav {
 .actions svg{
     margin: 0 0.2rem;
 }
-.actions svg:hover{
+svg:hover{
     fill:rgba(0, 0, 0, 0.2);;
 }
-
 
 .post-caption{
     text-align: left;
