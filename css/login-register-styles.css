@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #CF6839;
+    margin-top: 0%;
+    margin-bottom: 0%;
+}
+
+h2 {
+    margin-top: 0%;
+    color: #f8f4e3;
+}
+
+a,
+a:active,
+a:visited {
+    color: #f8f4e3;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #539987;
+}
+
+body {
+    text-align: center;
+    background-color: #f8f4e3;
+    font-family: "Poppins";
+}
+
+.orange-container {
+    padding-top: 4vw;
+    background-color: #CF6839;
+    border-radius: 4vw;
+    color: #f8f4e3;
+    flex-direction: column;
+    width: 50vw;
+}
+
+.welcome-to-pineat {
+    margin-top: 8%;
+    width: 40%;
+    flex-direction: column;
+    width: 60vw;
+}
+
+#logo-login {
+    width: 80%;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    margin: 1vw;
+    min-height: 60vw;
+}
+
+#login-input-email,
+#login-input-password,
+#register-input-username,
+#register-input-email,
+#register-input-password,
+#register-confirm-password {
+    border-radius: 2vw;
+    margin: 1vw;
+    padding: 1vw 2vw;
+    border: none;
+    background-color: #f8f4e3;
+}
+
+#login-btn-enter,
+#register-btn-enter {
+    border-radius: 2vw;
+    margin: 1vw;
+    padding: 1vw 2vw;
+    border: none;
+    background-color: #f8f4e3;
+    color: #CF6839;
+    font-family: "Poppins";
+}
+
+#login-btn-enter:hover,
+#register-btn-enter:hover {
+    background-color: #539987;
+    color: #f8f4e3;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #CF6839;
+    color: #f8f4e3;
+    padding: 1vw;
+}
