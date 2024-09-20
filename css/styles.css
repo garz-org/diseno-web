@@ -11,13 +11,19 @@
 
 .text-muted{
     color: grey;
-    font-size: x-small;
+    font-size: small;
 }
 
 .text-bold{
     color: black;
-    font-size: x-small;
+    font-size: small;
     font-weight: 600;
+}
+
+.section-title{
+    color: black;
+    font-size: notmal;
+    font-weight: 600;   
 }
 
 a,
@@ -53,7 +59,7 @@ body {
     height: 150vh;
     margin: 0;
     text-align: center;
-    background-color: #e3e3e3;
+    background-color: #f3efef;
 }
 
 h2 {
@@ -90,11 +96,16 @@ nav{
     width: 40px;
 }
 
+header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
 header nav {
     display: flex;
     align-items: center;
     justify-content: space-around;
-    flex: 4;
 }
 
 .left-sidebar,
@@ -107,7 +118,25 @@ header nav {
     min-height: 100%;
     padding: 0%;
     margin: 1vw;
-    border: 2px solid #CF6839;
+}
+
+.left-sidebar{
+    box-shadow: 2px -2px 2px -1px rgba(0, 0, 0, 0.2);
+}
+
+.right-sidebar{
+    box-shadow: -2px 2px 2px 1px rgba(0, 0, 0, 0.2);
+
+}
+
+.messages {
+    box-shadow: -2px 2px 2px 1px rgba(0, 0, 0, 0.2);
+    margin: 1rem;
+    padding: .4rem;
+    border-radius: 1rem;
+}
+.groups{
+    padding: 0.7rem;
 }
 
 .main-content {
@@ -118,39 +147,36 @@ header nav {
     padding: 0%;
     min-height: 100%;
     margin: 1vw;
-    border: 2px solid #CF6839;
+    box-shadow: -2px 2px 2px 1px rgba(0, 0, 0, 0.2);
 }
 .post{
+    box-shadow: -2px 2px 2px 1px rgba(0, 0, 0, 0.2);
     background-color: white;
     margin: 10px;
     border-radius: 2rem;
 }
 
 .post-header, .post-header div{
-    margin: 10px 14px 4px 10px;
+    margin:  0.7rem 0.9rem 0.25rem 0.7rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-.post p{
-    margin: 2px;
-}
-
 .actions{
-    margin: 4px 14px;
+    margin: 0.1rem 1.4rem;
     display: flex;
     justify-content: flex-start;
 }
 
 .actions svg{
-    margin: 0 2px;
+    margin: 0 0.2rem;
 }
 
 .post-caption{
     text-align: left;
-    padding: 0px 10px 10px 18px;
-    font-size: x-small;
+    padding: 0px 1rem 1rem 1.5rem;
+    font-size: small;
 }
 
 .post-media{
@@ -158,8 +184,8 @@ header nav {
     border-radius: .5rem;
 }
 
-.user-info {
-    margin: 1vw;
+.user {
+    margin: .5rem;
     display: flex;
     align-items: center;
 }
@@ -170,26 +196,26 @@ header nav {
 }
 
 .trending {
-    margin: 2vw;
+    margin: 1rem 0.5rem 0 0.5rem;
 }
 
 .trending button {
     margin-bottom: 1vw;
     border-radius: 2vw;
-    border: 2px solid #CF6839;
     padding-top: 1vw;
+    border: none;
+    cursor: pointer;
     padding-bottom: 1vw;
     padding-left: 2vw;
     padding-right: 2vw;
-    background-color: #f8f4e3;
-    color: #CF6839;
+    background-color: #CF6839;
+    color: #f8f4e3;
     font-family: "Poppins";
 
 }
 
 .trending button:hover {
-    background-color: #539987;
-    color: #f8f4e3;
+    opacity: 0.9;
 }
 
 footer {
