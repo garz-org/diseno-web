@@ -33,36 +33,16 @@
     position: relative;
 }
 
-.drop-area img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
-    position: absolute;
-    top: 0;
-    left: 0;
-    object-fit: cover;
-}
-
-.drop-area.dragover {
-    background-color: #e0e0e0;
-    border: 2px solid #e60023;
-}
-
-.drop-area button, .post-button {
+.post-button {
     margin-top: 10px;
     padding: 10px 20px;
-    background-color: var(--color-flame);
     color: white;
     border: none;
     border-radius: 5px;
     cursor: pointer;
-}
+    font-family: "Poppins";
+    background-color: #CF6839;
 
-.uploaded-image {
-    width: auto;
-    max-height: 50vh;
-    border-radius: 10px;
-    margin-top: 10px;
 }
 
 .caption-location {
@@ -88,9 +68,4 @@
 
 .caption-location .post-button {
     margin-top: 10px;
-}
-
-.post-button{
-    font-family: "Poppins";
-    background-color: #CF6839;
 }
