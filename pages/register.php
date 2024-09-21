@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="GARZ">
-    <link rel="stylesheet" href="login-register-styles.css">
+    <link rel="stylesheet" href="../css/login-register-styles.css">
     <link rel="icon" href="photos/logo.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
