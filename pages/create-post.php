@@ -44,7 +44,7 @@
     </header>
 
     <div class="post-container">
-        <forms method="POST">
+        <form action="create-post.php" method="POST">
             <div class="file-area">
                 <div class="upload-section">
                     <input type="file" id="input-file" name="image" aria-label="Subir imagen" required>
