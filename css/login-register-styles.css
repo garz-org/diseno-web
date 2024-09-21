@@ -4,6 +4,11 @@
     padding: 0;
 }
 
+@font-face {
+    font-family: "Poppins";
+    src: url(../fonts/Poppins-Regular.ttf);
+}
+
 h1 {
     color: #CF6839;
     margin-top: 0%;
