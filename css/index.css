@@ -20,7 +20,7 @@ nav{
     background: red; 
     position: sticky;
     top: 0;
-    padding: 1em;
+    padding: 0.5em;
     display: flex;
     justify-content: flex-end;
 }
@@ -28,7 +28,6 @@ nav{
 
 
 .logo{
-    left: 0;
     padding: 0;
     height: 45px;
 }
