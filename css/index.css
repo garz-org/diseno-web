@@ -88,6 +88,24 @@ aside {
     border: none;
     cursor: pointer;
 }
+
+#sidebar .dropdown-btn{
+    width: 100%;
+}
+
+#sidebar  .dropdown-btn  span{
+    text-align: left;
+    flex-grow: 1;
+}
+
+#sidebar svg{
+    fill: var(--black);
+}
+
+#sidebar a:hover, #sidebar .dropdown-btn:hover{
+    background-color: var(--light-gray);
+}
+
 main {
     grid-area: main;
     background: aquamarine;
@@ -96,5 +114,5 @@ main {
 footer {
     background: fuchsia;
     grid-area: footer;
-    padding: 1em;
+    padding: 1em; 
 }
