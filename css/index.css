@@ -56,11 +56,12 @@ aside {
     background: green;
     position: sticky;
     align-self: start;
+    padding: 5px 1em;
+    border-right: 1px solid var(--dark-grey);
 }
 
 #sidebar >ul> li:first-child {
     margin-top: 16px;
-    padding-right: 16px;
     display: flex;
     justify-content: flex-end;
 }
