@@ -1,7 +1,8 @@
-*{
+* {
     margin: 0;
     padding: 0;
     font-family: "Poppins";
+    list-style: none;
 }
 
 @font-face {
@@ -9,21 +10,33 @@
     src: url(../fonts/Poppins-Regular.ttf);
 }
 
-body{
+:root {
+    /* pineat colors*/
+    --flame: #CF6839;
+    --cosmic-latte: #f8f4e3;
+
+    /*boring colors*/
+    --dark-grey: #42434a;
+    --black: #222533;
+    --white: #e6e6ef;
+    --light-gray: #b0b3c1;
+}
+
+body {
     /* GRID LAYOUT CONFIG */
-    display: grid; 
+    display: grid;
     grid-template-columns: 200px 1fr;
     grid-template-rows: auto 1fr auto;
-    grid-template-areas: 
-    "sidebar navbar"
-    "sidebar main"
-    "sidebar footer";
+    grid-template-areas:
+        "sidebar navbar"
+        "sidebar main"
+        "sidebar footer";
     min-height: 100vh;
 }
 
-nav{
+nav {
     grid-area: navbar;
-    background: red; 
+    background: red;
     position: sticky;
     top: 0;
     padding: 0.5em;
@@ -31,12 +44,12 @@ nav{
     justify-content: flex-end;
 }
 
-.logo{
+.logo {
     padding: 0;
     height: 45px;
 }
 
-aside{
+aside {
     height: 100vh;
     top: 0;
     grid-area: sidebar;
@@ -45,12 +58,42 @@ aside{
     align-self: start;
 }
 
-main{
+#sidebar >ul> li:first-child {
+    margin-top: 16px;
+    padding-right: 16px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#sidebar ul li.active a {
+    color: var(--flame);
+    svg {
+        fill: var(--flame);
+    }
+}
+
+#sidebar a, #sidebar .dropdown-btn{
+    border-radius: .5em;
+    padding: .65em;
+    text-decoration: none;
+    color: var(--black);
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+#sidebar .dropdown-btn, #sidebar #toggle-btn{
+    font: inherit;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+main {
     grid-area: main;
     background: aquamarine;
 }
 
-footer{
+footer {
     background: fuchsia;
     grid-area: footer;
     padding: 1em;
