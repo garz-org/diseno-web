@@ -68,6 +68,14 @@ aside {
     justify-content: flex-end;
 }
 
+#sidebar #toggle-btn{
+    border-radius: .5em;
+    padding: .1em;
+    svg{
+        transition: rotate 150ms ease;
+    }
+}
+
 #sidebar ul li.active a {
     color: var(--flame);
 
@@ -109,7 +117,7 @@ aside {
 }
 
 #sidebar a:hover,
-#sidebar .dropdown-btn:hover {
+#sidebar .dropdown-btn:hover,  #sidebar #toggle-btn:hover{
     background-color: var(--light-gray);
 }
 
