@@ -8,7 +8,7 @@ dropdownBtn.addEventListener("click", function () {
     submenu.classList.toggle("show");
     dropdownBtn.classList.toggle("rotate");
 
-    if (sidebar.classList.contains("close")) {
+    if (sidebar.classList.contains("close")) { //si el sidebar esta cerrado abrirlo
         sidebar.classList.toggle("close");
         dropdownBtn.classList.toggle("rotate");
     }
@@ -24,7 +24,7 @@ toggleBtn.addEventListener("click", function () {
     sidebar.classList.toggle("close")
     toggleBtn.classList.toggle("rotate");
 
-    if (submenu.classList.contains("show")) {
+    if (submenu.classList.contains("show")) { //si el submenu esta abierto cerrarlo
         submenu.classList.toggle("show");
     }
 });
