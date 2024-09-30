@@ -14,10 +14,13 @@
     /* pineat colors*/
     --flame: #CF6839;
     --cosmic-latte: #f8f4e3;
+    --zomp: #539987;
+    --charcoal: #373F51;
+    --black-olive: #423E37;
 
     /*boring colors*/
     --dark-grey: #42434a;
-    --black: #222533;
+
     --white: #e6e6ef;
     --light-gray: #b0b3c1;
 }
@@ -99,7 +102,7 @@ aside {
     border-radius: .5em;
     padding: .65em;
     text-decoration: none;
-    color: var(--black);
+    color: var(--black-olive);
     display: flex;
     align-items: center;
     gap: 1.2em;
@@ -129,7 +132,7 @@ aside {
 }
 
 #sidebar svg {
-    fill: var(--black);
+    fill: var(--black-olive);
     flex-shrink: 0;
 
 }
@@ -188,7 +191,7 @@ aside {
     #sidebar {
         position: fixed;
         background-color: var(--cosmic-latte);
-        color: var(--black);
+        color: var(--black-olive);
     }
 }
 
