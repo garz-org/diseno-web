@@ -133,9 +133,13 @@ aside {
     grid-template-rows: 1fr;
 }
 
+.dropdown-btn svg{
+    transition: transform 0.3s ease;
+
+}
+
 .rotate svg:last-child {
     transform: rotate(180deg);
-    transition: transform 0.3s ease;
 }
 
 /* END OF SIDEBAR CLASSES FOR JS*/
