@@ -83,6 +83,16 @@ aside {
     display: flex;
 }
 
+#search-input{
+    font-size: 16px;
+    font-family: "Poppins";
+    color: var(--black-olive);
+    outline: none;
+    border: none;
+    background: transparent;
+}
+
+
 #sidebar {
     transition: 300ms ease-in-out;
 
@@ -93,7 +103,6 @@ aside {
 
 #sidebar ul li.active a {
     color: var(--flame);
-    background-color: var(--charcoal-muted);
     svg {
         fill: var(--flame);
     }
@@ -195,8 +204,6 @@ aside {
         background-color: var(--cosmic-latte-muted);
         color: var(--black-olive);
     }
-
-
 }
 
 main {
