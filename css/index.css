@@ -24,8 +24,19 @@
     /*boring colors*/
     --dark-grey: #42434a;
     --white: #ffffff;
-    --light-gray: #b0b3c1;
+    --light-gray: #a8a8a8;
 }
+
+
+.text-bold {
+    font-weight: 800;
+}
+
+.text-muted {
+    color: var(--light-gray);
+}
+
+
 
 body {
     /* GRID LAYOUT CONFIG */
@@ -214,13 +225,29 @@ main {
     background: var(--white);
 }
 
-.post{
-    background-color: red;
+.feeds {
+        padding: 1em;
+        columns: 3 250px;
+        column-gap: 10px;
+
+}
+
+.post {
+    display: flex;
+    flex-direction: column;
+    border-radius: 1em;
+    padding: 1em;
+    margin-bottom: 1em;
+    background-color: var(--cosmic-latte);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+    /* Prevent stretching */
 }
 
 .post .head {
     display: flex;
     justify-content: space-between;
+    align-items: center;
 }
 
 .pfp {
@@ -229,54 +256,44 @@ main {
     align-self: flex-start;
 }
 
-.pfp img{
+.pfp img {
     width: 45px;
+    border-radius: 50%;
 }
-
 
 .post .user {
     display: flex;
     gap: 1rem;
+    align-items: center;
 }
 
 .post .post-media {
-    min-width: fit-content;
-    border-radius: 10em;
-    margin: 0.7rem 0;
+    border-radius: 10px;
+    margin: 0.8rem 0;
 }
 
-.post-media img{
-    max-width: 250px;
+.post-media img {
+    max-width: 100%;
+    /* Make the image responsive */
+    border-radius: 10px;
 }
 
 .post .action-buttons {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
     font-size: 1.4rem;
-    margin: 0.6rem;
+    margin: 0.6rem 0;
 }
 
-.liked-by {
-    display: flex;
+.action-buttons svg {
+    cursor: pointer;
 }
 
-.liked-by span {
-    width: 1.4rem;
-    height: 1.4rem;
-    display: block;
-    border-radius: 50%;
-    overflow: hidden;
-    border: 2px solid var(--color-white);
-    margin-left: -0.6rem;
-}
-
-.liked-by span:first-child {
-    margin: 0;
-}
-
-.liked-by p {
-    margin-left: 0.5rem;
+.liked-by,
+.caption,
+.comments {
+    margin-top: 0.5rem;
 }
 
 /*
