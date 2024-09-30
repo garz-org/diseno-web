@@ -14,14 +14,16 @@
     /* pineat colors*/
     --flame: #CF6839;
     --cosmic-latte: #f8f4e3;
+    --cosmic-latte-muted: #f8f4e3eb;
+
     --zomp: #539987;
     --charcoal: #373F51;
-    --black-olive: #423E37;
+    --charcoal-muted: #373f511c;
 
+    --black-olive: #423E37;
     /*boring colors*/
     --dark-grey: #42434a;
-
-    --white: #e6e6ef;
+    --white: #ffffff;
     --light-gray: #b0b3c1;
 }
 
@@ -58,11 +60,11 @@ aside {
     height: 100vh;
     top: 0;
     grid-area: sidebar;
-    background: green;
+    background: var(--cosmic-latte);
     position: sticky;
     align-self: start;
     padding: 5px 1em;
-    border-right: 1px solid var(--dark-grey);
+    border-right: 1px solid var(--black-olive);
     box-sizing: border-box;
     overflow: hidden;
     width: 250px;
@@ -91,7 +93,7 @@ aside {
 
 #sidebar ul li.active a {
     color: var(--flame);
-
+    background-color: var(--charcoal-muted);
     svg {
         fill: var(--flame);
     }
@@ -140,7 +142,7 @@ aside {
 #sidebar a:hover,
 #sidebar .dropdown-btn:hover,
 #sidebar #toggle-btn:hover {
-    background-color: var(--light-gray);
+    background-color: var(--charcoal-muted);
 }
 
 #sidebar .sub-menu {
@@ -187,17 +189,19 @@ aside {
 
 /* SIDEBAR MEDIA QUERIES FOR PHONES */
 
-@media(max-width: 800px) {
+@media(max-width: 500px) {
     #sidebar {
         position: fixed;
-        background-color: var(--cosmic-latte);
+        background-color: var(--cosmic-latte-muted);
         color: var(--black-olive);
     }
+
+
 }
 
 main {
     grid-area: main;
-    background: aquamarine;
+    background: var(--white);
 }
 
 footer {
