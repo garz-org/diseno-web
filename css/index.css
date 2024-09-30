@@ -113,7 +113,8 @@ aside {
     background-color: var(--light-gray);
 }
 
-#sidebar .sub-menu { /*HIDDEN SUBMENU*/
+#sidebar .sub-menu {
+    /*HIDDEN SUBMENU*/
     display: grid;
     grid-template-rows: 0fr;
     transition: 300ms ease-in-out;
@@ -127,8 +128,14 @@ aside {
 
 /* START OF SIDEBAR CLASSES FOR JS */
 
-#sidebar .sub-menu.show { /* SHOW SUBMENU*/
+#sidebar .sub-menu.show {
+    /* SHOW SUBMENU */
     grid-template-rows: 1fr;
+}
+
+.rotate svg:last-child {
+    transform: rotate(180deg);
+    transition: transform 0.3s ease;
 }
 
 /* END OF SIDEBAR CLASSES FOR JS*/
