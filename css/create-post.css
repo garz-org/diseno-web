@@ -54,12 +54,10 @@
 
 .caption-location label, .caption-location input {
     width: 100%;
-    font-family: "Poppins";
 }
 
 .caption-location label {
-    margin-bottom: 5px;
-    font-family: "Poppins";
+    margin: 5px;
 }
 
 .caption-location input {

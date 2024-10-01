@@ -1,0 +1,299 @@
+
+
+/*--------------------------------------------------------*/
+/*                  GRID LAYOUT STRUCTURE                 */
+/*--------------------------------------------------------*/
+
+body {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "sidebar navbar"
+        "sidebar main"
+        "sidebar footer";
+    min-height: 100vh;
+}
+
+/*--------------------------------------------------------*/
+/*            END OF GRID LAYOUT STRUCTURE                */
+/*--------------------------------------------------------*/
+
+
+/*--------------------------------------------------------*/
+/*                        NAVBAR                          */
+/*--------------------------------------------------------*/
+
+nav {
+    grid-area: navbar;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: flex-end;
+    gap: 3em;
+
+    background: var(--flame);
+    padding: 0.5em;
+
+}
+
+.searchbar{
+    width: 14rem;
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 0.9rem;
+    border-radius: 20px;
+    background: var(--white);
+    gap: .5em;
+}
+
+#search-input {
+
+    font-size: 16px;
+    font-family: "Poppins";
+    color: var(--black-olive);
+
+    outline: none;
+    border: none;
+    background: transparent;
+}
+
+.logo {
+    padding: 0;
+    height: 45px;
+}
+
+/*--------------------------------------------------------*/
+/*                     END OF NAVBAR                      */
+/*--------------------------------------------------------*/
+
+
+/*--------------------------------------------------------*/
+/*                         SIDEBAR                        */
+/*--------------------------------------------------------*/
+
+aside {
+
+    grid-area: sidebar;
+
+    top: 0;
+    position: sticky;
+    align-self: start;
+    height: 100vh;
+    z-index: 10000;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: 250px;
+    box-sizing: border-box;
+    padding: 5px 1em;
+
+    background: var(--white);
+    border-right: 1px solid var(--black-olive);
+
+    transition: 300ms ease-in-out;
+    overflow: hidden;
+
+    svg {
+        transition: rotate 150ms ease;
+    }
+}
+
+
+#sidebar ul li.active a {
+
+    color: var(--flame);
+
+    svg {
+        fill: var(--flame);
+    }
+}
+
+#sidebar a,
+#sidebar .dropdown-btn {
+
+    display: flex;
+    align-items: center;
+    gap: 1.2em;
+
+    border-radius: .5em;
+    padding: .65em;
+    text-decoration: none;
+    color: var(--black-olive);
+
+}
+
+#toggle-btn {
+
+    padding: 1em;
+    border-radius: .5em;
+}
+
+#sidebar .dropdown-btn,
+#sidebar #toggle-btn {
+
+    font: inherit;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+#sidebar .dropdown-btn {
+
+    width: 100%;
+}
+
+#sidebar .dropdown-btn span {
+
+    text-align: left;
+    flex-grow: 1;
+}
+
+#sidebar svg {
+
+    flex-shrink: 0;
+    fill: var(--black-olive);
+}
+
+#sidebar a:hover,
+#sidebar .dropdown-btn:hover,
+#sidebar #toggle-btn:hover {
+
+    background-color: var(--charcoal-muted);
+}
+
+#sidebar .sub-menu {
+
+    display: grid;
+    grid-template-rows: 0fr;
+
+    transition: 300ms ease-in-out;
+
+    >div {
+        overflow: hidden;
+    }
+}
+
+#sidebar .sub-menu a {
+    padding-left: 2em;
+}
+
+#sidebar .sub-menu.show {
+    grid-template-rows: 1fr;
+}
+
+.dropdown-btn svg,
+#toggle-btn svg {
+    transition: transform 0.3s ease;
+}
+
+.rotate svg:last-child {
+    transform: rotate(180deg);
+}
+
+#sidebar.close {
+    padding: 5px;
+    width: 60px;
+}
+
+/*--------------------------------------------------------*/
+/*                     END OF SIDEBAR                     */
+/*--------------------------------------------------------*/
+
+
+/*--------------------------------------------------------*/
+/*                  SIDEBAR FOR PHONES                    */
+/*--------------------------------------------------------*/
+
+@media(max-width: 650px) {
+
+    body {
+        grid-template-columns: 60px 1fr;
+    }
+}
+
+/*--------------------------------------------------------*/
+/*              END OF SIDEBAR FOR PHONES                 */
+/*--------------------------------------------------------*/
+
+
+/*--------------------------------------------------------*/
+/*                     PERSONAL FEED                      */
+/*--------------------------------------------------------*/
+
+main {
+    grid-area: main;
+    background: var(--white);
+
+}
+
+.grid-container {
+    margin: 2em;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.grid-container img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.user-info{
+    display: flex;
+    align-items: center;
+    max-height: 40px;
+    span{
+        font-size: small;
+        color: black;
+        font-weight: 500;   
+    }
+    
+    img{
+        width: 30px;
+    }
+} 
+
+a, a:visited{
+    text-decoration: none;
+    color: var(--dark-grey);
+}
+
+/*--------------------------------------------------------*/
+/*                  END OF PERSONAL FEED                  */
+/*--------------------------------------------------------*/
+
+/*--------------------------------------------------------*/
+/*                  PERSONAL FEED FOR PHONES              */
+/*--------------------------------------------------------*/
+@media(max-width: 600px) {
+    .grid-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/*--------------------------------------------------------*/
+/*             ENF OF PERSONAL FEED FOR PHONES            */
+/*--------------------------------------------------------*/
+
+/*--------------------------------------------------------*/
+/*                         FOOTER                         */
+/*--------------------------------------------------------*/
+
+footer {
+    background: var(--flame);
+    color: var(--cosmic-latte);
+    grid-area: footer;
+    text-align: end;
+    padding: 1em;
+    font-size: smaller;
+}
+
+/*--------------------------------------------------------*/
+/*                     END OF FOOTER                      */
+/*--------------------------------------------------------*/
