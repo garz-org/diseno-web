@@ -268,8 +268,18 @@ aside {
 main {
     grid-area: main;
     background: var(--white);
-}
 
+}
+.grid-container {
+    margin: 2em;
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+}
+.grid-container img {
+	width: 100%;
+	border-radius: 12px;
+}
 /*--------------------------------------------------------*/
 /*                  END OF PERSONAL FEED                  */
 /*--------------------------------------------------------*/
