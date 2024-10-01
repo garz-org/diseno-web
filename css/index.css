@@ -27,8 +27,8 @@
     --black-olive: #423E37;
     /*boring colors*/
     --dark-grey: #42434a;
-    --white: #ffffff;
-    --light-gray: #a8a8a8;
+    --white: #f3efef;
+    --light-gray: #e4e4e4;
 }
 
 
@@ -78,10 +78,32 @@ nav {
 
     display: flex;
     justify-content: flex-end;
+    gap: 3em;
 
     background: var(--flame);
     padding: 0.5em;
 
+}
+
+.searchbar{
+    width: 14rem;
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 0.9rem;
+    border-radius: 20px;
+    background: var(--white);
+    gap: .5em;
+}
+
+#search-input {
+
+    font-size: 16px;
+    font-family: "Poppins";
+    color: var(--black-olive);
+
+    outline: none;
+    border: none;
+    background: transparent;
 }
 
 .logo {
@@ -116,7 +138,7 @@ aside {
     box-sizing: border-box;
     padding: 5px 1em;
 
-    background: var(--cosmic-latte);
+    background: var(--white);
     border-right: 1px solid var(--black-olive);
 
     transition: 300ms ease-in-out;
@@ -127,16 +149,6 @@ aside {
     }
 }
 
-#search-input {
-
-    font-size: 16px;
-    font-family: "Poppins";
-    color: var(--black-olive);
-
-    outline: none;
-    border: none;
-    background: transparent;
-}
 
 #sidebar ul li.active a {
 
@@ -243,7 +255,7 @@ aside {
 /*                  SIDEBAR FOR PHONES                    */
 /*--------------------------------------------------------*/
 
-@media(max-width: 500px) {
+@media(max-width: 650px) {
 
     body {
         grid-template-columns: 60px 1fr;
@@ -270,20 +282,52 @@ main {
     background: var(--white);
 
 }
+
 .grid-container {
     margin: 2em;
-	display: grid;
-	grid-template-columns: repeat(3, 1fr);
-	gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
+
 .grid-container img {
-	width: 100%;
-	border-radius: 12px;
+    width: 100%;
+    border-radius: 12px;
 }
+
+.user-info{
+    display: flex;
+    max-height: 40px;
+    span{
+        font-size: normal;   
+    }
+    
+    img{
+        width: 30px;
+    }
+} 
+
+a, a:visited{
+    text-decoration: none;
+    color: var(--dark-grey);
+}
+
 /*--------------------------------------------------------*/
 /*                  END OF PERSONAL FEED                  */
 /*--------------------------------------------------------*/
 
+/*--------------------------------------------------------*/
+/*                  PERSONAL FEED FOR PHONES              */
+/*--------------------------------------------------------*/
+@media(max-width: 600px) {
+    .grid-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/*--------------------------------------------------------*/
+/*             ENF OF PERSONAL FEED FOR PHONES            */
+/*--------------------------------------------------------*/
 
 /*--------------------------------------------------------*/
 /*                         FOOTER                         */
