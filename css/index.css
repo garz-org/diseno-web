@@ -260,12 +260,6 @@ aside {
     body {
         grid-template-columns: 60px 1fr;
     }
-
-    #sidebar {
-        position: fixed;
-        background-color: var(--cosmic-latte-muted);
-        color: var(--black-olive);
-    }
 }
 
 /*--------------------------------------------------------*/
@@ -335,9 +329,11 @@ a, a:visited{
 
 footer {
     background: var(--flame);
+    color: var(--cosmic-latte);
     grid-area: footer;
     text-align: end;
     padding: 1em;
+    font-size: smaller;
 }
 
 /*--------------------------------------------------------*/
