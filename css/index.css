@@ -291,9 +291,12 @@ main {
 
 .user-info{
     display: flex;
+    align-items: center;
     max-height: 40px;
     span{
-        font-size: normal;   
+        font-size: small;
+        color: black;
+        font-weight: 500;   
     }
     
     img{
