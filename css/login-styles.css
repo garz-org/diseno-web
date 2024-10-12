@@ -22,17 +22,14 @@ html, body {
     height: 100%;
     margin: 0;
     display: flex;
-    background-color: var(--cosmic-latte);
     justify-content: center;
     align-items: center;
     text-align: center;
-    overflow: hidden;
 }
 
 .container {
     width: 100vw;
     height: 100vh;
-    background-color: var(--cosmic-latte);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -104,17 +101,19 @@ button {
     width: 150px;
     height: 100px;
     background-color: var(--flame);
-    border: solid;
-    box-shadow: 0px 0px 5px 1px rgba(255, 255, 255, 0.527);
+    border: 2px solid;
+    box-shadow: 0px 0px 5px 2px rgba(255, 255, 255, 0.527);
     border-color: var(--cosmic-latte);
     border-radius: 2rem;
     font-size: 1rem;
     color: var(--cosmic-latte);
     cursor: pointer;
+    transition: all 0.3s ease;
 }
 
 button:hover {
     background-color: #e2794c;
+    transform: scale(1.05);
 }
 
 .forgot-password {
@@ -131,7 +130,6 @@ a {
 
 a:hover {
     color: var(--zomp);
-    transform: scale(1.1);
     box-shadow: 0px 0px 5px 1px rgba(255, 255, 255, 0.527);
 }
 
