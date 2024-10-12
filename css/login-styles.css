@@ -32,28 +32,30 @@ html, body {
 .container {
     width: 100vw;
     height: 100vh;
+    max-width: 400px;
+    border-radius: 2em;
+    background-color: rgba(255, 255, 255, 0.685);
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-.login-header {
-    font-size: 1rem;
-    padding-top: 1em;
-    padding-bottom: 1em;
-    color: var(--black-olive);
-}
-
 .login-box {
     width: 100vw;
     max-width: 400px;
-    height: 430px;
     padding: 2rem;
     background-color: var(--flame);
     border-radius: 2rem 2rem 0rem 0rem;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     text-align: center;
+}
+
+.welcome {
+    color: var(--cosmic-latte);
+    padding-bottom: 1em;
+    font-size: 1.5em;
+    font-weight: bold;
 }
 
 .logo {
