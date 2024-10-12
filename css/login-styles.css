@@ -25,6 +25,8 @@ html, body {
     justify-content: center;
     align-items: center;
     text-align: center;
+    position: sticky;
+    overflow: hidden;
 }
 
 .container {
@@ -78,6 +80,11 @@ html, body {
     background-color: rgba(255, 255, 255, 0.668);
     font-size: 1rem;
     outline: none;
+    transition: all 0.3s ease;
+}
+
+.login-form input:hover {
+    transform: scale(1.05);
 }
 
 .login-form input::placeholder {
@@ -113,7 +120,7 @@ button {
 
 button:hover {
     background-color: #e2794c;
-    transform: scale(1.05);
+    transform: scale(1.1);
 }
 
 button:disabled {
@@ -146,6 +153,7 @@ a {
 
 a:hover {
     color: var(--zomp);
+    font-size: 1.1em;
     box-shadow: 0px 0px 5px 1px rgba(255, 255, 255, 0.527);
 }
 
