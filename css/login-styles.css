@@ -116,6 +116,22 @@ button:hover {
     transform: scale(1.05);
 }
 
+button:disabled {
+    background-color: #cf683976;
+    border: 2px solid;
+    border-color: #f8f4e378;
+    color: #f8f4e378;
+    box-shadow: none;
+    transform: none;
+}
+
+button:disabled:hover {
+    transform: none;
+    cursor:auto;
+    background-color: #cf683976;
+}
+
+
 .forgot-password {
     padding-top: 1em;
     font-size: 1em;
