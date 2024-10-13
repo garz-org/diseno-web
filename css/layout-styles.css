@@ -12,20 +12,34 @@
     }
 
     nav {
-        background-color: aquamarine;
         grid-area: navbar;
+        background-color: var(--warm-white);
+
 
         .horizontal-bar {
             display: none;
         }
 
-        li{
+        li {
             display: flex;
             gap: .8em;
             align-items: center;
             padding: .6em;
+            border-radius: .5em;
         }
-        ul{
+
+        li.active {
+        }
+
+        li:hover {
+            border-left: .4em solid var(--flame);
+            background-color: antiquewhite;
+            svg{
+                fill: var(--flame);
+            }
+        }
+
+        ul {
             display: flex;
             flex-direction: column;
         }
@@ -75,6 +89,7 @@
         .sidebar {
             display: none;
         }
+
         .horizontal-bar {
             display: flex;
             flex-direction: row;
