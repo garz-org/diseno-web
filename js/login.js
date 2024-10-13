@@ -11,8 +11,8 @@ $(document).ready(function(){
             "username": username,
             "password": password,
             "grant_type" : "password",
-            "client_id" : 1,
-            "client_secret" : "5GtMgn5vXA2MJ3d8OgWilX05rhevBLocLdmiu7mD"
+            "client_id" : 100,
+            "client_secret" : "wsBa0mp4jwSTYssUGHX5xoqD9IC0X95Gfpg0w3uY"
         }
 
         jQuery.ajax({  

@@ -3,11 +3,16 @@ const passwordInput = document.getElementById('password');
 const submitButton = document.getElementById('submitButton');
 const form = document.getElementById('loginForm');
 
+function validarEmail(email) {
+    const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return regex.test(email);
+}
+
 function validateForm() {
     const usernameValue = usernameInput.value;
     const passwordValue = passwordInput.value;
 
-    if (usernameValue && passwordValue.length >= 8) {
+    if (validarEmail(usernameValue) && passwordValue.length >= 8) {
         submitButton.disabled = false;
     } else {
         submitButton.disabled = true;
