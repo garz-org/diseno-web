@@ -1,8 +1,10 @@
-const usernameInput = document.getElementById('username');
+const nameInput = document.getElementById('name');
+const emailInput = document.getElementById('email');
 const passwordInput = document.getElementById('password');
 const passwordConfirmationInput = document.getElementById('password-confirmation');
 const submitButton = document.getElementById('submitButton');
 const form = document.getElementById('loginForm');
+const mensajeDiv = document.getElementById('mensaje');
 
 function validarEmail(email) {
     const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -10,18 +12,27 @@ function validarEmail(email) {
 }
 
 function validateForm() {
-    const usernameValue = usernameInput.value.trim();
+    const nameValue = nameInput.value.trim();
+    const emailValue = emailInput.value.trim();
     const passwordValue = passwordInput.value.trim();
     const passwordConfirmationValue = passwordConfirmationInput.value.trim();
 
-    if (validarEmail(usernameValue) && passwordValue.length >= 8 && passwordValue === passwordConfirmationValue) {
-        submitButton.disabled = false;
+    if (nameValue && validarEmail(emailValue) && passwordValue.length >= 8) {
+        if (passwordValue === passwordConfirmationValue) {
+            submitButton.disabled = false;
+            mensajeDiv.textContent = '';
+        } else {
+            submitButton.disabled = true;
+            mensajeDiv.textContent = 'Las contraseñas no coinciden.';
+        }
     } else {
         submitButton.disabled = true;
+        mensajeDiv.textContent = '';
     }
 }
 
-usernameInput.addEventListener('input', validateForm);
+nameInput.addEventListener('input', validateForm);
+emailInput.addEventListener('input', validateForm);
 passwordInput.addEventListener('input', validateForm);
 passwordConfirmationInput.addEventListener('input', validateForm);
 
