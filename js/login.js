@@ -1,7 +1,7 @@
 $(document).ready(function(){  
     var token = localStorage.getItem("accessToken");
     if(token != null)
-        $(location).prop('href', '../pages/login.html');
+        $(location).prop('href', '../pages/index.html');
 
     $("#submitButton").click(function(){
         var username = $("#username").val();
@@ -11,12 +11,12 @@ $(document).ready(function(){
             "username": username,
             "password": password,
             "grant_type" : "password",
-            "client_id" : 100,
-            "client_secret" : "wsBa0mp4jwSTYssUGHX5xoqD9IC0X95Gfpg0w3uY"
+            "client_id" : 102,
+            "client_secret" : "9HymxHWbW5JcmtrGHINJ2EY65MAUSamSi8B8fk9s"
         }
 
         jQuery.ajax({  
-            url: 'http://localhost:8000/oauth/token',  
+            url: 'http://127.0.0.1:8000/oauth/token',  
             type: 'POST',
             headers: {
                 "Accept" : "application/json",
