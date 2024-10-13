@@ -9,6 +9,14 @@
             "footer footer footer";
         height: 100vh;
         width: 100vw;
+
+        nav {
+            img {
+                width: 80px;
+                height: auto;
+                margin: .6em 0 .6em .6em;
+            }
+        }
     }
 
     nav {
@@ -30,10 +38,12 @@
 
         }
 
-        li:hover, li.active{
+        li:hover,
+        li.active {
             border-left: .4em solid var(--flame);
             background-color: var(--hover-warm-white);
-            svg{
+
+            svg {
                 fill: var(--flame);
             }
         }
@@ -57,13 +67,6 @@
     footer {
         background-color: lavender;
         grid-area: footer;
-    }
-
-    nav {
-        img {
-            width: 100px;
-            height: auto;
-        }
     }
 }
 
