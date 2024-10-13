@@ -1,4 +1,4 @@
-@media only screen and (min-width: 768px) { 
+@media only screen and (min-width: 768px) {
 
     .container {
         display: grid;
@@ -55,6 +55,10 @@
     nav {
         background-color: aquamarine;
         grid-area: navbar;
+
+        .horizontal-bar {
+            display: none;
+        }
     }
 
     .middle {
@@ -77,5 +81,25 @@
         img:first-child {
             display: none;
         }
+    }
+}
+
+@media only screen and (max-width: 600px) {
+
+    nav {
+        .sidebar {
+            display: none;
+        }
+
+        .horizontal-bar {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+
+            li span {
+                display: none;
+            }
+        }
+
     }
 }
