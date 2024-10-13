@@ -10,6 +10,12 @@
         height: 100vh;
         width: 100vw;
 
+        color: var(--blackolive);
+        svg{
+            fill: var(--blackolive);
+            opacity: .5;
+        }
+        
         nav {
             img {
                 width: 80px;
@@ -35,7 +41,6 @@
             padding: .6em;
             border-radius: .5em;
             border-left: .4em solid var(--warm-white);
-
         }
 
         li:hover,
@@ -44,6 +49,7 @@
             background-color: var(--hover-warm-white);
 
             svg {
+                opacity: unset;
                 fill: var(--flame);
             }
         }
