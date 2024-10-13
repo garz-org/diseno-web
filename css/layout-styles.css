@@ -79,6 +79,11 @@
 
 @media only screen and (max-width: 600px) {
 
+    nav {
+        img {
+            display: none;
+        }
+    }
     .container {
         display: grid;
         grid-template-rows: 2fr auto auto;
@@ -94,8 +99,9 @@
     nav {
         background-color: aquamarine;
         grid-area: navbar;
+        
 
-        .sidebar {
+        #sidebar {
             display: none;
         }
 
