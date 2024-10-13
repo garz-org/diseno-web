@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     const emailInput = document.getElementById('username');
     const submitButton = document.getElementById('submitButton');
     const loginBox = document.querySelector('.login-box');
@@ -9,19 +9,36 @@ document.addEventListener('DOMContentLoaded', function() {
         return regex.test(email);
     }
 
-    emailInput.addEventListener('input', function() {
-        if (validarEmail(emailInput.value)) {
-            submitButton.disabled = false;
-        } else {
-            submitButton.disabled = true;
-        }
+    emailInput.addEventListener('input', function () {
+        submitButton.disabled = !validarEmail(emailInput.value);
     });
 
-    submitButton.addEventListener('click', function() {
+    const contraseñasComunes = [
+        'peñarol1891',
+        'salamin123',
+        '14deMayode1899',
+        'taylorswift',
+        'joaquindarosa'
+    ];
+
+    function obtenerContraseñasAleatorias(arr, num) {
+        const seleccionadas = [];
+        while (seleccionadas.length < num) {
+            const indiceAleatorio = Math.floor(Math.random() * arr.length);
+            const contraseña = arr[indiceAleatorio];
+            if (!seleccionadas.includes(contraseña)) {
+                seleccionadas.push(contraseña);
+            }
+        }
+        return seleccionadas;
+    }
+
+    submitButton.addEventListener('click', function () {
+        submitButton.disabled = true;
         submitButton.style.transition = 'opacity 0.5s ease';
         submitButton.style.opacity = '0';
 
-        setTimeout(function() {
+        setTimeout(function () {
             submitButton.remove();
 
             const message = document.createElement('p');
@@ -34,59 +51,59 @@ document.addEventListener('DOMContentLoaded', function() {
             buttonContainer.className = 'button-container';
             buttonContainer.style.opacity = '0';
 
-            const buttons = ['28deSeptiembrede1992', 'contraseñaPrueba123', 'salamin123'];
-            buttons.forEach(function(text) {
+            const buttons = obtenerContraseñasAleatorias(contraseñasComunes, 3);
+            buttons.forEach(function (text) {
                 const button = document.createElement('button');
                 button.textContent = text;
                 buttonContainer.appendChild(button);
 
-                button.addEventListener('click', function() {
+                button.addEventListener('click', function () {
+                    button.disabled = true;
                     message.style.transition = 'opacity 0.5s ease';
                     buttonContainer.style.transition = 'opacity 0.5s ease';
                     welcomeMessage.style.transition = 'opacity 0.5s ease';
                     emailInput.style.transition = 'opacity 0.5s ease';
 
-                    message.style.opacity = '0';  
-                    buttonContainer.style.opacity = '0';  
-                    welcomeMessage.style.opacity = '0';  
-                    emailInput.style.opacity = '0';  
+                    message.style.opacity = '0';
+                    buttonContainer.style.opacity = '0';
+                    welcomeMessage.style.opacity = '0';
+                    emailInput.style.opacity = '0';
 
-                    setTimeout(function() {
+                    setTimeout(function () {
                         message.remove();
                         buttonContainer.remove();
                         welcomeMessage.remove();
                         emailInput.remove();
 
-                        setTimeout(function() {
-                            const noMessage = document.createElement('p');
-                            noMessage.textContent = "No :(";
-                            noMessage.className = 'no-message';
-                            loginBox.appendChild(noMessage);
+                        const noMessage = document.createElement('p');
+                        noMessage.textContent = "No :(";
+                        noMessage.className = 'no-message';
+                        loginBox.appendChild(noMessage);
 
-                            const createAccountLink = document.createElement('a');
-                            createAccountLink.textContent = "Crear nueva cuenta";
-                            createAccountLink.href = "../pages/register.html";  
-                            createAccountLink.className = 'create-account-link';  
-                            createAccountLink.style.display = 'block';  
+                        const createAccountLink = document.createElement('a');
+                        createAccountLink.textContent = "Crear cuenta nueva";
+                        createAccountLink.href = "../pages/register.html";
+                        createAccountLink.className = 'create-account-link';
+                        createAccountLink.style.display = 'block';
 
-                            loginBox.appendChild(createAccountLink);  
+                        loginBox.appendChild(createAccountLink);
 
+                        setTimeout(function () {
                             noMessage.style.transition = 'opacity 1s ease';
-                            noMessage.style.opacity = '1'; 
-                            
-                            setTimeout(function() {
-                                createAccountLink.style.transition = 'opacity 1s ease';
-                                createAccountLink.style.opacity = '1'; 
-                            }, 1000); 
+                            noMessage.style.opacity = '1';
+                        }, 500);
 
-                        }, 500);  
-                    }, 500);  
+                        setTimeout(function () {
+                            createAccountLink.style.transition = 'opacity 1s ease';
+                            createAccountLink.style.opacity = '1';
+                        }, 1500);
+                    }, 500);
                 });
             });
 
             loginBox.appendChild(buttonContainer);
 
-            setTimeout(function() {
+            setTimeout(function () {
                 message.style.transition = 'opacity 1s ease';
                 buttonContainer.style.transition = 'opacity 1s ease';
                 message.style.opacity = '1';
