@@ -14,7 +14,7 @@
     nav {
         grid-area: navbar;
         background-color: var(--warm-white);
-
+        padding: .8em;
 
         .horizontal-bar {
             display: none;
@@ -26,14 +26,13 @@
             align-items: center;
             padding: .6em;
             border-radius: .5em;
+            border-left: .4em solid var(--warm-white);
+
         }
 
-        li.active {
-        }
-
-        li:hover {
+        li:hover, li.active{
             border-left: .4em solid var(--flame);
-            background-color: antiquewhite;
+            background-color: var(--hover-warm-white);
             svg{
                 fill: var(--flame);
             }
