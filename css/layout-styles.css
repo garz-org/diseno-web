@@ -1,9 +1,9 @@
-@media only screen and (min-width: 600px) {
+@media only screen and (min-width: 900px) {
 
     .container {
         display: grid;
         grid-template-rows: 2fr auto;
-        grid-template-columns: .6fr 1.5fr 1fr;
+        grid-template-columns: .6fr 1fr .5fr;
         grid-template-areas:
             "navbar middle right"
             "footer footer footer";
@@ -11,11 +11,12 @@
         width: 100vw;
 
         color: var(--black-olive);
-        svg{
+
+        svg {
             fill: var(--black-olive);
             opacity: .9;
         }
-        
+
         nav {
             img {
                 width: 80px;
@@ -64,11 +65,160 @@
     .middle {
         background-color: var(--warm-white);
         grid-area: middle;
+
+        display: flex;
+        flex-direction: column;
+        margin: 0 5em;
+
+        font-size: small;
+
+
+        .post-container {
+            margin: 1em;
+            border-radius: .4em;
+            height: fit-content;
+        }
+
+        .post-header {
+            margin: .9em 0 .2em 1em;
+            display: flex;
+            align-items: center;
+            img {
+                width: 40px;
+            }
+        }
+
+        .post-footer {
+            margin: 0 0 .9em .9em;
+        }
+
+        .post-media {
+            margin: 1em;
+
+            img {
+                width: 100%;
+            }
+        }
     }
 
     .right {
         background-color: antiquewhite;
         grid-area: right;
+    }
+
+    footer {
+        background-color: lavender;
+        grid-area: footer;
+    }
+}
+
+@media only screen and (max-width: 900px){
+    .container {
+        display: grid;
+        grid-template-rows: 2fr auto;
+        grid-template-columns: .6fr 1fr;
+        grid-template-areas:
+            "navbar middle "
+            "footer footer ";
+        height: 100vh;
+        width: 100vw;
+
+        color: var(--black-olive);
+
+        svg {
+            fill: var(--black-olive);
+            opacity: .9;
+        }
+
+        nav {
+            img {
+                width: 80px;
+                height: auto;
+                margin: .6em 0 .6em .6em;
+            }
+        }
+    }
+
+    nav {
+        grid-area: navbar;
+        background-color: var(--warm-white);
+        padding: .8em;
+        border-right: .01em solid var(--black-olive);
+
+        .horizontal-bar {
+            display: none;
+        }
+
+        li {
+            display: flex;
+            gap: .8em;
+            align-items: center;
+            padding: .6em;
+            border-radius: .5em;
+            border-left: .4em solid var(--warm-white);
+        }
+
+        li:hover,
+        .active {
+            border-left: .4em solid var(--flame);
+            background-color: var(--hover-warm-white);
+
+            svg {
+                opacity: unset;
+                fill: var(--flame);
+            }
+        }
+
+        ul {
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    .middle {
+        background-color: var(--warm-white);
+        grid-area: middle;
+
+        display: flex;
+        flex-direction: column;
+        margin: 0 5em;
+
+        font-size: small;
+
+
+        .post-container {
+            margin: 1em;
+            border-radius: .4em;
+            height: fit-content;
+        }
+
+        .post-header {
+            margin: .9em 0 .2em 1em;
+            display: flex;
+            align-items: center;
+            img {
+                width: 40px;
+            }
+        }
+
+        .post-footer {
+            margin: 0 0 .9em .9em;
+        }
+
+        .post-media {
+            margin: 1em;
+
+            img {
+                width: 100%;
+            }
+        }
+    }
+
+    .right {
+        background-color: antiquewhite;
+        grid-area: right;
+
+        display: none;
     }
 
     footer {
@@ -84,6 +234,7 @@
             display: none;
         }
     }
+
     .container {
         display: grid;
         grid-template-rows: 2fr auto auto;
@@ -99,7 +250,7 @@
     nav {
         background-color: aquamarine;
         grid-area: navbar;
-        
+
 
         #sidebar {
             display: none;
