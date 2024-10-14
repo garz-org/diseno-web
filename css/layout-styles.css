@@ -151,7 +151,9 @@
         }
 
         li {
-
+            display: flex;
+            justify-content: center;
+            align-items: center;
             padding: .6em;
             border-radius: .5em;
             border-left: .4em solid var(--warm-white);
