@@ -23,6 +23,10 @@
                 height: auto;
                 margin: .6em 0 .6em .6em;
             }
+
+            #foto {
+                width: 40px;
+            }
         }
     }
 
@@ -45,12 +49,13 @@
             border-left: .4em solid var(--warm-white);
         }
 
-        li:hover,
-        .active {
+        li:hover {
             border-left: .4em solid var(--flame);
             background-color: var(--hover-warm-white);
 
             svg {
+                background-color: aqua;
+
                 opacity: unset;
                 fill: var(--flame);
             }
@@ -59,6 +64,15 @@
         ul {
             display: flex;
             flex-direction: column;
+        }
+        div{
+            
+            a{
+                display: flex;
+                align-items: center;
+                gap: .8em;
+            }
+           
         }
     }
 
@@ -83,6 +97,7 @@
             margin: .9em 0 .2em 1em;
             display: flex;
             align-items: center;
+
             img {
                 width: 40px;
             }
@@ -112,7 +127,7 @@
     }
 }
 
-@media only screen and (max-width: 900px){
+@media only screen and (max-width: 900px) {
     .container {
         background-color: var(--warm-white);
         display: grid;
@@ -132,10 +147,16 @@
         }
 
         nav {
-            img {
+            img:first-child {
                 width: 60px;
                 height: auto;
                 margin: .6em 0 .6em 0;
+            }
+
+            #foto {
+                width: 40px;
+                align-self: center;
+                padding-left: .6em;
             }
         }
     }
@@ -157,7 +178,8 @@
             padding: .6em;
             border-radius: .5em;
             border-left: .4em solid var(--warm-white);
-            span{
+
+            span {
                 display: none;
             }
         }
@@ -176,6 +198,15 @@
         ul {
             display: flex;
             flex-direction: column;
+        }
+
+        div {
+            a {
+                span {
+                    display: none;
+                }
+            }
+
         }
     }
 
@@ -200,6 +231,7 @@
             margin: .9em 0 .2em 1em;
             display: flex;
             align-items: center;
+
             img {
                 width: 40px;
             }
