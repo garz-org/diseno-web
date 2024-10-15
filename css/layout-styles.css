@@ -48,7 +48,7 @@
             border-left: .4em solid var(--warm-white);
         }
 
-        li:hover {
+        li:hover, .group:hover{
             border-left: .4em solid var(--flame);
             background-color: var(--hover-warm-white);
 
@@ -63,14 +63,15 @@
             display: flex;
             flex-direction: column;
         }
-        div{
-            
-            a{
+
+        div {
+
+            a {
                 display: flex;
                 align-items: center;
                 gap: .8em;
             }
-           
+
         }
     }
 
@@ -105,7 +106,7 @@
             }
         }
 
-        
+
 
         .post-footer {
             margin: 0 0 .9em .9em;
@@ -121,8 +122,30 @@
     }
 
     .right {
-        background-color: antiquewhite;
+        border-left: .01em solid var(--hover-warm-white);
         grid-area: right;
+
+        padding: 1.5em 2em;
+
+        h4 {
+            margin: .8em 0;
+        }
+
+        .group {
+
+            display: flex;
+            align-items: center;
+
+            img {
+                height: 40px;
+            }
+
+            span {
+                font-size: small;
+            }
+        }
+
+
     }
 
     footer {
