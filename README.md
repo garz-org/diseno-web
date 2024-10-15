@@ -1,4 +1,5 @@
 todo:
 
-- cambiar feed, hacerlo aburrido
-- cambiar los .php a .html
+- hacer bilingue
+- agregar modo oscuro
+- eliminar svgs innecesarios
