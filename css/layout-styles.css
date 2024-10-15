@@ -255,6 +255,7 @@
 
 
         .post-container {
+            border: .01em solid var(--hover-warm-white);
             margin: 1em;
             border-radius: .4em;
             height: fit-content;
