@@ -7,10 +7,15 @@ svg {
     opacity: .9;
 }
 
-.container {
+nav{
+    position: sticky;
+    max-height: 100dvh;
+    top: 0;
+}
 
+.container {
     display: grid;
-    height: 100vh;
+    height: auto;
     width: 100vw;
 
     color: var(--black-olive);
