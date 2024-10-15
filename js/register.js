@@ -21,8 +21,16 @@ $(document).ready(function () {
             data: JSON.stringify(data),
 
             success: function (resultado) {
-                alert("Hola");
+                $(location).prop('href', '../pages/login.html');
             },
+
+            error: function (resultado) {
+                if (resultado.responseJSON.error == "invalid_grant")
+                    $("#mensaje").html(resultado.responseJSON.message);
+                if (resultado.responseJSON.error == "invalid_request")
+                    $("#mensaje").html(resultado.responseJSON.hint);
+
+            }
         });
     });
 });  
