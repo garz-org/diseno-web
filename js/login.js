@@ -27,8 +27,6 @@ $(document).ready(function(){
             success: function(resultado) {  
                 localStorage.setItem("accessToken", resultado.access_token);
                 $(location).prop('href', '../pages/index.html');
-            
-                
             },
             
             error: function(resultado){
