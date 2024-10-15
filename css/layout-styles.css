@@ -1,23 +1,28 @@
-body{
+body {
     background-color: var(--warm-white);
 }
+
+svg {
+    fill: var(--black-olive);
+    opacity: .9;
+}
+
+.container {
+
+    display: grid;
+    height: 100vh;
+    width: 100vw;
+
+    color: var(--black-olive);
+}
+
 
 @media only screen and (min-width: 900px) {
 
     .container {
-        display: grid;
         grid-template-columns: .4fr 1fr .5fr;
         grid-template-areas:
             "navbar middle right";
-        height: 100vh;
-        width: 100vw;
-
-        color: var(--black-olive);
-
-        svg {
-            fill: var(--black-olive);
-            opacity: .9;
-        }
 
         nav {
             img {
@@ -37,10 +42,6 @@ body{
         padding: .8em;
         border-right: .01em solid var(--hover-warm-white);
 
-        .horizontal-bar {
-            display: none;
-        }
-
         li a {
             display: flex;
             gap: .8em;
@@ -55,46 +56,38 @@ body{
             background-color: var(--hover-warm-white);
 
             svg {
-
-                opacity: unset;
                 fill: var(--flame);
             }
         }
 
-        ul {
-            display: flex;
-            flex-direction: column;
-        }
-
         div {
-
             a {
                 display: flex;
                 align-items: center;
                 gap: .8em;
             }
-
         }
     }
 
     .middle {
-        border: .01em solid var(--hover-warm-white);
 
         grid-area: middle;
+
 
         display: flex;
         flex-direction: column;
         margin: 0 5em;
 
         font-size: small;
+        border: .01em solid var(--hover-warm-white);
 
 
         .post-container {
             margin: 1em;
+            padding: 1em;
             border-radius: .4em;
             height: fit-content;
             border: .01em solid var(--hover-warm-white);
-
         }
 
         .post-header {
@@ -106,8 +99,6 @@ body{
                 width: 40px;
             }
         }
-
-
 
         .post-footer {
             margin: 0 0 .9em .9em;
@@ -123,10 +114,10 @@ body{
     }
 
     .right {
-        border-left: .01em solid var(--hover-warm-white);
         grid-area: right;
 
         padding: 1.5em 2em;
+        border-left: .01em solid var(--hover-warm-white);
 
         h4 {
             margin: .8em 0;
@@ -150,27 +141,16 @@ body{
         .group:hover {
             border-left: .4em solid var(--flame);
             background-color: var(--hover-warm-white);
-
         }
     }
 }
 
 @media only screen and (max-width: 900px) {
     .container {
-        display: grid;
-        grid-template-rows: 2fr auto;
+        grid-template-rows: 2fr;
         grid-template-columns: auto 1fr;
         grid-template-areas:
             "navbar middle";
-        height: 100vh;
-        width: 100vw;
-
-        color: var(--black-olive);
-
-        svg {
-            fill: var(--black-olive);
-            opacity: .9;
-        }
 
         nav {
             img:first-child {
