@@ -1,6 +1,7 @@
 @media only screen and (min-width: 900px) {
 
     .container {
+        background-color: var(--warm-white);
         display: grid;
         grid-template-columns: .4fr 1fr .5fr;
         grid-template-areas:
@@ -32,7 +33,7 @@
         grid-area: navbar;
         background-color: var(--warm-white);
         padding: .8em;
-        border-right: .01em solid var(--black-olive);
+        border-right: .01em solid var(--hover-warm-white);
 
         .horizontal-bar {
             display: none;
@@ -75,6 +76,8 @@
 
     .middle {
         background-color: var(--warm-white);
+        border: .01em solid var(--hover-warm-white);
+
         grid-area: middle;
 
         display: flex;
@@ -88,6 +91,8 @@
             margin: 1em;
             border-radius: .4em;
             height: fit-content;
+            border: .01em solid var(--hover-warm-white);
+
         }
 
         .post-header {
@@ -164,7 +169,7 @@
         grid-area: navbar;
         background-color: var(--warm-white);
         padding: .8em;
-        border-right: .01em solid var(--black-olive);
+        border-right: .01em solid var(--hover-warm-white);
 
         .horizontal-bar {
             display: none;
