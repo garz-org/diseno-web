@@ -270,9 +270,7 @@ nav{
     }
 
     .right {
-        background-color: antiquewhite;
         grid-area: right;
-
         display: none;
     }
 }
