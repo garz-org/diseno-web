@@ -132,6 +132,23 @@ nav{
 
             display: flex;
             align-items: center;
+            justify-content: space-between;
+            padding: .5em;
+            
+            .group-info{
+                display: flex;
+                align-items: center;
+            }
+
+            button{
+                padding: .3em;
+                border: .01em solid var(--hover-warm-white);
+                border-radius: .5em;
+            }
+
+            button:hover{
+                background-color: rgb(255, 255, 255);
+            }
 
             img {
                 height: 40px;
