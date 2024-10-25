@@ -1,4 +1,8 @@
 $(document).ready(function () {
+    var token = localStorage.getItem("accessToken");
+    if (token == null)
+        $(location).prop('href', '../pages/login.html');
+
     $.ajax({
         url: 'http://127.0.0.1:8000/api/publicaciones',
         type: 'GET',
@@ -65,6 +69,13 @@ function formatTimeAgo(timestamp) {
     const postDate = new Date(timestamp);
     const diff = Math.abs(now - postDate);
     const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-    
-    return days > 1 ? `Hace ${days} días` : 'Hace 1 día';
+    const hours = Math.floor(diff / (1000 * 60 * 60));
+
+    if (days > 1) {
+        return `Hace ${days} días`;
+    } else if (days === 1) {
+        return 'Hace 1 día';
+    } else {
+        return hours > 1 ? `Hace ${hours} horas` : 'Hace 1 hora';
+    }
 }

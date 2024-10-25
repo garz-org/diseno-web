@@ -1,7 +1,7 @@
 $(document).ready(function(){  
     var token = localStorage.getItem("accessToken");
     if(token != null)
-        $(location).prop('href', '../pages/index.html');
+        $(location).prop('href', '../pages/homepage.html');
 
     $("#submitButton").click(function(){
         var username = $("#username").val();
@@ -11,12 +11,12 @@ $(document).ready(function(){
             "username": username,
             "password": password,
             "grant_type" : "password",
-            "client_id" : 102,
-            "client_secret" : "9HymxHWbW5JcmtrGHINJ2EY65MAUSamSi8B8fk9s"
+            "client_id" : 1,
+            "client_secret" : "eKmkVRt1wINw9QrF9ljaXrYTcySxi9kwMqMaAEPT"
         }
 
         jQuery.ajax({  
-            url: 'http://127.0.0.1:8000/oauth/token',  
+            url: 'http://localhost/oauth/token',  
             type: 'POST',
             headers: {
                 "Accept" : "application/json",
@@ -26,7 +26,7 @@ $(document).ready(function(){
             
             success: function(resultado) {  
                 localStorage.setItem("accessToken", resultado.access_token);
-                $(location).prop('href', '../pages/index.html');
+                $(location).prop('href', '../pages/homepage.html');
             },
             
             error: function(resultado){
