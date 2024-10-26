@@ -7,6 +7,10 @@ svg {
     opacity: .9;
 }
 
+.hide{
+    display: none;
+}
+
 nav{
     position: sticky;
     max-height: 100dvh;
