@@ -7,8 +7,31 @@ svg {
     opacity: .9;
 }
 
+.post-footer .interactions button{
+    margin-right: .2em;
+}
+
+.notification-bubble{
+    font-size: x-small;
+    background: var(--flame);
+    font-weight: bold;
+    color: var(--warm-white);
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    margin-bottom: 1em;
+    margin-left: -2em;
+    padding: .2em .3em;
+}
+
+
 .hide {
     display: none;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
 }
 
 nav {
@@ -16,18 +39,10 @@ nav {
     max-height: 100dvh;
     top: 0;
 
-    button {
-        cursor: pointer;
-        border: none;
-        background: none;
+    button{
         width: 100%;
     }
-
-    ul>ul {
-        li:hover {
-            border: none;
-        }
-    }
+    
 }
 
 .container {
@@ -86,18 +101,6 @@ nav {
             }
         }
 
-        ul ul {
-            li a {
-                display: flex;
-                justify-content: right;
-            }
-
-            li a:hover {
-                border-left-color: var(--hover-warm-white);
-                border-right: .4em solid var(--flame);
-            }
-        }
-        
         div {
             a {
                 display: flex;
