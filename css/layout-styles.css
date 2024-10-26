@@ -11,19 +11,6 @@ svg {
     margin-right: .2em;
 }
 
-.notification-bubble{
-    font-size: x-small;
-    background: var(--flame);
-    font-weight: bold;
-    color: var(--warm-white);
-    aspect-ratio: 1/1;
-    border-radius: 50%;
-    margin-bottom: 1em;
-    margin-left: -2em;
-    padding: .2em .3em;
-}
-
-
 .hide {
     display: none;
 }
@@ -99,6 +86,26 @@ nav {
             svg {
                 fill: var(--flame);
             }
+        }
+
+        .notification-bubble-phones{
+            display: none;
+        }
+
+        .notification-bubble-laptops{
+            font-size: x-small;
+            background: var(--flame);
+            font-weight: bold;
+            color: var(--warm-white);
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+            display: flex;
+            width: fit-content;
+            align-items: center;
+            justify-content: center;
+            padding: .2em .3em;
+            margin-top: -1.6em;
+            margin-left: 2.8em;
         }
 
         div {
@@ -210,6 +217,25 @@ nav {
         grid-template-areas:
             "navbar middle";
 
+            .notification-bubble-laptops{
+                display: none;
+            }
+
+            .notification-bubble-phones{
+                font-size: x-small;
+                background: var(--flame);
+                font-weight: bold;
+                color: var(--warm-white);
+                aspect-ratio: 1/1;
+                border-radius: 50%;
+                margin-bottom: -1.2em;
+                margin-left: 1.4em;
+                padding: .2em .3em;
+                span{
+                    display: block
+                }
+            }
+
         nav {
             img:first-child {
                 width: 60px;
@@ -257,12 +283,7 @@ nav {
             flex-direction: column;
         }
 
-        ul ul {
-            li:hover {
-                border-left-color: var(--hover-warm-white);
-                border-right: .4em solid var(--flame);
-            }
-        }
+        
 
         div {
             a {
