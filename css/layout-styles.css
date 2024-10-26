@@ -11,6 +11,12 @@ nav{
     position: sticky;
     max-height: 100dvh;
     top: 0;
+
+    button{
+        cursor: pointer;
+        border: none;
+        background: none;
+    }
 }
 
 .container {
@@ -46,7 +52,11 @@ nav{
         padding: .8em;
         border-right: .01em solid var(--hover-warm-white);
 
-        li a {
+        li a, button{
+            font-family: inherit;
+            font-size: inherit;
+            color: inherit;
+            width: 100%;
             display: flex;
             gap: .8em;
             align-items: center;
@@ -55,7 +65,7 @@ nav{
             border-left: .4em solid var(--warm-white);
         }
 
-        li a:hover {
+        li a:hover, button:hover{
             border-left: .4em solid var(--flame);
             background-color: var(--hover-warm-white);
 
