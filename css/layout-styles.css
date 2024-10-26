@@ -20,6 +20,12 @@ nav{
         cursor: pointer;
         border: none;
         background: none;
+        width: 100%;
+    }
+
+    ul ul li a{
+        display: flex;
+        justify-content: center;
     }
 }
 
@@ -60,7 +66,6 @@ nav{
             font-family: inherit;
             font-size: inherit;
             color: inherit;
-            width: 100%;
             display: flex;
             gap: .8em;
             align-items: center;
