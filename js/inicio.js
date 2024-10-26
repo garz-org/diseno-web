@@ -1,7 +1,7 @@
 $(document).ready(function () {
-    var token = localStorage.getItem("accessToken");
-    if (token == null)
-        $(location).prop('href', '../pages/login.html');
+    // var token = localStorage.getItem("accessToken");
+    // if (token == null)
+    //    $(location).prop('href', '../pages/login.html');
 
     $.ajax({
         url: 'http://127.0.0.1:8000/api/publicaciones',
