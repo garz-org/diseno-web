@@ -1,54 +1,4 @@
-body {
-    background-color: var(--warm-white);
-}
-
-svg {
-    fill: var(--black-olive);
-    opacity: .9;
-}
-
-.post-footer .interactions button {
-    margin-right: .2em;
-}
-
-.event {
-    border: .01em solid var(--hover-warm-white);
-    padding: .5em;
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 1em;
-
-    th,
-    td {
-        border: .01em solid var(--hover-warm-white);
-        width: 8em;
-        padding: .5em;
-
-    }
-
-    th {
-        width: 10em;
-        color: var(--black-olive);
-        background-color: var(--charcoal-muted);
-        font-size: small;
-    }
-
-    td {
-        font-size: small;
-        text-align: center;
-    }
-}
-
-.hide {
-    display: none;
-}
-
-button {
-    cursor: pointer;
-    border: none;
-    background: none;
-}
-
+/*-----------------------------------------------------------------------------------------------------------------*/
 nav {
     position: sticky;
     max-height: 100dvh;
@@ -57,16 +7,23 @@ nav {
     button {
         width: 100%;
     }
-
 }
 
 .container {
     display: grid;
-    height: auto;
+    height: 100vh;
     width: 100vw;
+    background-color: var(--warm-white);
 
     color: var(--black-olive);
 }
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+/*-----------------------------------------------------------------------------------------------------------------*/
 
 @media only screen and (min-width: 900px) {
 
@@ -75,6 +32,7 @@ nav {
         grid-template-areas:
             "navbar middle right";
 
+/*-------------------------------------------------------*/
         nav {
             img {
                 width: 80px;
@@ -83,7 +41,7 @@ nav {
             }
 
             #foto {
-                width: 40px;
+                width: 50px;
             }
         }
     }
@@ -144,7 +102,7 @@ nav {
             }
         }
     }
-
+/*-------------------------------------------------------*/
     .middle {
 
         grid-area: middle;
@@ -245,6 +203,7 @@ nav {
         }
     }
 }
+/*-----------------------------------------------------------------------------------------------------------------*/
 
 @media only screen and (max-width: 900px) {
     .container {
@@ -377,5 +336,39 @@ nav {
     .right {
         grid-area: right;
         display: none;
+    }
+}
+/*-----------------------------------------------------------------------------------------------------------------*/
+
+.post-footer .interactions button {
+    margin-right: .2em;
+}
+
+
+.event {
+    border: .01em solid var(--hover-warm-white);
+    padding: .5em;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1em;
+
+    th,
+    td {
+        border: .01em solid var(--hover-warm-white);
+        width: 8em;
+        padding: .5em;
+
+    }
+
+    th {
+        width: 10em;
+        color: var(--black-olive);
+        background-color: var(--charcoal-muted);
+        font-size: small;
+    }
+
+    td {
+        font-size: small;
+        text-align: center;
     }
 }
