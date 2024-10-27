@@ -124,8 +124,18 @@ button {
             border: .01em solid var(--hover-warm-white);
         }
 
-        .post-header {
-            margin: .9em 0 .2em 1em;
+        .post-header{
+            padding-left: 1em;
+            display: flex;
+            flex-direction: column;
+            gap: .5em;
+
+            span#Publicacion_titulo{
+                padding-left: .9em;
+            }
+        }
+
+        .user-info {
             display: flex;
             align-items: center;
 
@@ -139,9 +149,10 @@ button {
         }
 
         .post-media {
-            margin: 1em;
+            margin: .8em 1em;
 
             img {
+                border-radius: .2em;
                 width: 100%;
             }
         }
