@@ -1,0 +1,42 @@
+.container {
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+        "navbar middle middle";
+}
+
+.middle {
+
+    ul {
+        margin: 1em;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .post-box {
+        display: flex;
+        flex-direction: column;
+
+        margin: 2em;
+
+        .post-form div {
+            gap: 1em;
+            display: flex;
+            align-items: center;
+        }
+
+        button {
+            margin: 1em;
+            background: var(--hover-warm-white);
+            padding: .5em 1em;
+            border-radius: 4em;
+            width: fit-content;
+        }
+
+        button:hover{
+            color: var(--flame);
+            background: var(--charcoal-muted);
+        }
+    }
+
+}

@@ -7,8 +7,8 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="author" content="GARZ">
     <link rel="stylesheet" href="../css/pineat-styles.css">
-    <link rel="stylesheet" href="../css/homepage-styles.css">
     <link rel="stylesheet" href="../css/sidebar-styles.css">
+    <link rel="stylesheet" href="../css/create-post.css">
     <title>PinEat</title>
 </head>
 
@@ -120,11 +120,55 @@
                     </a>
                 </div>
             </nav>
-            
+            <div class="middle">
+                <ul>
+                    <li>
+                        <a href="../pages/post-recipe.html">Receta</a>
+                    </li>
+                    <li>
+                        <a href="../pages/post-review.html">Reseña</a>
+                    </li>
+                    <li>
+                        <a href="../pages/post-event.html">Evento</a>
+                    </li>
+                </ul>
+                <div class="post-box">
+                    <div class="post-form" id="postForm">
+
+                        <div>
+                            <label for="title">Titulo</label>
+                            <input type="text" id="title" placeholder="El mejor restaurante de...">
+                        </div>
+                        
+                        <div>
+                            <label for="media">Foto</label>
+                            <input type="file" id="media" placeholder="Selecciona tu archivo">
+                        </div>
+                        
+                        <div>
+                            <label for="caption">Descripcion</label>
+                            <textarea id="caption" cols="30" rows="1"></textarea>
+                        </div>
+                        
+                        <div>
+                            <label for="location">Ubicacion</label>
+                            <input type="text" id="location" placeholder="Ubicacion">
+                        </div>
+
+                        <div>
+                            <label for="stars">Estrellas?</label>
+                            <input type="text" id="stars" placeholder="Estrellas?">
+                        </div>
+
+                    </div>
+
+                    <button type="submit" id="submitButton">Publicar</button>
+
+                </div>
+            </div>
         </div>
 
     </main>
-    <script src="../js/layout.js"></script>
 </body>
 
 </html>
