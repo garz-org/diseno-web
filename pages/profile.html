@@ -7,7 +7,8 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="author" content="GARZ">
     <link rel="stylesheet" href="../css/pineat-styles.css">
-    <link rel="stylesheet" href="../css/layout-styles.css">
+    <link rel="stylesheet" href="../css/homepage-styles.css">
+    <link rel="stylesheet" href="../css/sidebar-styles.css">
     <title>PinEat</title>
 </head>
 
@@ -39,7 +40,6 @@
                                 </path>
                             </svg>
                             <span>Busqueda</span>
-                            <!--BUILT IN EN EL NAVBAR EN PANTALLAS GRANDES/PANTALLA DISTINTA EN PANTALLAS CHICAS-->
                         </a>
                     </li>
                     <li title="Explorar">
@@ -52,10 +52,9 @@
                             </svg>
                             <span>Explorar</span>
                         </a>
-
                     </li>
                     <li title="Crear">
-                        <a href="../pages/create-post.html">
+                        <a href="../pages/post-recipe.html">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
                                 fill="currentColor">
                                 <path
@@ -63,6 +62,16 @@
                                 </path>
                             </svg>
                             <span>Crear</span>
+                        </a>
+                    </li>
+                    <li title="Eventos">
+                        <a href="../pages/events.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                                fill="#052A30">
+                                <path
+                                    d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Zm280 240q-17 0-28.5-11.5T440-440q0-17 11.5-28.5T480-480q17 0 28.5 11.5T520-440q0 17-11.5 28.5T480-400Zm-160 0q-17 0-28.5-11.5T280-440q0-17 11.5-28.5T320-480q17 0 28.5 11.5T360-440q0 17-11.5 28.5T320-400Zm320 0q-17 0-28.5-11.5T600-440q0-17 11.5-28.5T640-480q17 0 28.5 11.5T680-440q0 17-11.5 28.5T640-400ZM480-240q-17 0-28.5-11.5T440-280q0-17 11.5-28.5T480-320q17 0 28.5 11.5T520-280q0 17-11.5 28.5T480-240Zm-160 0q-17 0-28.5-11.5T280-280q0-17 11.5-28.5T320-320q17 0 28.5 11.5T360-280q0 17-11.5 28.5T320-240Zm320 0q-17 0-28.5-11.5T600-280q0-17 11.5-28.5T640-320q17 0 28.5 11.5T680-280q0 17-11.5 28.5T640-240Z" />
+                            </svg>
+                            <span>Eventos</span>
                         </a>
                     </li>
                     <li title="Mensajes">
@@ -77,15 +86,20 @@
                         </a>
                     </li>
                     <li title="Notificaciones">
-                        <a href="#">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
-                                fill="currentColor">
+                        <a href="../pages/notifications.html">
+                            <div class="notification-bubble-phones">
+                                <span>+9</span>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                                fill="#052A30">
                                 <path
-                                    d="M13.3414 4C13.1203 4.62556 13 5.29873 13 6H5V20H19V12C19.7013 12 20.3744 11.8797 21 11.6586V21C21 21.5523 20.5523 22 20 22H4C3.44772 22 3 21.5523 3 21V5C3 4.44772 3.44772 4 4 4H13.3414ZM19 8C20.1046 8 21 7.10457 21 6C21 4.89543 20.1046 4 19 4C17.8954 4 17 4.89543 17 6C17 7.10457 17.8954 8 19 8ZM19 10C16.7909 10 15 8.20914 15 6C15 3.79086 16.7909 2 19 2C21.2091 2 23 3.79086 23 6C23 8.20914 21.2091 10 19 10Z">
-                                </path>
+                                    d="M160-200v-80h80v-280q0-83 50-147.5T420-792v-28q0-25 17.5-42.5T480-880q25 0 42.5 17.5T540-820v28q80 20 130 84.5T720-560v280h80v80H160Zm320-300Zm0 420q-33 0-56.5-23.5T400-160h160q0 33-23.5 56.5T480-80ZM320-280h320v-280q0-66-47-113t-113-47q-66 0-113 47t-47 113v280Z" />
                             </svg>
-                            <span>Notificaciones</span> <!--POPUP-->
+                            <span>Notificaciones</span>
                         </a>
+                        <div class="notification-bubble-laptops">
+                            <span>+9</span>
+                        </div>
                     </li>
                     <li title="Ajustes">
                         <a href="../pages/settings.html">
@@ -97,20 +111,20 @@
                             </svg>
                             <span>Ajustes</span>
                         </a>
-
                     </li>
                 </ul>
                 <div title="Tu perfil">
                     <a href="../pages/profile.html">
                         <img src="../images/examples/pfp.png" id="foto">
-                        <span>@username</span>
+                        <span id="nombre">username</span>
                     </a>
                 </div>
             </nav>
+            
         </div>
 
     </main>
-    <script src="layout.js"></script>
+    <script src="../js/layout.js"></script>
 </body>
 
 </html>
