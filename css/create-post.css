@@ -11,6 +11,17 @@
         display: flex;
         justify-content: space-around;
         align-items: center;
+
+        li{
+            background: var(--flame);
+            color: var(--warm-white);
+            padding: .4em .8em;
+            border-radius: 2em;
+        }
+
+        li:hover{
+            opacity: 0.9;
+        }
     }
 
     .post-box {
