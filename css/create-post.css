@@ -6,22 +6,53 @@
 
 .middle {
 
+    .radio-label input[type="radio"] {
+        display: none;
+    }
+
+    .custom-radio {
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        border: 2px solid #007bff;
+        background-color: white;
+        position: relative;
+        cursor: pointer;
+        margin-right: 8px;
+    }
+
+    .radio-label input[type="radio"]:checked+.custom-radio::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 10px;
+        height: 10px;
+        background-color: #007bff;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+
     ul {
         margin: 1em;
         display: flex;
         justify-content: space-around;
         align-items: center;
+    }
 
-        li{
-            background: var(--flame);
-            color: var(--warm-white);
-            padding: .4em .8em;
-            border-radius: 2em;
-        }
+    ul li,
+    #submitButton {
+        width: fit-content;
+        background: var(--flame);
+        color: var(--warm-white);
+        padding: .4em .8em;
+        border-radius: 2em;
+    }
 
-        li:hover{
-            opacity: 0.9;
-        }
+    li:hover {
+        opacity: 0.9;
     }
 
     .post-box {
@@ -36,18 +67,35 @@
             align-items: center;
         }
 
-        button {
+        #submitButton {
             margin: 1em;
-            background: var(--hover-warm-white);
-            padding: .5em 1em;
-            border-radius: 4em;
-            width: fit-content;
-        }
-
-        button:hover{
-            color: var(--flame);
-            background: var(--charcoal-muted);
         }
     }
 
+}
+
+@media only screen and (max-width: 900px) {
+
+    .middle {
+
+        font-size: smaller;
+
+        ul {
+            margin: 1em;
+            display: flex;
+            justify-content: start;
+            gap: 1em;
+            align-items: center;
+        }
+
+        ul li,
+        #submitButton {
+            width: fit-content;
+            background: var(--flame);
+            color: var(--warm-white);
+            padding: .4em .8em;
+            border-radius: 2em;
+        }
+
+    }
 }
