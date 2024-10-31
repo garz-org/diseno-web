@@ -6,53 +6,34 @@
 
 .middle {
 
-    .radio-label input[type="radio"] {
-        display: none;
-    }
-
-    .custom-radio {
-        display: inline-block;
-        width: 20px;
-        height: 20px;
-        border-radius: 50%;
-        border: 2px solid #007bff;
-        background-color: white;
-        position: relative;
-        cursor: pointer;
-        margin-right: 8px;
-    }
-
-    .radio-label input[type="radio"]:checked+.custom-radio::after {
-        content: "";
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        width: 10px;
-        height: 10px;
-        background-color: #007bff;
-        border-radius: 50%;
-        transform: translate(-50%, -50%);
-    }
-
-
     ul {
-        margin: 1em;
+        background-color: var(--warm-white);
+        border: .1em solid var(--hover-warm-white);
         display: flex;
         justify-content: space-around;
-        align-items: center;
+        align-items: center;        
+        max-width: fit-content;
+        li{
+            border-radius: 5%;
+
+            padding: .5em 1em;
+            gap: 4em;
+            margin: 1em;
+
+        }
     }
 
-    ul li,
+    li:hover{
+        background: var(--hover-warm-white);
+    }
+
+
     #submitButton {
         width: fit-content;
         background: var(--flame);
         color: var(--warm-white);
         padding: .4em .8em;
         border-radius: 2em;
-    }
-
-    li:hover {
-        opacity: 0.9;
     }
 
     .post-box {
