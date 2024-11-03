@@ -136,23 +136,27 @@
                     <div class="post-form" id="postForm">
 
                         <div>
+                            <div id="dropzone">
+                                <span>
+                                    Elige un archivo o arrastralo hasta aqui
+                                </span>
+                                <img id="media" alt="Image Preview" />
+                                <input type="file" id="fileInput" style="display: none;" />
+                            </div>
+                            <button id="removeButton" style="display: none;">Eliminar imagen</button>
+                        </div>
+
+                        <div>
                             <label for="title">Titulo</label>
                             <input type="text" id="title" placeholder="Pastel de carne...">
                         </div>
-                        
-                        <div>
-                            <div id="dropzone">
-                                Drag and drop an image here
-                                <img id="media" alt="Image Preview"/>
-                            </div>
-                            <input type="file" id="fileInput" style="display: none;"/>
-                        </div>
-                        
+
+
                         <div>
                             <label for="caption">Descripcion</label>
                             <textarea id="caption" cols="30" rows="1"></textarea>
                         </div>
-                        
+
                     </div>
 
                     <button type="submit" id="submitButton">Publicar</button>

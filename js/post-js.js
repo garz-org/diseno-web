@@ -1,6 +1,7 @@
 const dropzone = document.getElementById('dropzone');
 const fileInput = document.getElementById('fileInput');
 const media = document.getElementById('media');
+const removeButton = document.getElementById('removeButton');
 
 // Prevenir el comportamiento predeterminado de arrastrar y soltar
 ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
@@ -22,7 +23,6 @@ dropzone.addEventListener('drop', (e) => {
     if (files.length > 0 && files[0].type.startsWith('image/')) {
         const file = files[0];
         showPreview(file);
-
     }
 });
 
@@ -34,10 +34,22 @@ function showPreview(file) {
         media.src = reader.result;
         media.style.display = 'block';
         dropzone.style.border = 'none';
+        dropzone.style.objectFit = 'contain';
+        dropzone.querySelector('span').style.display = 'none';
+        removeButton.style.display = 'block';
     };
 }
+removeButton.addEventListener('click', () => {
+    media.src = '';
+    media.style.display = 'none';
+    dropzone.style.height = '25em';
+    dropzone.style.border = '2px dashed #aaa';
+    dropzone.querySelector('span').style.display = 'block';
+    removeButton.style.display = 'none';
+    fileInput.value = '';
+});
 
-// Opcional: permite también seleccionar archivos manualmente
+// Permite seleccionar archivos manualmente
 dropzone.addEventListener('click', () => fileInput.click());
 fileInput.addEventListener('change', () => {
     if (fileInput.files.length > 0) {

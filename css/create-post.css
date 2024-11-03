@@ -35,14 +35,69 @@
 
     .post-box {
         display: flex;
+        align-items: center;
         flex-direction: column;
+        font-size: smaller;
 
-        margin: 2em;
+        .post-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1em;
+        }
 
         .post-form div {
-            gap: 1em;
+            display: flex;
+            flex-direction: column;
+            gap: .2em;
+        }
+
+        #dropzone {
+            width: 25em;
+            height: 25em;
+            border: 2px dashed #aaa;
             display: flex;
             align-items: center;
+            justify-content: center;
+            color: #aaa;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        #dropzone.dragging {
+            border-color: #333;
+            color: #333;
+        }
+
+        #media {
+            max-width: 100%;
+            max-height: 100%;
+            display: none;
+            position: absolute;
+            object-fit: contain;
+            top: 0;
+            left: 0;
+            border: 2px dashed #aaa;
+        }
+
+        img {
+            height: 100%;
+        }
+
+        #removeButton {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            padding: 5px 10px;
+            background-color: #ff4d4d;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        #removeButton:hover {
+            background-color: #ff1a1a;
         }
 
         #submitButton {
@@ -50,31 +105,4 @@
         }
     }
 
-    #dropzone {
-        width: 300px;
-        height: 200px;
-        border: 2px dashed #aaa;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #aaa;
-        margin-bottom: 10px;
-        position: relative;
-        overflow: hidden;
-    }
-
-    #dropzone.dragging {
-        border-color: #333;
-        color: #333;
-    }
-
-    #media {
-        max-width: 100%;
-        max-height: 100%;
-        display: none;
-        position: absolute;
-        top: 0;
-        left: 0;
-        border: 2px dashed #aaa;
-    }
 }
