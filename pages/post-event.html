@@ -135,21 +135,28 @@
                 <div class="post-box">
                     <div class="post-form" id="postForm">
 
+                        <div id="dropzone">
+                            <span>
+                                Elige un archivo o arrastralo hasta aqui
+                            </span>
+                            <img id="media" alt="Image Preview" />
+                            <input type="file" id="fileInput" style="display: none;" />
+                        </div>
+
+                        <div class="data-input-container">
+                            <button id="removeButton" style="display: none;">Eliminar imagen</button>
+                        </div>
+
                         <div class="data-input-container">
                             <label for="title">Titulo</label>
                             <input type="text" id="title" placeholder="Juntada de chefs">
                         </div>
-                        
-                        <div class="data-input-container">
-                            <label for="media">Foto</label>
-                            <input type="file" id="media" placeholder="Selecciona tu archivo">
-                        </div>
-                        
+
                         <div class="data-input-container">
                             <label for="caption">Descripcion</label>
                             <textarea id="caption" cols="30" rows="1"></textarea>
                         </div>
-                        
+
                         <div class="data-input-container">
                             <label for="start-date">Fecha de Inicio</label>
                             <input type="datetime-local" id="start-date">
@@ -166,12 +173,14 @@
 
                     </div>
 
-                    
+
                 </div>
             </div>
         </div>
 
     </main>
+    <script src="../js/post-js.js"></script>
+
 </body>
 
 </html>

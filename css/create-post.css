@@ -147,6 +147,7 @@
             transition-delay: calc(0.1 * attr(data-idx integer));
         }
 
+        
         #removeButton,
         #submitButton {
             width: fit-content;
