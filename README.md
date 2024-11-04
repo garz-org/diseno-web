@@ -2,9 +2,6 @@ TODO
 
 general:
 - hacer bilingue
-
-homepage/feed:
-- hacer que la foto quede grande en dispositivos pequeños
-- hacer likes y comentarios como botones
-- hacer barra de busqueda en dispositivos pequeños
-- hacer ejemplos de usuario/grupo en barra de busqueda
+- hacer los campos de los posts que ocupen toda la ventana
+- hacer vista de post con comentarios
+- hacer estrellas para interacciones
