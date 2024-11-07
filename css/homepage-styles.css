@@ -10,6 +10,7 @@ nav {
 }
 
 .search {
+    display: none;
     margin-top: 90px;
     height: 100vh;
     width: 21vw;
@@ -19,6 +20,7 @@ nav {
     padding: .9em;
     gap: 1em;
     border-radius: 1em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 .searchbar {
@@ -29,7 +31,13 @@ nav {
     padding: 0.5em 1em;
     border-radius: 12px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    width: 100%;
+}
+
+.search-head{
+    gap: .8em;
+    display: flex;
+    align-items: center;
+    margin-bottom: .9em;
 }
 
 .searchbar input {
@@ -56,7 +64,7 @@ nav {
 }
 
 .searchbar:focus-within {
-    border: 2px solid #d1cfe2;
+    border: 1px solid #d1cfe2;
 }
 
 
@@ -370,8 +378,9 @@ button {
         }
     }
 
-
-
+    .search{
+        width: 60vw;
+    }
     .middle {
         grid-area: middle;
 
