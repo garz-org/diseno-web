@@ -12,6 +12,83 @@ nav {
     }
 }
 
+
+.search {
+    display: none;
+    margin-top: 90px;
+    height: 100vh;
+    width: 21vw;
+    background-color: var(--warm-white);
+    position: fixed;
+    top: 0;
+    padding: .9em;
+    gap: 1em;
+    border-radius: 1em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.searchbar {
+    background-color: var(--warm-white);
+    display: flex;
+    gap: 0.9em;
+    align-items: center;
+    padding: 0.5em 1em;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-head{
+    gap: .8em;
+    display: flex;
+    align-items: center;
+    margin-bottom: .9em;
+}
+
+.searchbar input {
+    border: none;
+    background-color: transparent;
+    outline: none;
+    font-size: 1em;
+    color: #333;
+    width: 100%;
+}
+
+.searchbar input::placeholder {
+    color: #aaa;
+}
+
+.searchbar svg {
+    fill: #888;
+    width: 1.2em;
+    height: 1.2em;
+}
+
+.searchbar input:focus+svg {
+    fill: #333;
+}
+
+.searchbar:focus-within {
+    border: 1px solid #d1cfe2;
+}
+
+
+.search-results {
+    border-radius: 6px;
+    margin: .2em;
+
+    li {
+        border: 1px solid var(--hover-warm-white);
+        padding: .6em;
+    }
+
+    li:hover {
+        background-color: var(--hover-warm-white);
+        border-radius: 6px;
+
+    }
+}
+
+
 .container {
     display: grid;
     height: 100vh;
