@@ -291,11 +291,6 @@ button {
 }
 
 
-.container {
-    grid-template-columns: auto 1fr;
-    grid-template-areas:
-        "navbar middle";
-}
 
 .middle {
     grid-area: middle;
@@ -393,7 +388,4 @@ button {
             opacity: .9;
         }
     }
-
-
-
 }
