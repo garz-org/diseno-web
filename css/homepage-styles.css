@@ -187,8 +187,6 @@ button {
                 align-items: center;
             }
 
-
-
             button {
                 padding: .3em;
                 border: .01em solid var(--hover-warm-white);
