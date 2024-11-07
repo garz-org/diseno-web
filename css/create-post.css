@@ -318,8 +318,44 @@ button {
             color: var(--flame);
             opacity: .9;
         }
+
+        .data-input-container {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 1em;
+            font-family: Arial, sans-serif;
+        }
+
+        .data-input-container label {
+            font-weight: bold;
+            color: #5d5b6a;
+            margin-bottom: 0.5em;
+            font-size: 1.1em;
+        }
+
+        .data-input-container input[type="text"],
+        .data-input-container input[type="datetime-local"],
+        .data-input-container textarea {
+            padding: 10px;
+            border: 2px solid #d1cfe2;
+            border-radius: 8px;
+            background-color: #f4f3f9;
+            font-size: 1em;
+            color: #333;
+            resize: none;
+        }
+
+        .data-input-container input[type="text"]:focus,
+        .data-input-container input[type="datetime-local"]:focus,
+        .data-input-container textarea:focus {
+            border-color: #a8a4d4;
+            outline: none;
+        }
+
+        .data-input-container input[type="text"]::placeholder,
+        .data-input-container input[type="datetime-local"]::placeholder {
+            color: #b0aec7;
+        }
+
     }
-
-
-
 }
