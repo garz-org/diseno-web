@@ -7,8 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="author" content="GARZ">
     <link rel="stylesheet" href="../css/pineat-styles.css">
-    <link rel="stylesheet" href="../css/homepage-styles.css">
-    <link rel="stylesheet" href="../css/sidebar-styles.css">
+    <link rel="stylesheet" href="../css/create-post.css">
     <title>PinEat</title>
 </head>
 
@@ -120,11 +119,61 @@
                     </a>
                 </div>
             </nav>
-            
+            <div class="middle">
+                <ul>
+                    <li>
+                        <a href="../pages/post-recipe.html">Receta</a>
+                    </li>
+                    <li class="active">
+                        <a href="../pages/post-review.html">Reseña</a>
+                    </li>
+                    <li>
+                        <a href="../pages/post-event.html">Evento</a>
+                    </li>
+                </ul>
+                <div class="post-box">
+                    <div class="post-form" id="postForm">
+
+                        <div id="dropzone">
+                            <span>
+                                Elige un archivo o arrastralo hasta aqui
+                            </span>
+                            <img id="media" alt="Image Preview" />
+                            <input type="file" id="fileInput" style="display: none;" />
+                        </div>
+
+                        <div class="data-input-container">
+                            <button id="removeButton" style="display: none;">Eliminar imagen</button>
+                        </div>
+
+                        <div class="data-input-container">
+                            <label for="title">Titulo</label>
+                            <input type="text" id="title" placeholder="Pastel de carne...">
+                        </div>
+
+
+                        <div class="data-input-container">
+                            <label for="caption">Descripcion</label>
+                            <textarea id="caption" cols="30" rows="1"></textarea>
+                        </div>
+
+                        <div class="data-input-container">
+                            <label for="location">Ubicacion</label>
+                            <input type="text" id="location" placeholder="Ubicacion">
+                        </div>
+
+                        <div class="data-input-container">
+                            <button type="submit" id="submitButton">Publicar</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
         </div>
 
     </main>
-    <script src="../js/layout.js"></script>
+    <script src="../js/post-js.js"></script>
+
 </body>
 
 </html>
