@@ -314,10 +314,10 @@ button {
             padding: .5em 1em;
             border: .1em solid var(--hover-warm-white);
 
-            a{
-                display: block; 
+            a {
+                display: block;
             }
-            
+
         }
 
 
@@ -437,4 +437,25 @@ button {
         }
 
     }
+
+    .rating {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+
+        p {
+            display: none;
+        }
+    }
+
+    .star {
+        font-size: 2rem;
+        color: #ccc;
+    }
+
+    .star.selected {
+        color: var(--flame);
+        
+    }
+
 }
