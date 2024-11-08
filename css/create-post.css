@@ -277,6 +277,11 @@ button {
         }
     }
 
+    .search {
+        width: 60vw;
+        z-index: 100;
+    }
+
     .middle {
 
         display: flex;
@@ -454,7 +459,7 @@ button {
 
     .star.selected {
         color: var(--flame);
-        
+
     }
 
 }
