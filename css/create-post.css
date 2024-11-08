@@ -1,4 +1,3 @@
-
 nav {
     position: sticky;
     max-height: 100dvh;
@@ -36,7 +35,7 @@ nav {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.search-head{
+.search-head {
     gap: .8em;
     display: flex;
     align-items: center;
@@ -314,7 +313,13 @@ button {
             width: 100%;
             padding: .5em 1em;
             border: .1em solid var(--hover-warm-white);
+
+            a{
+                display: block; 
+            }
+            
         }
+
 
         li:hover,
         li.active {
