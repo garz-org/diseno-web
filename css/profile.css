@@ -103,7 +103,7 @@ button {
 
     .container {
         min-height: fit-content;
-        grid-template-columns: auto 1fr .5fr;
+        grid-template-columns: auto 1fr;
         grid-template-areas:
             "navbar middle right";
 
@@ -177,8 +177,6 @@ button {
         }
     }
 }
-
-
 
 @media only screen and (max-width: 900px) {
     .container {
@@ -270,4 +268,94 @@ button {
     .search {
         width: 60vw;
     }
+
+    .profile-header{
+
+        button{
+            font-size: smaller;
+        }
+
+        #nombre_Persona{
+            font-size: smaller;
+        }
+
+        .info{
+            font-size: smaller;
+        }
+        
+        img{
+            width: 8em;
+            height: 8em;
+        }
+        .photo{
+            display: flex;
+            align-items: center;
+        }
+    }
+}
+
+.profile-container {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "header"
+        "posts";
+}
+
+.profile-header {
+    font-size: smaller;
+    grid-area: header;
+    display: flex;
+    flex-direction: row;
+
+    border-bottom: .01em solid var(--hover-warm-white);
+
+    
+}
+
+
+
+img {
+    width: 200px;
+    height: 200px;
+}
+
+.info {
+    margin-top: 2.5em;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.numbers,
+.user {
+
+    align-items: center;
+    display: flex;
+    gap: 2em;
+
+    button {
+        width: fit-content;
+        margin: .1em;
+        padding: 5px 10px;
+        background-color: var(--flame);
+        color: var(--warm-white);
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        border: 1px solid var(--flame);
+    }
+
+    button:hover {
+        opacity: .9;
+    }
+
+    #nombre_Persona {
+        font-size: x-large;
+    }
+}
+
+.posts {
+    grid-area: posts;
 }
