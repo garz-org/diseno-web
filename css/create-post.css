@@ -1,10 +1,8 @@
-
 nav {
     position: sticky;
     max-height: 100dvh;
     left: 0;
     top: 0;
-    z-index: 100000;
 
     button {
         width: 100%;
@@ -36,7 +34,7 @@ nav {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.search-head{
+.search-head {
     gap: .8em;
     display: flex;
     align-items: center;
@@ -279,6 +277,11 @@ button {
         }
     }
 
+    .search {
+        width: 60vw;
+        z-index: 100;
+    }
+
     .middle {
 
         display: flex;
@@ -314,7 +317,13 @@ button {
             width: 100%;
             padding: .5em 1em;
             border: .1em solid var(--hover-warm-white);
+
+            a {
+                display: block;
+            }
+
         }
+
 
         li:hover,
         li.active {
@@ -392,8 +401,65 @@ button {
             color: var(--flame);
             opacity: .9;
         }
+
+        .data-input-container {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 1em;
+            font-family: Arial, sans-serif;
+        }
+
+        .data-input-container label {
+            font-weight: bold;
+            color: #5d5b6a;
+            margin-bottom: 0.5em;
+            font-size: 1.1em;
+        }
+
+        .data-input-container input[type="text"],
+        .data-input-container input[type="datetime-local"],
+        .data-input-container textarea {
+            padding: 10px;
+            border: 2px solid #d1cfe2;
+            border-radius: 8px;
+            background-color: #f4f3f9;
+            font-size: 1em;
+            color: #333;
+            resize: none;
+        }
+
+        .data-input-container input[type="text"]:focus,
+        .data-input-container input[type="datetime-local"]:focus,
+        .data-input-container textarea:focus {
+            border-color: #a8a4d4;
+            outline: none;
+        }
+
+        .data-input-container input[type="text"]::placeholder,
+        .data-input-container input[type="datetime-local"]::placeholder {
+            color: #b0aec7;
+        }
+
     }
 
+    .rating {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
 
+        p {
+            display: none;
+        }
+    }
+
+    .star {
+        font-size: 2.5rem;
+        color: #ccc;
+    }
+
+    .star.selected {
+        color: var(--flame);
+
+    }
 
 }

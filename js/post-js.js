@@ -1,3 +1,5 @@
+// MANIPULACION DE DRAG AND DROP E IMAGENES
+
 const dropzone = document.getElementById('dropzone');
 const fileInput = document.getElementById('fileInput');
 const media = document.getElementById('media');
@@ -56,3 +58,32 @@ fileInput.addEventListener('change', () => {
         showPreview(fileInput.files[0]);
     }
 });
+
+
+// ESTRELLAS
+
+const stars = document.querySelectorAll('.star');
+const ratingValue = document.getElementById('rating-value');
+let currentRating = 0;
+
+stars.forEach((star, index) => {
+    star.addEventListener('mouseover', () => {
+        highlightStars(index + 1); // Resalta la estrella actual y todas las anteriores
+    });
+
+    star.addEventListener('click', () => {
+        currentRating = index + 1;
+        ratingValue.textContent = `Calificación: ${currentRating}`;
+        highlightStars(currentRating); // Fija la calificación seleccionada
+    });
+
+    star.addEventListener('mouseout', () => {
+        highlightStars(currentRating); // Restablece las estrellas según la calificación seleccionada
+    });
+});
+
+function highlightStars(rating) {
+    stars.forEach((star, index) => {
+        star.classList.toggle('selected', index < rating); // Solo colorea hasta el rating actual
+    });
+}

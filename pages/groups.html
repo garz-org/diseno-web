@@ -30,7 +30,7 @@
                             <span>Inicio</span>
                         </a>
                     </li>
-                    <li title="Búsqueda">
+                    <li title="Búsqueda" id="search">
                         <a href="#">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
                                 fill="currentColor">
@@ -74,18 +74,18 @@
                         </a>
                     </li>
                     <li title="Mensajes">
-                        <a href="../pages/messages.html">
+                        <a href="#">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
                                 fill="currentColor">
                                 <path
                                     d="M10 3H14C18.4183 3 22 6.58172 22 11C22 15.4183 18.4183 19 14 19V22.5C9 20.5 2 17.5 2 11C2 6.58172 5.58172 3 10 3ZM12 17H14C17.3137 17 20 14.3137 20 11C20 7.68629 17.3137 5 14 5H10C6.68629 5 4 7.68629 4 11C4 14.61 6.46208 16.9656 12 19.4798V17Z">
                                 </path>
                             </svg>
-                            <span>Mensajes</span> <!--DIVIDIR EN GRUPOS Y DMS-->
+                            <span>Mensajes</span>
                         </a>
                     </li>
                     <li title="Notificaciones">
-                        <a href="../pages/notifications.html">
+                        <a href="#">
                             <div class="notification-bubble-phones">
                                 <span>+9</span>
                             </div>
@@ -119,7 +119,40 @@
                     </a>
                 </div>
             </nav>
-            
+            <div class="search" id="search-bar">
+                <div class="search-head">
+                    <div class="searchbar">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+                            fill="currentColor">
+                            <path
+                                d="M18.031 16.6168L22.3137 20.8995L20.8995 22.3137L16.6168 18.031C15.0769 19.263 13.124 20 11 20C6.032 20 2 15.968 2 11C2 6.032 6.032 2 11 2C15.968 2 20 6.032 20 11C20 13.124 19.263 15.0769 18.031 16.6168ZM16.0247 15.8748C17.2475 14.6146 18 12.8956 18 11C18 7.1325 14.8675 4 11 4C7.1325 4 4 7.1325 4 11C4 14.8675 7.1325 18 11 18C12.8956 18 14.6146 17.2475 15.8748 16.0247L16.0247 15.8748Z">
+                            </path>
+                        </svg>
+                        <input type="search">
+                    </div>
+
+                    <button id="close-search-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="#052A30">
+                            <path
+                                d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z" />
+                        </svg>
+
+                    </button>
+                </div>
+
+
+                <div class="search-results">
+                    <ul>
+                        <li>
+                            <a href="#">Persona</a>
+                        </li>
+                        <li>
+                            <a href="#">Grupo</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </div>
 
     </main>
