@@ -1,3 +1,5 @@
+// MANIPULACION DE DRAG AND DROP E IMAGENES
+
 const dropzone = document.getElementById('dropzone');
 const fileInput = document.getElementById('fileInput');
 const media = document.getElementById('media');
@@ -59,6 +61,7 @@ fileInput.addEventListener('change', () => {
 
 
 // ESTRELLAS
+
 const stars = document.querySelectorAll('.star');
 const ratingValue = document.getElementById('rating-value');
 let currentRating = 0;
@@ -71,7 +74,7 @@ stars.forEach((star, index) => {
     star.addEventListener('click', () => {
         currentRating = index + 1;
         ratingValue.textContent = `Calificación: ${currentRating}`;
-        highlightStars(currentRating); // Fijamos la calificación seleccionada
+        highlightStars(currentRating); // Fija la calificación seleccionada
     });
 
     star.addEventListener('mouseout', () => {
