@@ -13,7 +13,7 @@
 
 <body>
     <main>
-        <div class="container">
+        <div class="container" id="container">
             <nav>
                 <a href="../pages/homepage.html">
                     <img src="../images/examples/pineatNPNG.png" alt="Logo PinEat">
@@ -170,7 +170,6 @@
                             <a href="#"><span id="numero-publicaciones">#</span> publicaciones</a>
                             <a href="#"><span id="numero-amigos">#</span> amigos</a>
                             <a href="#"><span id="numero-grupos">#</span> grupos</a>
-                            <a href="#"><span id="numero-eventos">#</span> eventos</a>
                         </div>
 
                         <div class="biografia_Persona">
@@ -182,8 +181,11 @@
                 </div>
 
                 <div class="friends">
-                    <a href="../pages/profile.html"><span>amigo 1</span></a>
-                    <a href="../pages/profile.html"><span>amigo 2</span></a>
+                    <span class="title">Amigos</span>
+                    <a href="../pages/profile.html">
+                        <span>Amigo 1</span>
+                    </a>
+                    <a href="../pages/profile.html"><span>Amigo 2</span></a>
                 </div>
 
                 <div class="posts-container">
@@ -218,6 +220,7 @@
         </div>
 
     </main>
+    <script src="../js/profile.js"></script>
     <script src="../js/layout.js"></script>
 </body>
 

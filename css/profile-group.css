@@ -376,3 +376,25 @@ img {
     aspect-ratio: 1/1;
     object-fit: cover;
 }
+
+
+#friends, #gropus, #events{
+    position: absolute;
+    z-index: 100;
+    align-self: center;
+    justify-self: center;
+    background-color: var(--warm-white);
+    border: .01em solid var(--hover-warm-white);
+    min-height: 20em;
+    min-width: 15em;
+    border-radius: 2em;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 10px 5px 5px #0000007e;
+    display: none;
+}
+
+.blur{
+    backdrop-filter: blur(.4rem);
+}
