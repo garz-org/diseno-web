@@ -275,7 +275,7 @@ button {
             font-size: smaller;
         }
 
-        #nombre_Persona {
+        #nombre_Persona, #nombre_Grupo {
             font-size: smaller;
         }
 
@@ -350,7 +350,7 @@ img {
         opacity: .9;
     }
 
-    #nombre_Persona {
+    #nombre_Persona, #nombre_Grupo {
         font-size: x-large;
     }
 }
