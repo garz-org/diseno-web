@@ -1,4 +1,3 @@
-
 nav {
     position: sticky;
     max-height: 100dvh;
@@ -33,7 +32,7 @@ nav {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.search-head{
+.search-head {
     gap: .8em;
     display: flex;
     align-items: center;
@@ -239,9 +238,9 @@ button {
         padding: 1.5em 2em;
         border-left: .01em solid var(--hover-warm-white);
 
-        div {
-            display: flex;
+        .groups, .events {
             justify-content: space-between;
+            display: flex;
             align-items: center;
         }
 
@@ -254,7 +253,6 @@ button {
 
             display: flex;
             align-items: center;
-            justify-content: space-between;
             padding: .5em;
 
             .group-info {
@@ -278,6 +276,12 @@ button {
 
             span {
                 font-size: small;
+            }
+
+            a {
+                align-items: center;
+                width: 100%;
+                display: block;
             }
         }
 
@@ -376,9 +380,10 @@ button {
         }
     }
 
-    .search{
+    .search {
         width: 60vw;
     }
+
     .middle {
         grid-area: middle;
 
