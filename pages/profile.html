@@ -7,13 +7,13 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="author" content="GARZ">
     <link rel="stylesheet" href="../css/pineat-styles.css">
-    <link rel="stylesheet" href="../css/profile.css">
+    <link rel="stylesheet" href="../css/profile-group.css">
     <title>PinEat</title>
 </head>
 
 <body>
     <main>
-        <div class="container">
+        <div class="container" id="container">
             <nav>
                 <a href="../pages/homepage.html">
                     <img src="../images/examples/pineatNPNG.png" alt="Logo PinEat">
@@ -168,8 +168,8 @@
                         </div>
                         <div class="numbers">
                             <a href="#"><span id="numero-publicaciones">#</span> publicaciones</a>
-                            <a href="../pages/friends.html"><span id="numero-amigos">#</span> amigos</a>
-                            <a href="../pages/groups.html"><span id="numero-grupos">#</span> grupos</a>
+                            <a href="#"><span id="numero-amigos">#</span> amigos</a>
+                            <a href="#"><span id="numero-grupos">#</span> grupos</a>
                         </div>
 
                         <div class="biografia_Persona">
@@ -178,6 +178,14 @@
                             Alias totam aliquid eveniet!
                         </div>
                     </div>
+                </div>
+
+                <div class="friends">
+                    <span class="title">Amigos</span>
+                    <a href="../pages/profile.html">
+                        <span>Amigo 1</span>
+                    </a>
+                    <a href="../pages/profile.html"><span>Amigo 2</span></a>
                 </div>
 
                 <div class="posts-container">
@@ -212,6 +220,7 @@
         </div>
 
     </main>
+    <script src="../js/profile.js"></script>
     <script src="../js/layout.js"></script>
 </body>
 
