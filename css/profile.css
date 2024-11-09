@@ -292,6 +292,7 @@ button {
             display: flex;
             align-items: center;
         }
+
     }
 }
 
@@ -371,7 +372,7 @@ img {
 
 .post img {
     width: 100%;
-    height: 200px;
+    aspect-ratio: 1/1;
     object-fit: cover;
 
 }
