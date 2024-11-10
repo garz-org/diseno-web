@@ -7,13 +7,13 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="author" content="GARZ">
     <link rel="stylesheet" href="../css/pineat-styles.css">
-    <link rel="stylesheet" href="../css/homepage-styles.css">
+    <link rel="stylesheet" href="../css/edit-profile.css">
     <title>PinEat</title>
 </head>
 
 <body>
     <main>
-        <div class="container">
+        <div class="container" id="container">
             <nav>
                 <a href="../pages/homepage.html">
                     <img src="../images/examples/pineatNPNG.png" alt="Logo PinEat">
@@ -153,6 +153,48 @@
                     </ul>
                 </div>
             </div>
+            <div class="middle">
+                <div class="profile-edit-container">
+                    <h2>Editar Perfil</h2>
+
+                    <form id="profile-form">
+                        <div class="form-group">
+                            <label for="first-name">Nombre:</label>
+                            <input type="text" id="nombre" placeholder="Nombre">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="last-name">Apellido:</label>
+                            <input type="text" id="apellido" placeholder="Apellido">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bio">Biografía:</label>
+                            <textarea id="biografia" placeholder="Escribe algo sobre ti..." rows="4"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="profile-photo">Foto de Perfil:</label>
+                            <input type="file" id="profile-photo" accept="image/*">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Perfil Público:</label>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="profile-privacy">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+
+                        <button type="button">Guardar cambios</button>
+                    </form>
+
+                    <div id="confirmation-message">¡Perfil guardado exitosamente!</div> <!-- agregar .hidden normalmente, sacar .hidden cuando sea exitoso-->
+                </div>
+
+            </div>
+
+
         </div>
 
     </main>

@@ -7,13 +7,13 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="author" content="GARZ">
     <link rel="stylesheet" href="../css/pineat-styles.css">
-    <link rel="stylesheet" href="../css/profile.css">
+    <link rel="stylesheet" href="../css/profile-group.css">
     <title>PinEat</title>
 </head>
 
 <body>
     <main>
-        <div class="container">
+        <div class="container" id="container">
             <nav>
                 <a href="../pages/homepage.html">
                     <img src="../images/examples/pineatNPNG.png" alt="Logo PinEat">
@@ -163,13 +163,15 @@
 
                         <div class="user">
                             <span id="nombre_Persona">Username</span>
-                            <button id="edit-profile-btn">Editar perfil</button>
+                            <a href="../pages/edit-profile.html">
+                                <button id="edit-profile-btn">Editar perfil</button>
+                            </a>
                             <button id="logout-btn">Cerrar Sesion</button>
                         </div>
                         <div class="numbers">
-                            <a href="#"><span id="numero-publicaciones">#</span> publicaciones</a>
-                            <a href="../pages/friends.html"><span id="numero-amigos">#</span> amigos</a>
-                            <a href="../pages/groups.html"><span id="numero-grupos">#</span> grupos</a>
+                            <p><span id="numero-publicaciones">#</span> publicaciones</p>
+                            <p><span id="numero-amigos">#</span> amigos</p>
+                            <p><span id="numero-grupos">#</span> grupos</p>
                         </div>
 
                         <div class="biografia_Persona">
@@ -183,17 +185,17 @@
                 <div class="posts-container">
                     <div class="posts">
                         <div class="post">
-                            <a href="#">
+                            <a href="../pages/recipe.html">
                                 <img id="media_Publicacion" src="../images/examples/food1.jpg">
                             </a>
                         </div>
                         <div class="post">
-                            <a href="#">
+                            <a href="../pages/review.html">
                                 <img id="media_Publicacion" src="../images/examples/food2.jpg">
                             </a>
                         </div>
                         <div class="post">
-                            <a href="#">
+                            <a href="../pages/event.html">
                                 <img id="media_Publicacion" src="../images/examples/food3.jpg">
                             </a>
                         </div>
@@ -212,6 +214,7 @@
         </div>
 
     </main>
+    <script src="../js/profile.js"></script>
     <script src="../js/layout.js"></script>
 </body>
 
