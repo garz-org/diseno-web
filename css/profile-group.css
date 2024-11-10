@@ -380,6 +380,8 @@ img {
 
 
 .popups {
+    color: var(--black-olive);
+    font-size: smaller;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -387,32 +389,47 @@ img {
 
 #friends-btn,
 #groups-btn,
-#events-btn {
+#events-btn, 
+#members-btn {
     background-color: var(--warm-white);
     border: none;
     outline: none;
     color: var(--black-olive);
 }
 
+.popup-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: .4em .8em;
+    border-bottom: .01em solid var(--hover-warm-white);
+}
+
+.popup-title{
+    text-align: center;
+    margin: .4em;
+}
 
 #friends,
 #groups,
-#events {
-    position: absolute;
+#events,
+#members{
+    position: fixed;
     z-index: 1000;
-    min-width: 30em;
+    min-width: fit-content;
+    max-width: fit-content;
+    min-height: 30em;
     max-height: 30em;
     background-color: var(--warm-white);
     border: .01em solid var(--hover-warm-white);
     top: 5em;
     scroll-behavior: smooth;
     overflow-y: scroll;
-    width: 10em;
     display: none;
-    padding: .2em;
-    border-radius: .5em;
+    padding: .8em;
+    border-radius: .8em;
     box-shadow: 0px 2px 5px 5px rgba(0, 0, 0, 0.1);
-
+    gap: .5em;
 }
 
 .blur {
@@ -422,7 +439,8 @@ img {
 
 .friend a,
 .group a,
-.event a {
+.event a,
+.member a{
     display: flex;
     align-items: center;
     gap: .5em;
@@ -437,6 +455,7 @@ img {
 
 .friend:hover,
 .group:hover,
-.event:hover {
+.event:hover,
+.member:hover {
     background-color: var(--hover-warm-white);
 }
