@@ -387,7 +387,8 @@ img {
 
 #friends-btn,
 #groups-btn,
-#events-btn {
+#events-btn, 
+#members-btn {
     background-color: var(--warm-white);
     border: none;
     outline: none;
@@ -397,7 +398,8 @@ img {
 
 #friends,
 #groups,
-#events {
+#events,
+#members{
     position: absolute;
     z-index: 1000;
     min-width: 30em;
@@ -422,7 +424,8 @@ img {
 
 .friend a,
 .group a,
-.event a {
+.event a,
+.member a{
     display: flex;
     align-items: center;
     gap: .5em;
@@ -437,6 +440,7 @@ img {
 
 .friend:hover,
 .group:hover,
-.event:hover {
+.event:hover,
+.member:hover {
     background-color: var(--hover-warm-white);
 }
