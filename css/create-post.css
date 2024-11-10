@@ -46,7 +46,7 @@ nav {
     background-color: transparent;
     outline: none;
     font-size: 1em;
-    color: #333;
+    color: var(--black-olive);
     width: 100%;
 }
 
@@ -61,7 +61,7 @@ nav {
 }
 
 .searchbar input:focus+svg {
-    fill: #333;
+    fill: var(--black-olive);
 }
 
 .searchbar:focus-within {
@@ -294,6 +294,7 @@ button {
 
 
 .container {
+
     grid-template-columns: auto 1fr;
     grid-template-areas:
         "navbar middle";
@@ -396,8 +397,6 @@ button {
 
         #removeButton:hover,
         #submitButton:hover {
-            background-color: var(--warm-white);
-            color: var(--flame);
             opacity: .9;
         }
 
@@ -405,60 +404,106 @@ button {
             display: flex;
             flex-direction: column;
             margin-bottom: 1em;
-            font-family: Arial, sans-serif;
         }
 
-        .data-input-container label {
+        label {
             font-weight: bold;
             color: #5d5b6a;
             margin-bottom: 0.5em;
             font-size: 1.1em;
+            font-family: "Poppins", sans-serif;
         }
 
         .data-input-container input[type="text"],
         .data-input-container input[type="datetime-local"],
-        .data-input-container textarea {
+        .data-input-container textarea,
+        .selected-option {
             padding: 10px;
             border: 2px solid #d1cfe2;
             border-radius: 8px;
             background-color: #f4f3f9;
             font-size: 1em;
-            color: #333;
-            resize: none;
+            color: var(--black-olive);
+            font-family: "Poppins", sans-serif;
         }
 
         .data-input-container input[type="text"]:focus,
         .data-input-container input[type="datetime-local"]:focus,
-        .data-input-container textarea:focus {
+        .data-input-container textarea:focus,
+        .selected-option:focus {
             border-color: #a8a4d4;
             outline: none;
         }
 
         .data-input-container input[type="text"]::placeholder,
-        .data-input-container input[type="datetime-local"]::placeholder {
+        .data-input-container input[type="datetime-local"]::placeholder,
+        .data-input-container textarea::placeholder {
             color: #b0aec7;
         }
 
-    }
+        .custom-select {
+            display: flex;
+            flex-direction: column;
+            gap: .2em;
+            position: relative;
+            width: 100%;
+            font-family: "Poppins", sans-serif;
+            color: var(--black-olive);
+            cursor: pointer;
+        }
 
-    .rating {
-        display: flex;
-        align-items: center;
-        cursor: pointer;
+        .selected-option {
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 2px solid #d1cfe2;
+            border-radius: 8px;
+            background-color: #f4f3f9;
+            svg{
+                rotate: 180deg;
+            }
+        }
 
-        p {
+        .options-container {
+            display: none;
+            position: absolute;
+            bottom: 70%;
+            left: 0;
+            background-color: #f4f3f9;
+            border: 1px solid #d1cfe2;
+            border-radius: 8px;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .option {
+            padding: 10px;
+            cursor: pointer;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .option:hover {
+            background-color: #e2e0f0;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .rating p {
             display: none;
         }
+
+        .star {
+            font-size: 2.5rem;
+            color: #ccc;
+        }
+
+        .star.selected {
+            color: var(--flame);
+        }
     }
-
-    .star {
-        font-size: 2.5rem;
-        color: #ccc;
-    }
-
-    .star.selected {
-        color: var(--flame);
-
-    }
-
 }
