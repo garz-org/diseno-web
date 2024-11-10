@@ -1,7 +1,7 @@
 $(document).ready(function () {
     var token = localStorage.getItem("accessToken");
     if (token != null)
-        $(location).prop('href', '../pages/index.html');
+        $(location).prop('href', '../pages/homepage.html');
 
     $("#submitButton").click(function () {
         var data = {
