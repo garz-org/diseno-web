@@ -274,7 +274,8 @@ button {
             font-size: smaller;
         }
 
-        #nombre_Persona, #nombre_Grupo {
+        #nombre_Persona,
+        #nombre_Grupo {
             font-size: smaller;
         }
 
@@ -349,7 +350,8 @@ img {
         opacity: .9;
     }
 
-    #nombre_Persona, #nombre_Grupo {
+    #nombre_Persona,
+    #nombre_Grupo {
         font-size: x-large;
     }
 }
@@ -377,23 +379,64 @@ img {
 }
 
 
-#friends, #gropus, #events{
-    position: absolute;
-    z-index: 100;
-    align-self: center;
-    justify-self: center;
-    background-color: var(--warm-white);
-    border: .01em solid var(--hover-warm-white);
-    min-height: 20em;
-    min-width: 15em;
-    border-radius: 2em;
-    padding: 1em;
+.popups {
     display: flex;
-    flex-direction: column;
-    box-shadow: 10px 5px 5px #0000007e;
-    display: none;
+    align-items: center;
+    justify-content: center;
 }
 
-.blur{
-    backdrop-filter: blur(.4rem);
+#friends-btn,
+#groups-btn,
+#events-btn {
+    background-color: var(--warm-white);
+    border: none;
+    outline: none;
+    color: var(--black-olive);
+}
+
+
+#friends,
+#groups,
+#events {
+    position: absolute;
+    z-index: 1000;
+    min-width: 30em;
+    max-height: 30em;
+    background-color: var(--warm-white);
+    border: .01em solid var(--hover-warm-white);
+    top: 5em;
+    scroll-behavior: smooth;
+    overflow-y: scroll;
+    width: 10em;
+    display: none;
+    padding: .2em;
+    border-radius: .5em;
+    box-shadow: 0px 2px 5px 5px rgba(0, 0, 0, 0.1);
+
+}
+
+.blur {
+    filter: blur(5px);
+    background: 0px 2px 5px 5px rgba(0, 0, 0, 0.08);
+}
+
+.friend a,
+.group a,
+.event a {
+    display: flex;
+    align-items: center;
+    gap: .5em;
+    margin: .6em;
+
+    img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+    }
+}
+
+.friend:hover,
+.group:hover,
+.event:hover {
+    background-color: var(--hover-warm-white);
 }
