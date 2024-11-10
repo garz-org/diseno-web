@@ -380,6 +380,8 @@ img {
 
 
 .popups {
+    color: var(--black-olive);
+    font-size: smaller;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -395,6 +397,18 @@ img {
     color: var(--black-olive);
 }
 
+.popup-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: .4em .8em;
+    border-bottom: .01em solid var(--hover-warm-white);
+}
+
+.popup-title{
+    text-align: center;
+    margin: .4em;
+}
 
 #friends,
 #groups,
@@ -415,6 +429,7 @@ img {
     padding: .2em;
     border-radius: .5em;
     box-shadow: 0px 2px 5px 5px rgba(0, 0, 0, 0.1);
+    gap: .5em;
 
 }
 
