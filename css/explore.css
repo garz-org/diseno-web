@@ -1,12 +1,14 @@
 nav {
     position: sticky;
-    max-height: 100dvh;
+    max-height: 100vh;
+    left: 0;
     top: 0;
 
     button {
         width: 100%;
     }
 }
+
 
 .search {
     display: none;
@@ -83,9 +85,9 @@ nav {
     }
 }
 
+
 .container {
     display: grid;
-    height: 100vh;
     width: 100vw;
     background-color: var(--warm-white);
 
@@ -102,10 +104,10 @@ button {
 @media only screen and (min-width: 900px) {
 
     .container {
-        min-height: fit-content;
-        grid-template-columns: auto 1fr .5fr;
+        min-height: 100vh;
+        grid-template-columns: auto 1fr;
         grid-template-areas:
-            "navbar middle right";
+            "navbar middle";
 
         nav {
             img {
@@ -176,15 +178,24 @@ button {
             }
         }
     }
+
+    .middle {
+
+        grid-area: middle;
+
+
+        display: flex;
+        flex-direction: column;
+        margin: 0 5em;
+
+        border: .01em solid var(--hover-warm-white);
+    }
 }
-
-
 
 @media only screen and (max-width: 900px) {
     .container {
-        min-height: fit-content;
+        min-height: 100vh;
 
-        grid-template-rows: 2fr;
         grid-template-columns: auto 1fr;
         grid-template-areas:
             "navbar middle";
@@ -256,8 +267,6 @@ button {
             flex-direction: column;
         }
 
-
-
         div {
             a {
                 span {
@@ -269,5 +278,39 @@ button {
 
     .search {
         width: 60vw;
+        z-index: 100;
     }
+
+    .middle {
+
+        display: flex;
+        flex-direction: column;
+        font-size: small;
+
+    }
+}
+
+.container {
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+        "navbar middle";
+}
+
+.posts-container {
+    grid-area: posts;
+    display: flex;
+    top: 0;
+}
+
+.posts {
+    padding: .6em;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.post img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
 }
