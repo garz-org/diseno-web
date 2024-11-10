@@ -12,7 +12,7 @@ $(document).ready(function(){
             "password": password,
             "grant_type" : "password",
             "client_id" : 101,
-            "client_secret" : "Nb8iO1XUVQ8znsik0043FxBqKvjeQbNuCCtu1lN1"
+            "client_secret" : "Vn2oWYFX1rJK6nQvq9wrrE986CCpfo9JRptw3I2M"
         }
 
         jQuery.ajax({  
