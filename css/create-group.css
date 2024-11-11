@@ -254,8 +254,6 @@ button {
             flex-direction: column;
         }
 
-
-
         div {
             a {
                 span {
@@ -277,6 +275,7 @@ button {
 
 .post-box {
     border: .01em solid var(--hover-warm-white);
+    padding: 4em;
     display: flex;
     flex-direction: column;
     font-size: smaller;
@@ -292,6 +291,56 @@ button {
         display: flex;
         flex-direction: column;
         gap: .2em;
+    }
+
+    #dropzone {
+        width: 25em;
+        height: 25em;
+        border: 2px dashed var(--hover-warm-white);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--black-olive);
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    #dropzone.dragging {
+        border-color: var(--black-olive);
+    }
+
+    #media {
+        max-width: 100%;
+        max-height: 100%;
+        display: none;
+        position: absolute;
+        object-fit: contain;
+        top: 0;
+        left: 0;
+        border: 2px dashed var(--hover-warm-white);
+    }
+
+    img {
+        height: 100%;
+    }
+
+    #removeButton,
+    #submitButton {
+        width: fit-content;
+        margin: .1em;
+        padding: 5px 10px;
+        background-color: var(--flame);
+        color: var(--warm-white);
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        border: 1px solid var(--flame);
+    }
+
+    #removeButton:hover,
+    #submitButton:hover {
+        opacity: .9;
     }
 
     #submitButton {
@@ -345,16 +394,6 @@ button {
     .data-input-container textarea::placeholder {
         color: #b0aec7;
     }
-}
-
-.group-create-container {
-    background-color: var(--warm-white);
-    padding: 20px;
-    border: .01em solid var(--hover-warm-white);
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    width: 100%;
-    max-width: 400px;
 }
 
 h2 {

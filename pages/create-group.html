@@ -164,9 +164,16 @@
                             <input type="text" id="nombre_Grupo" placeholder="Escribe el nombre del grupo" required>
                         </div>
 
+                        <div id="dropzone">
+                            <span>
+                                Elige un archivo o arrastralo hasta aqui
+                            </span>
+                            <img id="media" alt="Image Preview" />
+                            <input type="file" id="fileInput" style="display: none;" />
+                        </div>
+
                         <div class="data-input-container">
-                            <label for="group-photo">Foto</label>
-                            <input type="file" id="foto_Grupo" accept="image/*">
+                            <button id="removeButton" style="display: none;">Eliminar imagen</button>
                         </div>
 
                         <div class="data-input-container">
@@ -274,6 +281,7 @@
     </main>
     <script src="../js/profile-group.js"></script>
     <script src="../js/layout.js"></script>
+    <script src="../js/post-js.js"></script>
 </body>
 
 </html>
