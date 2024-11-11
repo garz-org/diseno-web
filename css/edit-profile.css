@@ -300,7 +300,6 @@ button {
 
 .profile-edit-container {
     background-color: var(--warm-white);
-
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
@@ -308,18 +307,45 @@ button {
 }
 
 h2 {
+    margin-bottom: .6em;
     text-align: center;
     color: var(--black-olive);
 }
 
-.form-group {
-    margin-bottom: 15px;
+.data-input-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1em;
 }
 
 label {
-    display: block;
-    margin-bottom: 5px;
+    font-weight: bold;
+    color: #5d5b6a;
+    margin-bottom: 0.5em;
+    font-size: 1.1em;
+    font-family: "Poppins", sans-serif;
+}
+
+.data-input-container input[type="text"],
+.data-input-container textarea {
+    padding: 10px;
+    border: 2px solid #d1cfe2;
+    border-radius: 8px;
+    background-color: #f4f3f9;
+    font-size: 1em;
     color: var(--black-olive);
+    font-family: "Poppins", sans-serif;
+}
+
+.data-input-container input[type="text"]:focus,
+.data-input-container textarea:focus {
+    border-color: #a8a4d4;
+    outline: none;
+}
+
+.data-input-container input[type="text"]::placeholder,
+.data-input-container textarea::placeholder {
+    color: #b0aec7;
 }
 
 input[type="text"],
@@ -379,7 +405,6 @@ input:checked+.slider:before {
     transform: translateX(26px);
 }
 
-/* Botón */
 button {
     width: 100%;
     padding: 10px;

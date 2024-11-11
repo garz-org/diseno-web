@@ -274,23 +274,26 @@ button {
 }
 
 .post-box {
-    border: .01em solid var(--hover-warm-white);
-    padding: 4em;
+    background-color: var(--warm-white);
     display: flex;
-    flex-direction: column;
+    justify-content: center;
+    width: 100%;
     font-size: smaller;
-    width: 80%;
 
     .post-form {
         display: flex;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        width: 80%;
         flex-direction: column;
         gap: 1em;
+        margin: 1em;
     }
 
     .post-form .data-input-container {
         display: flex;
         flex-direction: column;
-        gap: .2em;
     }
 
     #dropzone {
@@ -396,9 +399,8 @@ button {
     }
 }
 
-h2 {
-    margin: 1em;
-    text-align: center;
+span.title {
+    font-size: xx-large;
     color: var(--black-olive);
 }
 
@@ -457,10 +459,14 @@ textarea {
 
 #friends-btn {
     background-color: var(--zomp);
-    border: none;
     width: fit-content;
-    outline: none;
+    margin: .1em;
+    padding: 5px 10px;
     color: var(--warm-white);
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid var(--zomp);
 }
 
 .popup-head {
