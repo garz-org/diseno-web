@@ -405,8 +405,7 @@ input:checked+.slider:before {
     transform: translateX(26px);
 }
 
-button {
-    width: 100%;
+.profile-edit-container button {
     padding: 10px;
     border: none;
     background-color: var(--flame);
@@ -416,7 +415,7 @@ button {
     cursor: pointer;
 }
 
-button:hover {
+.profile-edit-container button:hover {
     opacity: .9;
 }
 

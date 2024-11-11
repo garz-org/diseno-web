@@ -19,6 +19,7 @@ nav {
     padding: .9em;
     gap: 1em;
     border-radius: 1em;
+    z-index: 100;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
@@ -44,7 +45,7 @@ nav {
     background-color: transparent;
     outline: none;
     font-size: 1em;
-    color: #333;
+    color: var(--black-olive);
     width: 100%;
 }
 
@@ -59,7 +60,7 @@ nav {
 }
 
 .searchbar input:focus+svg {
-    fill: #333;
+    fill: var(--black-olive);
 }
 
 .searchbar:focus-within {
