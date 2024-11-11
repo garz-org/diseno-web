@@ -416,9 +416,9 @@ input[type="file"] {
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
+    font-size: small;
     box-sizing: border-box;
 }
-
 textarea {
     resize: vertical;
 }
