@@ -331,6 +331,12 @@ button {
         }
     }
 
+    .middle{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
     .post-box {
         display: flex;
         align-items: center;

@@ -84,6 +84,7 @@ nav {
 }
 
 .container {
+    min-height: 100vh;
     display: grid;
     width: 100vw;
     background-color: var(--warm-white);
@@ -101,7 +102,7 @@ button {
 @media only screen and (min-width: 900px) {
 
     .container {
-        min-height: fit-content;
+        min-height: 100vh;
         grid-template-columns: auto 1fr;
         grid-template-areas:
             "navbar middle right";
