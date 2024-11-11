@@ -8,6 +8,7 @@
     <meta name="author" content="GARZ">
     <link rel="stylesheet" href="../css/pineat-styles.css">
     <link rel="stylesheet" href="../css/edit-profile.css">
+    <link rel="stylesheet" href="../css/dropzone.css">
     <title>PinEat</title>
 </head>
 
@@ -158,28 +159,43 @@
                     <h2>Editar Perfil</h2>
 
                     <form id="profile-form">
-                        <div class="form-group">
-                            <label for="first-name">Nombre:</label>
-                            <input type="text" id="nombre" placeholder="Nombre">
+
+
+                        <div class="data-input-container">
+                            <label>Foto de perfil</label>
+                            <div id="dropzone">
+                                <span>
+                                    Elige un archivo o arrastralo hasta aqui
+                                </span>
+                                <img id="media" alt="Image Preview" />
+                                <input type="file" id="media_Publicacion" style="display: none;" />
+                            </div>
                         </div>
 
-                        <div class="form-group">
-                            <label for="last-name">Apellido:</label>
-                            <input type="text" id="apellido" placeholder="Apellido">
+                        <div class="data-input-container">
+                            <button id="removeButton" style="display: none;">Eliminar imagen</button>
                         </div>
 
-                        <div class="form-group">
-                            <label for="bio">Biografía:</label>
-                            <textarea id="biografia" placeholder="Escribe algo sobre ti..." rows="4"></textarea>
+
+                        <div class="data-input-container">
+                            <label for="nombre_Persona">Nombre</label>
+                            <input type="text" id="nombre_Persona" placeholder="Nombre">
                         </div>
 
-                        <div class="form-group">
-                            <label for="profile-photo">Foto de Perfil:</label>
-                            <input type="file" id="profile-photo" accept="image/*">
+                        <div class="data-input-container">
+                            <label for="apellido_Persona">Apellido</label>
+                            <input type="text" id="apellido_Persona" placeholder="Apellido">
                         </div>
 
-                        <div class="form-group">
-                            <label>Perfil Público:</label>
+                        <div class="data-input-container">
+                            <label for="biografia_Persona">Biografía</label>
+                            <textarea id="biografia_Persona" placeholder="Escribe algo sobre ti..." rows="4"></textarea>
+                        </div>
+
+
+
+                        <div class="data-input-container">
+                            <label>Perfil Público</label>
                             <label class="toggle-switch">
                                 <input type="checkbox" id="profile-privacy">
                                 <span class="slider"></span>
@@ -189,7 +205,8 @@
                         <button type="button">Guardar cambios</button>
                     </form>
 
-                    <div id="confirmation-message">¡Perfil guardado exitosamente!</div> <!-- agregar .hidden normalmente, sacar .hidden cuando sea exitoso-->
+                    <div id="confirmation-message">¡Perfil guardado exitosamente!</div>
+                    <!-- agregar .hidden normalmente, sacar .hidden cuando sea exitoso-->
                 </div>
 
             </div>
@@ -199,6 +216,7 @@
 
     </main>
     <script src="../js/layout.js"></script>
+    <script src="../js/dropzone.js"></script>
 </body>
 
 </html>

@@ -153,7 +153,7 @@
                     </ul>
                 </div>
             </div>
-            
+
             <div class="middle">
                 <ul>
                     <li>
@@ -169,12 +169,14 @@
                 <div class="post-box">
                     <div class="post-form" id="postForm">
 
-                        <div id="dropzone">
-                            <span>
-                                Elige un archivo o arrastralo hasta aqui
-                            </span>
-                            <img id="media" alt="Image Preview" />
-                            <input type="file" id="fileInput" style="display: none;" />
+                        <div class="data-input-container">
+                            <div id="dropzone">
+                                <span>
+                                    Elige un archivo o arrastralo hasta aqui
+                                </span>
+                                <img id="media" alt="Image Preview" />
+                                <input type="file" id="fileInput" style="display: none;" />
+                            </div>
                         </div>
 
                         <div class="data-input-container">
@@ -199,6 +201,24 @@
                         <div class="data-input-container">
                             <label for="end-date">Fecha de Finalizacion</label>
                             <input type="datetime-local" id="end-date">
+                        </div>
+
+                        <div class="data-input-container">
+                            <div class="custom-select">
+                                <label for="grupo_Publicacion">Grupo</label>
+                                <div class="selected-option">
+                                    <span id="grupo_Publicacion">Ninguno</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                        width="24px" fill="#052A30">
+                                        <path d="M480-360 280-560h400L480-360Z" />
+                                    </svg>
+                                </div>
+                                <div class="options-container">
+                                    <div class="option">Grupo 1</div>
+                                    <div class="option">Grupo 2</div>
+                                    <div class="option">Grupo 3</div>
+                                </div>
+                            </div>
                         </div>
 
                         <div class="data-input-container">
