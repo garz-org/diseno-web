@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // MANIPULACION DE DRAG AND DROP E IMAGENES
 
     const dropzone = document.getElementById('dropzone');
-    const fileInput = document.getElementById('fileInput');
+    const fileInput = document.getElementById('media_Publicacion');
     const media = document.getElementById('media');
     const removeButton = document.getElementById('removeButton');
 
