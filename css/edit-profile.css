@@ -303,7 +303,8 @@ button {
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    width: 100%;
+    width: 80%;
+    font-size: smaller;
 }
 
 h2 {
@@ -322,17 +323,14 @@ label {
     font-weight: bold;
     color: #5d5b6a;
     margin-bottom: 0.5em;
-    font-size: 1.1em;
     font-family: "Poppins", sans-serif;
 }
 
 .data-input-container input[type="text"],
 .data-input-container textarea {
-    padding: 10px;
     border: 2px solid #d1cfe2;
     border-radius: 8px;
     background-color: #f4f3f9;
-    font-size: 1em;
     color: var(--black-olive);
     font-family: "Poppins", sans-serif;
 }
@@ -355,6 +353,7 @@ input[type="file"] {
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
+    font-size: small;
     box-sizing: border-box;
 }
 
