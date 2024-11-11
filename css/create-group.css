@@ -278,11 +278,9 @@ button {
 .post-box {
     border: .01em solid var(--hover-warm-white);
     display: flex;
-    align-items: center;
     flex-direction: column;
     font-size: smaller;
     width: 80%;
-
 
     .post-form {
         display: flex;
@@ -294,6 +292,18 @@ button {
         display: flex;
         flex-direction: column;
         gap: .2em;
+    }
+
+    #submitButton {
+        width: fit-content;
+        margin: .1em;
+        padding: 5px 10px;
+        background-color: var(--flame);
+        color: var(--warm-white);
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        border: 1px solid var(--flame);
     }
 
     #submitButton:hover {
@@ -407,8 +417,9 @@ textarea {
 }
 
 #friends-btn {
-    background-color: var(--flame);
+    background-color: var(--zomp);
     border: none;
+    width: fit-content;
     outline: none;
     color: var(--warm-white);
 }
