@@ -22,7 +22,8 @@
     },
     "posts": {
         "see-comment": "Ver comentarios",
-        "comment": "Comentar"
+        "comment": "Comentar",
+        "add-comment":"Añadir un comentario"
     },
     "groups": {
         "groups": "Tus Grupos",

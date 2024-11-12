@@ -119,8 +119,8 @@ button {
 @media only screen and (min-width: 900px) {
 
     .container {
-        min-height: fit-content;
-        grid-template-columns: auto 1fr;
+        min-height: 100vh;
+        grid-template-columns: .3fr auto;
         grid-template-areas:
             "navbar middle";
 
@@ -209,7 +209,7 @@ button {
 
 @media only screen and (max-width: 900px) {
     .container {
-        min-height: fit-content;
+        min-height: 100vh;
 
         grid-template-columns: auto 1fr;
         grid-template-areas:
@@ -303,12 +303,6 @@ button {
         font-size: small;
 
     }
-}
-
-.container {
-    grid-template-columns: auto 1fr;
-    grid-template-areas:
-        "navbar middle";
 }
 
 .post-container {
