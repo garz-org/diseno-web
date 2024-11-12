@@ -73,6 +73,8 @@
         "public": "Public profile",
         "save-changes": "Save changes",
         "confirmation-message": "Changes saved successfully!",
-        "description": "Description"
+        "description": "Description",
+        "create-group": "Create group",
+        "group-picture":"Group photo"
     }
 }

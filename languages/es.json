@@ -44,7 +44,7 @@
         "friends": "Amigos",
         "groups": "Grupos",
         "events": "Eventos",
-        "members":"Miembros"
+        "members": "Miembros"
     },
     "create-post": {
         "recipe": "Receta",
@@ -73,6 +73,8 @@
         "public": "Perfil público",
         "save-changes": "Guardar cambios",
         "confirmation-message": "¡Perfil guardado exitosamente!",
-        "description": "Descripción"
+        "description": "Descripción",
+        "create-group": "Crear grupo",
+        "group-picture": "Foto del grupo"
     }
 }
