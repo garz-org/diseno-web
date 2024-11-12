@@ -6,7 +6,7 @@ function calcularTiempo(fechaPublicacion) {
 
 $(document).ready(function () {
     jQuery.ajax({
-        url: 'http://127.0.0.1:8002/api/publicaciones/',
+        url : apiPostsUrl + 'publicaciones/',
         type: 'GET',
         headers: {
             "Accept": "application/json",
@@ -21,14 +21,17 @@ $(document).ready(function () {
                 const postHTML = `
     <div class="post-container">
         <div class="post-header">
+        <a href="profile.html?id=${publicacion.persona.id}">
             <div class="user-info">
                 <img id="foto_Persona" src="../images/examples/pfp.png">
+            
                 <span id="nombre">${publicacion.persona.nombre} ${publicacion.persona.apellido}</span>
             </div>
+        </a>
             <span id="Publicacion_titulo">${publicacion.titulo}</span>
         </div>
         <div class="post-media">
-            <img id="publicacion_media_${publicacion.id}" src="../../api-posts/public/imagenes/${publicacion.archivo}">
+            <img id="publicacion_media_${publicacion.id}" src="http://127.0.0.1:8002/public/imagenes/${publicacion.archivo}">
         </div>
         <div class="post-footer">
             <div class="interactions">
@@ -79,4 +82,3 @@ $(document).ready(function () {
         }
     });
 });
-
