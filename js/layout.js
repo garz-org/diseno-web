@@ -12,17 +12,20 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     //LIKES
-    const likeButton = document.getElementById('like');
-    const dislikeButton = document.getElementById('dislike');
+    const posts = document.querySelectorAll('.post-container');
 
-    likeButton.addEventListener('click', () => {
-        likeButton.querySelector('svg').classList.toggle('filled'); // Activa o desactiva el "like"
-        dislikeButton.querySelector('svg').classList.remove('filled'); // Asegura que "dislike" esté desactivado
-    });
+    posts.forEach(post => {
+        const likeButton = post.querySelector('#like');
+        const dislikeButton = post.querySelector('#dislike');
 
-    dislikeButton.addEventListener('click', () => {
-        dislikeButton.querySelector('svg').classList.toggle('filled'); // Activa o desactiva el "dislike"
-        likeButton.querySelector('svg').classList.remove('filled'); // Asegura que "like" esté desactivado
-    });
+        likeButton.addEventListener('click', () => {
+            likeButton.querySelector('svg').classList.toggle('filled');
+            dislikeButton.querySelector('svg').classList.remove('filled');
+        });
 
+        dislikeButton.addEventListener('click', () => {
+            dislikeButton.querySelector('svg').classList.toggle('filled');
+            likeButton.querySelector('svg').classList.remove('filled');
+        });
+    }); 
 });
