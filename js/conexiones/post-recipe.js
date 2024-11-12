@@ -50,7 +50,7 @@ $(document).ready(function () {
         }
 
         jQuery.ajax({
-            url: 'http://localhost:8000/api/publicaciones/' + publicacion_id,
+            url: `http://localhost:8000/api/publicaciones/${publicacion}`,
             type: 'PUT',
             headers: {
                 "Accept": "application/json",
@@ -68,7 +68,7 @@ $(document).ready(function () {
         var publicacion_id = $("#publicacion_id").val();
 
         jQuery.ajax({
-            url: 'http://localhost:8000/api/publicaciones/' + publicacion_id,
+            url: `http://localhost:8000/api/publicaciones/${publicacion}`,
             type: 'DELETE',
             headers: {
                 "Accept": "application/json",
