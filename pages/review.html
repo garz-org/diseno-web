@@ -148,7 +148,7 @@
                     <img src="../images/examples/pfp.png" id="foto_Persona" alt="Foto de perfil"
                         class="user-profile-img">
                     <div class="user-name">
-                        <strong>Juan Pérez</strong>
+                        <strong id="nombre_Persona">Juan Pérez</strong>
                     </div>
                 </div>
 
@@ -157,7 +157,8 @@
                 </div>
 
                 <div class="location">
-                    <p><strong id="ubicacion_Review">Ubicación: Barcelona, España</strong></p>
+                    <span>Ubicación:</span>
+                    <span id="ubicacion_Review">Barcelona, España</span>
                 </div>
 
                 <div>
@@ -174,22 +175,22 @@
                     <span>&#9733;</span>
                     <span>&#9733;</span>
                     <span>&#9733;</span>
-                    <span>(4 de 5)</span>
+                    <span>(5 de 5)</span>
                 </div>
 
                 <div class="comments-section">
                     <div class="comment">
-                        <strong>María López</strong>
-                        <p>¡Qué increíble foto!</p>
+                        <strong id="comentario_Persona">María López</strong>
+                        <p id="comentario_contenido">¡Qué increíbles panqueques!</p>
                     </div>
                     <div class="comment">
-                        <strong>Carlos García</strong>
-                        <p>¡Me encanta este lugar!</p>
+                        <strong id="comentario_Persona">María López</strong>
+                        <p id="comentario_contenido">¡Qué increíbles panqueques!</p>
                     </div>
 
                     <div class="add-comment">
-                        <input type="text" placeholder="Añadir un comentario..." id="comment-input">
-                        <button type="button">Comentar</button>
+                        <input type="text" id="comment-input">
+                        <button type="button" data-section="posts" data-value="comment">Comentar</button>
                     </div>
                 </div>
             </div>

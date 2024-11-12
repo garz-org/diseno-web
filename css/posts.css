@@ -359,6 +359,12 @@ button {
     margin-bottom: 10px;
 }
 
+.location{
+    display: flex;
+    align-items: center;
+    gap: .4em;
+}
+
 .comment strong {
     font-weight: bold;
 }
