@@ -119,6 +119,7 @@ button {
 
     .container {
         min-height: 100vh;
+        min-width: 100vw;
         grid-template-columns: .3fr 1fr;
         grid-template-areas:
             "navbar middle right";
@@ -354,10 +355,16 @@ img {
     div{
         display: flex;
         align-items: center;
+    
+        button{
+            font-size: x-small;
+        }
+
     }
 
     span{
         margin-right: 1.2em;
+        font-size: x-small;
     }
 
     #numero-posts{

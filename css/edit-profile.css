@@ -9,7 +9,6 @@ nav {
     }
 }
 
-
 .lang-popup{
     border-radius: 5px;
     padding: .5em;
@@ -197,12 +196,11 @@ button {
     .middle {
 
         grid-area: middle;
-
-
         display: flex;
         flex-direction: column;
         margin: 0 5em;
         align-items: center;
+
 
         border: .01em solid var(--hover-warm-white);
     }
@@ -303,7 +301,7 @@ button {
         flex-direction: column;
         font-size: small;
         justify-content: center;
-
+        align-items: center;
     }
 }
 
@@ -313,7 +311,7 @@ button {
         "navbar middle";
 }
 
-.profile-edit-container {
+.edit-container {
     background-color: var(--warm-white);
     padding: 20px;
     border-radius: 10px;
@@ -419,17 +417,18 @@ input:checked+.slider:before {
     transform: translateX(26px);
 }
 
-.profile-edit-container button {
-    padding: 10px;
+.edit-container button {
+    padding: 6px;
     border: none;
+    margin: .5em auto;
     background-color: var(--flame);
     color: #ffffff;
-    font-size: 16px;
+    font-size: 12px;
     border-radius: 5px;
     cursor: pointer;
 }
 
-.profile-edit-container button:hover {
+.edit-container button:hover {
     opacity: .9;
 }
 

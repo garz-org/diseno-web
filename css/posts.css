@@ -210,10 +210,11 @@ button {
 @media only screen and (max-width: 900px) {
     .container {
         min-height: 100vh;
-
+        min-width: 100vw;
         grid-template-columns: auto 1fr;
         grid-template-areas:
             "navbar middle";
+            font-size: smaller;
 
         .notification-bubble-laptops {
             display: none;
