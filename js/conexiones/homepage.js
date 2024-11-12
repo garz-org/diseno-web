@@ -1,25 +1,12 @@
 function calcularTiempo(fechaPublicacion) {
-    const ahora = new Date();
     const fecha = new Date(fechaPublicacion);
-    
-    const diferenciaMs = ahora - fecha;
-    const diferenciaHoras = Math.floor(diferenciaMs / (1000 * 60 * 60));
-    const diferenciaDias = Math.floor(diferenciaHoras / 24);
 
-    if (diferenciaHoras < 24) {
-        return `Hace ${diferenciaHoras} horas`;
-    } else if (diferenciaDias === 1) {
-        return 'Hace un día';
-    } else if (diferenciaDias < 7) {
-        return `Hace ${diferenciaDias} días`;
-    } else {
-        return fecha.toLocaleDateString('es-ES', { day: '2-digit', month: 'long' });
-    }
+    return fecha.toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit', year: 'numeric' });
 }
 
 $(document).ready(function () {
     jQuery.ajax({
-        url: 'http://localhost:8000/api/publicaciones/',
+        url: 'http://127.0.0.1:8002/api/publicaciones/',
         type: 'GET',
         headers: {
             "Accept": "application/json",
@@ -32,43 +19,62 @@ $(document).ready(function () {
                 const tiempo = calcularTiempo(publicacion.created_at);
 
                 const postHTML = `
-                    <div class="post-container">
-                        <div class="post-header">
-                            <div class="user-info">
-                                <img src="../images/examples/pfp.png">
-                                <span id="nombre">${publicacion.persona.nombre} ${publicacion.persona.apellido}</span>
-                            </div>
-                            <span id="Publicacion_titulo">${publicacion.titulo}</span>
-                        </div>
-                        <div class="post-media">
-                            <img id="publicacion_media_${publicacion.id}" src="/imagenes/${publicacion.archivo}">
-                        </div>
-                        <div class="post-footer">
-                            <div class="interactions">
-                                <button id="like_${publicacion.id}">
-                                    <svg ...></svg>
-                                </button>
-                                <button id="dislike_${publicacion.id}">
-                                    <svg ...></svg>
-                                </button>
-                                <button id="comentar_${publicacion.id}">
-                                    <svg ...></svg>
-                                </button>
-                            </div>
-                            <div class="caption">
-                                <p id="Publicacion_contenido_${publicacion.id}">${publicacion.contenido}</p>
-                            </div>
-                            <div class="post-info">
-                                <span>${tiempo}</span>
-                            </div>
-                        </div>
-                    </div>
-                `;
+    <div class="post-container">
+        <div class="post-header">
+            <div class="user-info">
+                <img id="foto_Persona" src="../images/examples/pfp.png">
+                <span id="nombre">${publicacion.persona.nombre} ${publicacion.persona.apellido}</span>
+            </div>
+            <span id="Publicacion_titulo">${publicacion.titulo}</span>
+        </div>
+        <div class="post-media">
+            <img id="publicacion_media_${publicacion.id}" src="../../api-posts/public/imagenes/${publicacion.archivo}">
+        </div>
+        <div class="post-footer">
+            <div class="interactions">
+                <button id="like">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                         width="24px" color="red">
+                        <path d="M720-120H320v-520l280-280 50 50q7 7 11.5 19t4.5 23v14l-44 174h218q32 0 56 24t24 56v80q0 7-1.5 15t-4.5 15L794-168q-9 20-30 34t-44 14ZM240-640v520H80v-520h160Z"/>
+                    </svg>
+                </button>
 
-                $("#middle").append(postHTML);
+                <button id="dislike">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                         width="24px" fill="#423E37">
+                        <path d="M240-840h400v520L360-40l-50-50q-7-7-11.5-19t-4.5-23v-14l44-174H120q-32 0-56-24t-24-56v-80q0-7 1.5-15t4.5-15l120-282q9-20 30-34t44-14Zm480 520v-520h160v520H720Z"/>
+                    </svg>
+                </button>
+
+                <button id="comentar">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                         width="24px" fill="#5f6368">
+                        <path d="M280-240q-17 0-28.5-11.5T240-280v-80h520v-360h80q17 0 28.5 11.5T880-680v600L720-240H280ZM80-280v-560q0-17 11.5-28.5T120-880h520q17 0 28.5 11.5T680-840v360q0 17-11.5 28.5T640-440H240L80-280Z"/>
+                    </svg>
+                </button>
+
+                <button id="compartir">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                         width="24px" fill="#5f6368">
+                        <path d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="caption">
+                <p id="Publicacion_contenido_${publicacion.id}">${publicacion.contenido}</p>
+            </div>
+            <div class="post-info">
+                <span data-section="posts" data-value="see-comment">Ver comentarios</span>
+                <br>
+                <span>${tiempo}</span>
+            </div>
+        </div>
+    </div>
+`;
+                $(".middle").append(postHTML);
             });
         },
-        error: function(error) {
+        error: function (error) {
             console.log('Error:', error);
         }
     });
