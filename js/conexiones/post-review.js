@@ -24,7 +24,8 @@ $(document).ready(function () {
             "titulo": $("#titulo").val(),
             "contenido": $("#contenido").val(),
             "archivo": $("#archivo").val(),
-            "tipo": $("#tipo").val()
+            "tipo": "Review",
+            "estrellas" : $("#estrellas").val()
         }
 
         jQuery.ajax({
@@ -37,7 +38,7 @@ $(document).ready(function () {
             data: JSON.stringify(data),
 
             success: function (resultado) {
-                alert("Receta publicada exitosamente.");
+                alert("Review publicada exitosamente.");
             },
         });
     });
