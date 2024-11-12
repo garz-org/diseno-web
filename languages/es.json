@@ -23,7 +23,7 @@
     "posts": {
         "see-comment": "Ver comentarios",
         "comment": "Comentar",
-        "add-comment":"Añadir un comentario"
+        "add-comment": "Añadir un comentario"
     },
     "groups": {
         "groups": "Tus Grupos",
@@ -50,6 +50,7 @@
         "review": "Reseña",
         "event": "Evento",
         "drag-and-drop": "Elige un archivo o arrastralo hasta aqui",
+        "delete": "Eliminar imagen",
         "title": "Titulo",
         "description": "Descripción",
         "group": "Grupo",
@@ -58,5 +59,17 @@
         "end-of": "Fecha de finalización",
         "none": "Ninguno",
         "post": "Publicar"
+    },
+    "edit-profile": {
+        "edit-profile": "Editar perfil",
+        "profile-picture": "Foto de perfil",
+        "drag-and-drop": "Elige un archivo o arrastralo hasta aqui",
+        "delete": "Eliminar imagen",
+        "name": "Nombre",
+        "last-name": "Apellido",
+        "bio": "Biografía",
+        "public": "Perfil público",
+        "save-changes": "Guardar cambios",
+        "confirmation-message": "¡Perfil guardado exitosamente!"
     }
 }

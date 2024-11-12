@@ -23,7 +23,7 @@
     "posts": {
         "see-comment": "See comments",
         "comment": "Comment",
-        "add-comment":"Comment..."
+        "add-comment": "Comment..."
     },
     "groups": {
         "groups": "Your Groups",
@@ -50,6 +50,7 @@
         "review": "Review",
         "event": "Event",
         "drag-and-drop": "Choose a file or drag it here",
+        "delete":"Delete photo",
         "title": "Title",
         "description": "Description",
         "group": "Group",
@@ -58,5 +59,17 @@
         "end-of": "End date",
         "none": "None",
         "post": "Post"
+    },
+    "edit-profile": {
+        "edit-profile":"Edit profile",
+        "profile-picture":"Profile photo",
+        "drag-and-drop": "Choose a file or drag it here",
+        "delete":"Delete",
+        "name":"First name",
+        "last-name":"Last name",
+        "bio":"Biography",
+        "public":"Public profile",
+        "save-changes":"Save changes",
+        "confirmation-message":"Changes saved successfully!"
     }
 }

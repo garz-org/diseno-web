@@ -146,53 +146,55 @@
             </div>
             <div class="middle">
                 <div class="edit-container">
-                    <h2>Editar Perfil</h2>
+                    <h2 data-section="edit-profile" data-value="edit-profile">Editar Perfil</h2>
 
-                        <div class="data-input-container">
-                            <label>Foto de perfil</label>
-                            <div id="dropzone">
-                                <span>
-                                    Elige un archivo o arrastralo hasta aqui
-                                </span>
-                                <img id="media" alt="Image Preview" />
-                                <input type="file" id="media_Publicacion" style="display: none;" />
-                            </div>
+                    <div class="data-input-container">
+                        <label data-section="edit-profile" data-value="profile-picture">Foto de perfil</label>
+                        <div id="dropzone">
+                            <span data-section="edit-profile" data-value="drag-and-drop">Elige un archivo o arrastralo
+                                hasta aqui</span>
+                            <img id="media" alt="Image Preview" />
+                            <input type="file" id="media_Publicacion" style="display: none;" />
                         </div>
+                    </div>
 
-                        <div class="data-input-container">
-                            <button id="removeButton" style="display: none;">Eliminar imagen</button>
-                        </div>
-
-
-                        <div class="data-input-container">
-                            <label for="nombre_Persona">Nombre</label>
-                            <input type="text" id="nombre_Persona" placeholder="Nombre">
-                        </div>
-
-                        <div class="data-input-container">
-                            <label for="apellido_Persona">Apellido</label>
-                            <input type="text" id="apellido_Persona" placeholder="Apellido">
-                        </div>
-
-                        <div class="data-input-container">
-                            <label for="biografia_Persona">Biografía</label>
-                            <textarea id="biografia_Persona" placeholder="Escribe algo sobre ti..." rows="4"></textarea>
-                        </div>
+                    <div class="data-input-container">
+                        <button id="removeButton" style="display: none;" data-section="edit-profile"
+                            data-value="delete">Eliminar imagen</button>
+                    </div>
 
 
+                    <div class="data-input-container">
+                        <label for="nombre_Persona" data-section="edit-profile" data-value="name">Nombre</label>
+                        <input type="text" id="nombre_Persona">
+                    </div>
 
-                        <div class="data-input-container">
-                            <label>Perfil Público</label>
-                            <label class="toggle-switch">
-                                <input type="checkbox" id="profile-privacy">
-                                <span class="slider"></span>
-                            </label>
-                        </div>
+                    <div class="data-input-container">
+                        <label for="apellido_Persona" data-section="edit-profile"
+                            data-value="last-name">Apellido</label>
+                        <input type="text" id="apellido_Persona">
+                    </div>
 
-                        <button type="button">Guardar cambios</button>
-                    </form>
+                    <div class="data-input-container">
+                        <label for="biografia_Persona" data-section="edit-profile" data-value="bio">Biografía</label>
+                        <textarea id="biografia_Persona" rows="4"></textarea>
+                    </div>
 
-                    <div id="confirmation-message">¡Perfil guardado exitosamente!</div>
+
+
+                    <div class="data-input-container">
+                        <label data-section="edit-profile" data-value="public">Perfil Público</label>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="profile-privacy">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <button type="button" data-section="edit-profile" data-value="save-changes">Guardar cambios</button>
+
+                    <div id="confirmation-message">
+                        <span data-section="edit-profile" data-value="confirmation-message">¡Perfil guardado exitosamente!</span>
+                    </div>
                     <!-- agregar .hidden normalmente, sacar .hidden cuando sea exitoso-->
                 </div>
 
