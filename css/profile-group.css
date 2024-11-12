@@ -8,6 +8,22 @@ nav {
     }
 }
 
+
+.lang-popup{
+    border-radius: 5px;
+    padding: .5em;
+    margin: .5em;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    display: flex;
+    gap: .5em;
+    background-color: var(--warm-white);
+    border: 1px solid var(--hover-warm-white);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
 .search {
     display: none;
     margin-top: 90px;
