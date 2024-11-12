@@ -19,7 +19,7 @@ function calcularTiempo(fechaPublicacion) {
 
 $(document).ready(function () {
     jQuery.ajax({
-        url: 'http://localhost:8000/api/publicaciones',
+        url: 'http://localhost:8000/api/publicaciones/',
         type: 'GET',
         headers: {
             "Accept": "application/json",
@@ -27,6 +27,7 @@ $(document).ready(function () {
         },
 
         success: function (resultado) {
+            console.log(resultado);
             resultado.forEach(publicacion => {
                 const tiempo = calcularTiempo(publicacion.created_at);
 
@@ -35,27 +36,27 @@ $(document).ready(function () {
                         <div class="post-header">
                             <div class="user-info">
                                 <img src="../images/examples/pfp.png">
-                                <span id="nombre">${publicacion.persona.nombre}</span>
+                                <span id="nombre">${publicacion.persona.nombre} ${publicacion.persona.apellido}</span>
                             </div>
                             <span id="Publicacion_titulo">${publicacion.titulo}</span>
                         </div>
                         <div class="post-media">
-                            <img id="publicacion_media" src="/imagenes/${publicacion.archivo}">
+                            <img id="publicacion_media_${publicacion.id}" src="/imagenes/${publicacion.archivo}">
                         </div>
                         <div class="post-footer">
                             <div class="interactions">
-                                <button id="like">
+                                <button id="like_${publicacion.id}">
                                     <svg ...></svg>
                                 </button>
-                                <button id="dislike">
+                                <button id="dislike_${publicacion.id}">
                                     <svg ...></svg>
                                 </button>
-                                <button id="comentar">
+                                <button id="comentar_${publicacion.id}">
                                     <svg ...></svg>
                                 </button>
                             </div>
                             <div class="caption">
-                                <p id="Publicacion_contenido">${publicacion.contenido}</p>
+                                <p id="Publicacion_contenido_${publicacion.id}">${publicacion.contenido}</p>
                             </div>
                             <div class="post-info">
                                 <span>${tiempo}</span>
@@ -72,3 +73,4 @@ $(document).ready(function () {
         }
     });
 });
+
