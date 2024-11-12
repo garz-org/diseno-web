@@ -48,11 +48,7 @@ $(document).ready(function () {
                             </div>
                         </div>
 
-                        <div class="biografia_Persona">
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi iusto reiciendis a saepe
-                            voluptatem quis quisquam rem, corrupti nihil amet quod quas, expedita voluptate quidem id.
-                            Alias totam aliquid eveniet!
-                        </div>
+                        <div class="biografia_Persona"> ${persona.biografia} </div>
                     </div>
                 </div>
                 `;
@@ -86,7 +82,7 @@ $(document).ready(function () {
                     postsHTML += `
                         <div class="post">
                             <a href="../pages/recipe.html?id=${publicacion.id}">
-                                <img id="media_Publicacion" src="../images/examples/food1.jpg" alt="Imagen de publicación">
+                                <img id="media_Publicacion" src="../../api-posts/public/imagenes/${publicacion.archivo}" alt="Imagen de publicación">
                             </a>
                         </div>
                 `

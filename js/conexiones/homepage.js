@@ -31,7 +31,7 @@ $(document).ready(function () {
             <span id="Publicacion_titulo">${publicacion.titulo}</span>
         </div>
         <div class="post-media">
-            <img id="publicacion_media_${publicacion.id}" src="http://127.0.0.1:8002/public/imagenes/${publicacion.archivo}">
+            <img id="publicacion_media_${publicacion.id}" src="../../api-posts/public/imagenes/${publicacion.archivo}">
         </div>
         <div class="post-footer">
             <div class="interactions">
