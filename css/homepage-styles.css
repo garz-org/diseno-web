@@ -476,7 +476,8 @@ span#Publicacion_titulo {
     margin-bottom: 1em;
 
     span{
-        margin: .2em .9em;
+        font-size: small;
+        margin: .5em 1em;
     }
 
     th,
