@@ -1,0 +1,61 @@
+{
+    "login": {
+        "welcome": "Bienvenido a",
+        "welcome-chef": "¡Hola de nuevo, chef!",
+        "email": "Correo",
+        "password": "Contraseña",
+        "enter": "Entrar",
+        "forgot-password": "¿Olvidaste tu contraseña?",
+        "register": "¿Primera vez en PinEat? Regístrate",
+        "login-redirect": "¿Tienes una cuenta? Inicia Sesión",
+        "repeat-password": "Repetir contraseña"
+    },
+    "sidebar": {
+        "home": "Inicio",
+        "search": "Busqueda",
+        "explore": "Explorar",
+        "create-post": "Crear",
+        "events": "Eventos",
+        "messages": "Mensajes",
+        "notifications": "Notificaciones",
+        "change-language": "Cambiar idioma"
+    },
+    "posts": {
+        "see-comments": "Ver comentarios",
+        "comment": "Comentar"
+    },
+    "groups": {
+        "groups": "Tus Grupos",
+        "see-all": "Ver más",
+        "join": "Unirse",
+        "members": "Miembros"
+    },
+    "events": {
+        "events": "Tus eventos",
+        "see-all": "Ver más",
+        "start-of": "Inicio",
+        "end-of": "Fin"
+    },
+    "profile": {
+        "edit-profile": "Editar perfil",
+        "logout": "Cerrar sesión",
+        "posts": "Publicaciones",
+        "friends": "Amigos",
+        "groups": "Grupos",
+        "events": "Eventos"
+    },
+    "create-post": {
+        "recipe": "Receta",
+        "review": "Reseña",
+        "event": "Evento",
+        "drag-and-drop": "Elige un archivo o arrastralo hasta aqui",
+        "title": "Titulo",
+        "description": "Descripción",
+        "group": "Grupo",
+        "location": "Ubicación",
+        "start-of": "Fecha de inicio",
+        "end-of": "Fecha de finalización",
+        "none": "Ninguno",
+        "post": "Publicar"
+    }
+}
