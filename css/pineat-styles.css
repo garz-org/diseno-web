@@ -33,6 +33,13 @@
 
 }
 
+svg:hover{
+    fill: var(--flame);
+}
+
+svg{
+    fill: var(--black-olive);
+}
 
 .text-bold {
     font-weight: 800;
