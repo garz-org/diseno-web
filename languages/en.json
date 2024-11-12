@@ -50,7 +50,7 @@
         "review": "Review",
         "event": "Event",
         "drag-and-drop": "Choose a file or drag it here",
-        "delete":"Delete photo",
+        "delete": "Delete photo",
         "title": "Title",
         "description": "Description",
         "group": "Group",
@@ -61,15 +61,17 @@
         "post": "Post"
     },
     "edit-profile": {
-        "edit-profile":"Edit profile",
-        "profile-picture":"Profile photo",
+        "edit-profile": "Edit profile",
+        "edit-group": "Edit group",
+        "profile-picture": "Profile photo",
         "drag-and-drop": "Choose a file or drag it here",
-        "delete":"Delete",
-        "name":"First name",
-        "last-name":"Last name",
-        "bio":"Biography",
-        "public":"Public profile",
-        "save-changes":"Save changes",
-        "confirmation-message":"Changes saved successfully!"
+        "delete": "Delete",
+        "name": "Name",
+        "last-name": "Last name",
+        "bio": "Biography",
+        "public": "Public profile",
+        "save-changes": "Save changes",
+        "confirmation-message": "Changes saved successfully!",
+        "description": "Description"
     }
 }
