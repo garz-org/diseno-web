@@ -41,4 +41,43 @@ $(document).ready(function () {
             },
         });
     });
+
+    $("#editButton").click(function () {
+        var publicacion_id = $("#publicacion_id").val();
+        var data = {
+            "titulo": $("#titulo").val(),
+            "contenido": $("#contenido").val(),
+        }
+
+        jQuery.ajax({
+            url: 'http://localhost:8000/api/publicaciones/' + publicacion_id,
+            type: 'PUT',
+            headers: {
+                "Accept": "application/json",
+                "Content-Type": "application/json",
+            },
+            data: JSON.stringify(data),
+
+            success: function (resultado) {
+                alert("Receta editada exitosamente.");
+            },
+        });
+    });
+
+    $("#deleteButton").click(function () {
+        var publicacion_id = $("#publicacion_id").val();
+
+        jQuery.ajax({
+            url: 'http://localhost:8000/api/publicaciones/' + publicacion_id,
+            type: 'DELETE',
+            headers: {
+                "Accept": "application/json",
+                "Content-Type": "application/json",
+            },
+
+            success: function (resultado) {
+                alert("Receta eliminada exitosamente.");
+            },
+        });
+    });
 });  
