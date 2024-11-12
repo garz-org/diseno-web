@@ -116,7 +116,7 @@ button {
 
     .container {
         min-height: 100vh;
-        grid-template-columns: auto 1fr .5fr;
+        grid-template-columns: .4fr 1fr .5fr;
         grid-template-areas:
             "navbar middle right";
 
@@ -475,11 +475,15 @@ span#Publicacion_titulo {
     flex-direction: column;
     margin-bottom: 1em;
 
+    span{
+        margin: .2em .9em;
+    }
+
     th,
     td {
         border: .01em solid var(--hover-warm-white);
         width: 8em;
-        padding: .5em;
+        padding: .9em;
 
     }
 

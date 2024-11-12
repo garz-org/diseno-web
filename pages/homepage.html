@@ -8,7 +8,6 @@
     <meta name="author" content="GARZ">
     <link rel="stylesheet" href="../css/pineat-styles.css">
     <link rel="stylesheet" href="../css/homepage-styles.css">
-    <link rel="stylesheet" href="../css/language.css">
     <title>PinEat</title>
 </head>
 
@@ -39,7 +38,7 @@
                                     d="M18.031 16.6168L22.3137 20.8995L20.8995 22.3137L16.6168 18.031C15.0769 19.263 13.124 20 11 20C6.032 20 2 15.968 2 11C2 6.032 6.032 2 11 2C15.968 2 20 6.032 20 11C20 13.124 19.263 15.0769 18.031 16.6168ZM16.0247 15.8748C17.2475 14.6146 18 12.8956 18 11C18 7.1325 14.8675 4 11 4C7.1325 4 4 7.1325 4 11C4 14.8675 7.1325 18 11 18C12.8956 18 14.6146 17.2475 15.8748 16.0247L16.0247 15.8748Z">
                                 </path>
                             </svg>
-                            <span>Busqueda</span>
+                            <span data-section="sidebar" data-value="search">Busqueda</span>
                         </a>
                     </li>
                     <li title="Explorar">
@@ -50,7 +49,7 @@
                                     d="M13.0003 21H18.0003V23H6.00032V21H11.0003V19.9506C7.70689 19.6236 4.88351 17.6987 3.31641 14.9622L5.05319 13.9697C6.43208 16.3776 9.02674 18 12.0003 18C16.4186 18 20.0003 14.4182 20.0003 9.99995C20.0003 7.02637 18.378 4.43171 15.9701 3.05282L16.9626 1.31604C19.9724 3.03965 22.0003 6.28297 22.0003 9.99995C22.0003 15.1853 18.0536 19.4489 13.0003 19.9506V21ZM12.0003 17C8.13433 17 5.00032 13.8659 5.00032 9.99995C5.00032 6.13396 8.13433 2.99995 12.0003 2.99995C15.8663 2.99995 19.0003 6.13396 19.0003 9.99995C19.0003 13.8659 15.8663 17 12.0003 17ZM12.0003 15C14.7617 15 17.0003 12.7614 17.0003 9.99995C17.0003 7.23853 14.7617 4.99995 12.0003 4.99995C9.2389 4.99995 7.00032 7.23853 7.00032 9.99995C7.00032 12.7614 9.2389 15 12.0003 15Z">
                                 </path>
                             </svg>
-                            <span>Explorar</span>
+                            <span data-section="sidebar" data-value="explore">Explorar</span>
                         </a>
                     </li>
                     <li title="Crear">
@@ -61,7 +60,7 @@
                                     d="M11 11V7H13V11H17V13H13V17H11V13H7V11H11ZM12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22ZM12 20C16.4183 20 20 16.4183 20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 16.4183 7.58172 20 12 20Z">
                                 </path>
                             </svg>
-                            <span>Crear</span>
+                            <span data-section="sidebar" data-value="create-post">Crear</span>
                         </a>
                     </li>
                     <li title="Eventos">
@@ -71,7 +70,7 @@
                                 <path
                                     d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Zm280 240q-17 0-28.5-11.5T440-440q0-17 11.5-28.5T480-480q17 0 28.5 11.5T520-440q0 17-11.5 28.5T480-400Zm-160 0q-17 0-28.5-11.5T280-440q0-17 11.5-28.5T320-480q17 0 28.5 11.5T360-440q0 17-11.5 28.5T320-400Zm320 0q-17 0-28.5-11.5T600-440q0-17 11.5-28.5T640-480q17 0 28.5 11.5T680-440q0 17-11.5 28.5T640-400ZM480-240q-17 0-28.5-11.5T440-280q0-17 11.5-28.5T480-320q17 0 28.5 11.5T520-280q0 17-11.5 28.5T480-240Zm-160 0q-17 0-28.5-11.5T280-280q0-17 11.5-28.5T320-320q17 0 28.5 11.5T360-280q0 17-11.5 28.5T320-240Zm320 0q-17 0-28.5-11.5T600-280q0-17 11.5-28.5T640-320q17 0 28.5 11.5T680-280q0 17-11.5 28.5T640-240Z" />
                             </svg>
-                            <span>Eventos</span>
+                            <span data-section="sidebar" data-value="events">Eventos</span>
                         </a>
                     </li>
                     <li title="Mensajes">
@@ -82,7 +81,7 @@
                                     d="M10 3H14C18.4183 3 22 6.58172 22 11C22 15.4183 18.4183 19 14 19V22.5C9 20.5 2 17.5 2 11C2 6.58172 5.58172 3 10 3ZM12 17H14C17.3137 17 20 14.3137 20 11C20 7.68629 17.3137 5 14 5H10C6.68629 5 4 7.68629 4 11C4 14.61 6.46208 16.9656 12 19.4798V17Z">
                                 </path>
                             </svg>
-                            <span>Mensajes</span> <!--DIVIDIR EN GRUPOS Y DMS-->
+                            <span data-section="sidebar" data-value="messages">Mensajes</span> <!--DIVIDIR EN GRUPOS Y DMS-->
                         </a>
                     </li>
                     <li title="Notificaciones">
@@ -95,7 +94,7 @@
                                 <path
                                     d="M160-200v-80h80v-280q0-83 50-147.5T420-792v-28q0-25 17.5-42.5T480-880q25 0 42.5 17.5T540-820v28q80 20 130 84.5T720-560v280h80v80H160Zm320-300Zm0 420q-33 0-56.5-23.5T400-160h160q0 33-23.5 56.5T480-80ZM320-280h320v-280q0-66-47-113t-113-47q-66 0-113 47t-47 113v280Z" />
                             </svg>
-                            <span>Notificaciones</span>
+                            <span data-section="sidebar" data-value="notifications">Notificaciones</span>
                         </a>
                         <div class="notification-bubble-laptops">
                             <span>+9</span>
@@ -194,7 +193,7 @@
                                 nisi facere voluptatem quidem ducimus?</p>
                         </div>
                         <div class="post-info">
-                            <span>Ver comentarios</span>
+                            <span data-section="posts" data-value="see-comment">Ver comentarios</span>
                             <br>
                             <span>Hace 3 dias</span>
                         </div>
@@ -251,7 +250,7 @@
                                 nisi facere voluptatem quidem ducimus?</p>
                         </div>
                         <div class="post-info">
-                            <span>Ver comentarios</span>
+                            <span data-section="posts" data-value="see-comments">Ver comentarios</span>
                             <br>
                             <span>Hace 3 dias</span>
                         </div>
@@ -262,9 +261,9 @@
             <div class="right">
 
                 <div class="groups">
-                    <h4>Tus Grupos</h4>
+                    <h4 data-section="groups" data-value="groups">Tus Grupos</h4>
                     <a href="../pages/profile.html">
-                        <h5>Ver Todos</h5>
+                        <h5 data-section="groups" data-value="see-all">Ver Todos</h5>
                     </a>
                 </div>
 
@@ -278,9 +277,9 @@
                 </div>
 
                 <div class="events">
-                    <h4>Tus Eventos</h4>
+                    <h4 data-section="events" data-value="events">Tus eventos</h4>
                     <a href="../pages/profile.html">
-                        <h5>Ver todos</h5>
+                        <h5 data-section="events" data-value="see-all">Ver Todos</h5>
                     </a>
                 </div>
                 <a href="../pages/event.html">
@@ -289,8 +288,8 @@
                         <table>
                             <thead>
                                 <tr>
-                                    <th>Inicio</th>
-                                    <th>Fin</th>
+                                    <th data-section="events" data-value="start-of">Inicio</th>
+                                    <th data-section="events" data-value="end-of">Fin</th>
                                 </tr>
                             </thead>
                             <tbody>
