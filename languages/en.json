@@ -43,7 +43,8 @@
         "posts": "Posts",
         "friends": "Friends",
         "groups": "Groups",
-        "events": "Events"
+        "events": "Events",
+        "members":"Members"
     },
     "create-post": {
         "recipe": "Recipe",

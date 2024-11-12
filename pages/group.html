@@ -155,8 +155,16 @@
                             <span id="nombre_Grupo">Nombre Grupo</span>
                         </div>
                         <div class="numbers">
-                            <p><span id="numero-publicaciones">#</span> publicaciones</p>
-                            <button id="members-btn"><span id="numero-miembros">#</span> miembros</button>
+                            
+                            <div>
+                                <span id="numero-publicaciones">#</span>
+                                <span data-section="profile" data-value="posts">Publicaciones</span>
+                            </div>
+                            
+                            <div>
+                                <span id="numero-miembros">#</span>
+                                <button id="members-btn" data-section="profile" data-value="members"> Miembros</button>
+                            </div>
                         </div>
 
                         <div class="biografia_Grupo">
@@ -221,7 +229,7 @@
             <div id="members">
                 <div class="popup-head">
                     <div class="popup-header">
-                        <h2 class="popup-title">Miembros</h2>
+                        <h2 class="popup-title" data-section="profile" data-value="members">Miembros</h2>
                         <button class="close-popup-btn">
                             <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
                                 fill="#052A30">

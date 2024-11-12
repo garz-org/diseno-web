@@ -43,7 +43,8 @@
         "posts": "Publicaciones",
         "friends": "Amigos",
         "groups": "Grupos",
-        "events": "Eventos"
+        "events": "Eventos",
+        "members":"Miembros"
     },
     "create-post": {
         "recipe": "Receta",
