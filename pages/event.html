@@ -81,7 +81,8 @@
                                     d="M10 3H14C18.4183 3 22 6.58172 22 11C22 15.4183 18.4183 19 14 19V22.5C9 20.5 2 17.5 2 11C2 6.58172 5.58172 3 10 3ZM12 17H14C17.3137 17 20 14.3137 20 11C20 7.68629 17.3137 5 14 5H10C6.68629 5 4 7.68629 4 11C4 14.61 6.46208 16.9656 12 19.4798V17Z">
                                 </path>
                             </svg>
-                            <span data-section="sidebar" data-value="messages">Mensajes</span> <!--DIVIDIR EN GRUPOS Y DMS-->
+                            <span data-section="sidebar" data-value="messages">Mensajes</span>
+                            <!--DIVIDIR EN GRUPOS Y DMS-->
                         </a>
                     </li>
                     <li title="Notificaciones">
@@ -148,16 +149,19 @@
                     <img src="../images/examples/pfp.png" id="foto_Persona" alt="Foto de perfil"
                         class="user-profile-img">
                     <div class="user-name">
-                        <strong>Juan Pérez</strong>
+                        <strong id="nombre_Persona">Juan Pérez</strong>
                     </div>
                 </div>
 
                 <div class="post-image">
-                    <img src="../images/examples/food3.jpg" id="media_Publicacion" alt="Publicación"/>
+                    <img src="../images/examples/food3.jpg" id="media_Publicacion" alt="Publicación" />
                 </div>
 
                 <div>
-                    <p><b id="fecha-inicio">12/10/24</b> - <b id="fecha-fin">13/10/24</b></p>
+                    <span>Fecha de inicio:</span>
+                    <span id="fecha-inicio">12/10/24</span>
+                    <span>- Fecha de finalización:</span>
+                    <span id="fecha-fin">13/10/24</span>
                 </div>
                 <div>
                     <p id="descripcion">
@@ -169,20 +173,21 @@
 
                 <div class="comments-section">
                     <div class="comment">
-                        <strong>María López</strong>
-                        <p>¡Qué increíbles panqueques!</p>
+                        <strong id="comentario_Persona">María López</strong>
+                        <p id="comentario_contenido">¡Qué increíbles panqueques!</p>
                     </div>
                     <div class="comment">
-                        <strong>Carlos García</strong>
-                        <p>¡Me encantaron!</p>
+                        <strong id="comentario_Persona">María López</strong>
+                        <p id="comentario_contenido">¡Qué increíbles panqueques!</p>
                     </div>
 
                     <div class="add-comment">
-                        <input type="text" placeholder="Añadir un comentario..." id="comment-input">
-                        <button type="button">Comentar</button>
+                        <input type="text" id="comment-input">
+                        <button type="button" data-section="posts" data-value="comment">Comentar</button>
                     </div>
                 </div>
             </div>
+
             <div class="lang-popup">
                 <button class="lang-button" data-language="es"><svg xmlns="http://www.w3.org/2000/svg" width="32"
                         height="32" viewBox="0 0 512 420.16" shape-rendering="geometricPrecision"
