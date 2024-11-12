@@ -153,15 +153,30 @@
                         <div class="user">
                             <span id="nombre_Persona">Username</span>
                             <a href="../pages/edit-profile.html">
-                                <button id="edit-profile-btn">Editar perfil</button>
+                                <button id="edit-profile-btn" data-section="profile" data-value="edit-profile">Editar
+                                    perfil</button>
                             </a>
-                            <button id="logout-btn">Cerrar Sesion</button>
+                            <button id="logout-btn" data-section="profile" data-value="logout">Cerrar Sesion</button>
                         </div>
                         <div class="numbers">
-                            <p><span id="numero-publicaciones">#</span> publicaciones</p>
-                            <button id="friends-btn"><span id="numero-amigos">#</span> amigos</button>
-                            <button id="groups-btn"><span id="numero-grupos">#</span> grupos</button>
-                            <button id="events-btn"><span id="numero-eventos">#</span> eventos</button>
+                            <div>
+                                <span id="numero-posts">#</span>
+                                <span data-section="profile" data-value="posts">Publicaciones</span>
+                            </div>
+                            <div>
+                                <span id="numero-amigos">#</span>
+                                <button id="friends-btn" data-section="profile" data-value="friends">Amigos</button>
+                            </div>
+                            <div>
+                                <span id="numero-grupos">#</span>
+                                <button id="groups-btn" data-section="profile" data-value="groups">Grupos</button>
+                            </div>
+                            <div>
+                                <span id="numero-eventos">#</span>
+
+                                <button id="events-btn" data-section="profile" data-value="events">Eventos</button>
+
+                            </div>
                         </div>
 
                         <div class="biografia_Persona">
