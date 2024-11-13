@@ -120,7 +120,7 @@ button {
 
     .container {
         min-height: 100vh;
-        grid-template-columns: .4fr 1fr;
+        grid-template-columns: .2fr 1fr;
         grid-template-areas:
             "navbar middle";
 
@@ -303,12 +303,6 @@ button {
         font-size: small;
 
     }
-}
-
-.container {
-    grid-template-columns: auto 1fr;
-    grid-template-areas:
-        "navbar middle";
 }
 
 .posts-container {
