@@ -54,19 +54,21 @@ $(document).ready(function () {
                 success: function (data) {
                     const publicacion = data.publicacion;
                     const extension = publicacion.archivo.split('.').pop().toLowerCase();
-                    let postHTML = '';
+                    let postHTML = `
+                    <span id="Publicacion_titulo">${publicacion.titulo}</span>
+                    `;
 
                     if (['mp4', 'webm', 'ogg'].includes(extension)) {
-                        postHTML = `
+                        postHTML += `
                             <div class="post-image">
-                                <video id="publicacion_media_${publicacion.id}" controls width="320" height="240">
+                                <video id="publicacion_media_${publicacion.id}" controls width="100%">
                                     <source src="../../api-posts/public/imagenes/${publicacion.archivo}" type="video/${extension}">
                                     Tu navegador no soporta el video.
                                 </video>
                             </div>
                         `;
                     } else if (['jpg', 'jpeg', 'png', 'gif', 'webp'].includes(extension)) {
-                        postHTML = `
+                        postHTML += `
                             <div class="post-image">
                                 <img id="publicacion_media_${publicacion.id}" src="../../api-posts/public/imagenes/${publicacion.archivo}">
                             </div>

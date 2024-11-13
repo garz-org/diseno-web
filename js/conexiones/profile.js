@@ -21,11 +21,7 @@ $(document).ready(function () {
 
                         <div class="user">
                             <span id="nombre_Persona">${persona.nombre} ${persona.apellido}</span>
-                            <a href="../pages/edit-profile.html">
-                                <button id="edit-profile-btn" data-section="profile" data-value="edit-profile">Editar
-                                    perfil</button>
-                            </a>
-                            <button id="logout-btn" data-section="profile" data-value="logout">Cerrar Sesion</button>
+                                <button id="add-friend-btn" data-section="profile" data-value="add-friend">Agregar Amigo</button>
                         </div>
                         <div class="numbers">
                             <div>
@@ -78,15 +74,20 @@ $(document).ready(function () {
                     <div class="posts-container">
                         <div class="posts">
                     `
-                publicaciones.forEach(function (publicacion) {
-                    postsHTML += `
-                        <div class="post">
-                            <a href="../pages/recipe.html?idP=${publicacion.id}&idU=${publicacion.persona_id}">
-                                <img id="media_Publicacion" src="../../api-posts/public/imagenes/${publicacion.archivo}" alt="Imagen de publicación">
-                            </a>
-                        </div>
-                `
-                });
+                    publicaciones.forEach(function (publicacion) {
+                        const extension = publicacion.archivo.split('.').pop().toLowerCase();
+                        const isVideo = ['mp4', 'webm', 'ogg'].includes(extension);
+                        const num = Math.floor(Math.random() * 4) + 1;
+                        const mediaSrc = isVideo ? `../../api-posts/public/imagenes/video/video${num}.png` : `../../api-posts/public/imagenes/${publicacion.archivo}`;
+                    
+                        postsHTML += `
+                            <div class="post">
+                                <a href="../pages/recipe.html?idP=${publicacion.id}&idU=${publicacion.persona_id}">
+                                    <img id="media_Publicacion" src="${mediaSrc}" alt="Imagen de publicación">
+                                </a>
+                            </div>
+                        `;
+                    });
                 postsHTML += `
                     </div>
                 </div>
