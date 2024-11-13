@@ -248,6 +248,10 @@ button {
     .right {
         grid-area: right;
 
+        position: sticky;
+        max-height: 100vh;
+        top: 0;
+        z-index: 10;
         padding: 1.5em 2em;
         border-left: .01em solid var(--hover-warm-white);
 
