@@ -418,7 +418,7 @@ input:checked+.slider:before {
     transform: translateX(26px);
 }
 
-.form-container button,
+.form-container button#submitButton,
 .edit-container button {
     padding: 6px;
     border: none;
