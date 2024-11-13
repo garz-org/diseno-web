@@ -150,13 +150,13 @@
             <div class="middle">
                 <ul>
                     <li>
-                        <a href="../pages/post-recipe.html">Receta</a>
+                        <a href="../pages/post-recipe.html" data-section="create-post" data-value="recipe">Receta</a>
                     </li>
                     <li class="active">
-                        <a href="../pages/post-review.html">Reseña</a>
+                        <a href="../pages/post-review.html" data-section="create-post" data-value="review">Reseña</a>
                     </li>
                     <li>
-                        <a href="../pages/post-event.html">Evento</a>
+                        <a href="../pages/post-event.html" data-section="create-post" data-value="event">Evento</a>
                     </li>
                 </ul>
                 <div class="post-box">
@@ -164,7 +164,7 @@
 
                         <div class="data-input-container">
                             <div id="dropzone">
-                                <span>
+                                <span data-section="create-post" data-value="drag-and-drop">
                                     Elige un archivo o arrastralo hasta aqui
                                 </span>
                                 <img id="media" alt="Image Preview" />
@@ -173,22 +173,22 @@
                         </div>
 
                         <div class="data-input-container">
-                            <button id="removeButton" style="display: none;">Eliminar imagen</button>
+                            <button id="removeButton" style="display: none;" data-section="create-post"
+                                data-value="delete">Eliminar imagen</button>
                         </div>
 
                         <div class="data-input-container">
-                            <label for="title">Titulo</label>
-                            <input type="text" id="title" placeholder="Pastel de carne...">
+                            <label for="title" data-section="create-post" data-value="title">Titulo</label>
+                            <input type="text" id="title">
                         </div>
 
-
                         <div class="data-input-container">
-                            <label for="caption">Descripcion</label>
+                            <label for="caption" data-section="create-post" data-value="description">Descripcion</label>
                             <textarea id="caption" cols="30" rows="1"></textarea>
                         </div>
 
                         <div class="data-input-container">
-                            <label for="location">Ubicacion</label>
+                            <label for="location" data-section="create-post" data-value="location">Ubicacion</label>
                             <input type="text" id="location" placeholder="Ubicacion">
                         </div>
 
@@ -203,24 +203,30 @@
 
                         <div class="data-input-container">
                             <div class="custom-select">
-                                <label for="grupo_Publicacion">Grupo</label>
+                                <label for="grupo_Publicacion" data-section="create-post"
+                                    data-value="group">Grupo</label>
                                 <div class="selected-option">
-                                    <span id="grupo_Publicacion">Ninguno</span>
+                                    <span id="grupo_Publicacion" data-section="create-post"
+                                        data-value="select-group">Seleccionar un grupo</span>
                                     <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
                                         width="24px" fill="#052A30">
                                         <path d="M480-360 280-560h400L480-360Z" />
                                     </svg>
                                 </div>
                                 <div class="options-container">
-                                    <div class="option">Grupo 1</div>
-                                    <div class="option">Grupo 2</div>
-                                    <div class="option">Grupo 3</div>
+                                    <div class="option" data-section="create-post" data-value="none">
+                                        <span>Ninguno</span>
+                                    </div>
+                                    <div class="option">
+                                        <span>Grupo</span>
+                                    </div>
                                 </div>
                             </div>
                         </div>
 
                         <div class="data-input-container">
-                            <button type="submit" id="submitButton">Publicar</button>
+                            <button type="submit" id="submitButton" data-section="create-post"
+                                data-value="post">Publicar</button>
                         </div>
 
                     </div>

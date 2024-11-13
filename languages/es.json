@@ -59,7 +59,8 @@
         "start-of": "Fecha de inicio",
         "end-of": "Fecha de finalización",
         "none": "Ninguno",
-        "post": "Publicar"
+        "post": "Publicar",
+        "select-group":"Seleccionar un grupo"
     },
     "edit-create": {
         "edit-profile": "Editar perfil",
