@@ -8,7 +8,7 @@ nav {
     }
 }
 
-.lang-popup{
+.lang-popup {
     border-radius: 5px;
     padding: .5em;
     margin: .5em;
@@ -20,6 +20,7 @@ nav {
     background-color: var(--warm-white);
     border: 1px solid var(--hover-warm-white);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 11;
 }
 
 .search {
@@ -247,7 +248,11 @@ button {
 
     .right {
         grid-area: right;
-
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+        grid-template-areas:
+            "groups"
+            "events";
         position: sticky;
         max-height: 100vh;
         top: 0;
@@ -255,19 +260,25 @@ button {
         padding: 1.5em 2em;
         border-left: .01em solid var(--hover-warm-white);
 
-        .groups, .events {
-            justify-content: space-between;
+        .groups,
+        .events {
             display: flex;
+            justify-content: space-between;
             align-items: center;
+            background-color: var(--hover-warm-white);
+            padding: 0 .9em;
         }
 
         h4 {
-            margin: .8em 0;
+            padding: .8em 0;
+        }
+        
+        .groups{
+            border: .01em solid var(--warm-white);
         }
 
         .group {
             border-left: .4em solid var(--warm-white);
-
             display: flex;
             align-items: center;
             padding: .5em;
@@ -305,6 +316,22 @@ button {
         .group:hover {
             border-left: .4em solid var(--flame);
             background-color: var(--hover-warm-white);
+        }
+
+        .groups-section {
+            border: .01em solid var(--hover-warm-white);
+            grid-area: groups;
+            border-radius: .4em;
+            overflow-y: scroll;
+        }
+
+        .events-section {
+            margin-top: 1em;
+            border: .01em solid var(--hover-warm-white);
+            grid-area: events;
+            overflow-y: scroll;
+            border-radius: .4em;
+
         }
     }
 }
@@ -473,22 +500,23 @@ span#Publicacion_titulo {
 
 
 .event {
+    margin: 1em;
     border: .01em solid var(--hover-warm-white);
     padding: .5em;
     display: flex;
     flex-direction: column;
     margin-bottom: 1em;
 
-    span{
+    span {
         font-size: small;
-        margin: .5em 1em;
+        margin: .2em 2em;
     }
 
     th,
     td {
         border: .01em solid var(--hover-warm-white);
         width: 8em;
-        padding: .9em;
+        padding: .6em;
 
     }
 
