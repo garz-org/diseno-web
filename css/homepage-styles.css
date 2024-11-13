@@ -265,16 +265,15 @@ button {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background-color: var(--hover-warm-white);
+            border: .01em solid var(--hover-warm-white);
             padding: 0 .9em;
+            a:hover{
+                color: var(--flame);
+            }
         }
 
         h4 {
             padding: .8em 0;
-        }
-        
-        .groups{
-            border: .01em solid var(--warm-white);
         }
 
         .group {
