@@ -9,6 +9,8 @@
     <link rel="stylesheet" href="../css/pineat-styles.css">
     <link rel="stylesheet" href="../css/edit-profile.css">
     <link rel="stylesheet" href="../css/dropzone.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <script src="../js/conexiones/globals.js"></script>
     <title>PinEat</title>
 </head>
 
@@ -170,8 +172,7 @@
                     </div>
 
                     <div class="data-input-container">
-                        <label for="apellido_Persona" data-section="edit-create"
-                            data-value="last-name">Apellido</label>
+                        <label for="apellido_Persona" data-section="edit-create" data-value="last-name">Apellido</label>
                         <input type="text" id="apellido_Persona">
                     </div>
 
@@ -193,7 +194,8 @@
                     <button type="button" data-section="edit-create" data-value="save-changes">Guardar cambios</button>
 
                     <div id="confirmation-message">
-                        <span data-section="edit-create" data-value="confirmation-message">¡Perfil guardado exitosamente!</span>
+                        <span data-section="edit-create" data-value="confirmation-message">¡Perfil guardado
+                            exitosamente!</span>
                     </div>
                     <!-- agregar .hidden normalmente, sacar .hidden cuando sea exitoso-->
                 </div>
