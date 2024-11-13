@@ -12,11 +12,11 @@ $(document).ready(function(){
             "password": password,
             "grant_type" : "password",
             "client_id" : 102,
-            "client_secret" : "9HymxHWbW5JcmtrGHINJ2EY65MAUSamSi8B8fk9s"
+            "client_secret" : "s4CLq5IeHyFzKZXgVnQCFTZVw1QJg0h0CEMzT7GL"
         }
 
         jQuery.ajax({  
-            url: 'http://127.0.0.1:8000/oauth/token',  
+            url: 'http://127.0.0.1:8003/oauth/token',  
             type: 'POST',
             headers: {
                 "Accept" : "application/json",

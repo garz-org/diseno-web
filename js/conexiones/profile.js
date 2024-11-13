@@ -81,7 +81,7 @@ $(document).ready(function () {
                 publicaciones.forEach(function (publicacion) {
                     postsHTML += `
                         <div class="post">
-                            <a href="../pages/recipe.html?id=${publicacion.id}">
+                            <a href="../pages/recipe.html?idP=${publicacion.id}&idU=${publicacion.persona_id}">
                                 <img id="media_Publicacion" src="../../api-posts/public/imagenes/${publicacion.archivo}" alt="Imagen de publicación">
                             </a>
                         </div>
