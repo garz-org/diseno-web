@@ -15,8 +15,15 @@ $(document).ready(function () {
             "Authorization": `Bearer ${token}`
         },
 
-        success: function (resultado) {
-            console.log(resultado);
+        success: function (usuario) {
+            console.log(usuario);
+            let profileHTML = `
+                <a href="../pages/my-profile.html?id=${usuario.id}">
+                    <img src="../images/examples/pfp.png" id="foto">
+                    <span id="nombre">${usuario.name}</span>
+                </a>
+            `;
+            $(".my-profile").append(profileHTML);
         },
         error: function (error) {
             console.log('Error:', error);

@@ -36,7 +36,7 @@ $(document).ready(function () {
                 if (['mp4', 'webm', 'ogg'].includes(extension)) {
                     postHTML += `
                         <div class="post-media">
-                            <video id="publicacion_media_${publicacion.id}" controls width="320" height="240">
+                            <video id="publicacion_media_${publicacion.id}" controls width="100%">
                             <source src="../../api-posts/public/imagenes/${publicacion.archivo}" type="video/${extension}">
                             Tu navegador no soporta el video.
                             </video>
