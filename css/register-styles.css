@@ -9,6 +9,7 @@ html, body {
 }
 
 .container {
+    margin-top: 12em;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
