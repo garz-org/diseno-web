@@ -25,7 +25,14 @@ $(document).ready(function () {
                         <div class="post-header">
                             <a href="profile.html?id=${publicacion.persona.id}">
                                 <div class="user-info">
-                                    <img id="foto_Persona" src="../images/examples/pfp.png">
+                `
+                if (!publicacion.persona.foto){
+                    postHTML += `<img id="foto_Persona" src="../images/examples/pfp.png" alt="${publicacion.persona.nombre}">`
+                } else {
+                    postHTML += `<img id="foto_Persona" src="${perfilImagenes}${publicacion.persona.foto}">`
+                }
+
+                postHTML += `         
                                     <span id="nombre">${publicacion.persona.nombre} ${publicacion.persona.apellido}</span>
                                 </div>
                             </a>

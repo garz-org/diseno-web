@@ -15,7 +15,7 @@ $(document).ready(function () {
             const userHTML = `
                 <div class="profile-header">
                     <div class="photo">
-                        <img src="../images/examples/pfp.png" id="foto_Persona">
+                        <img src="${perfilImagenes}${persona.foto}" id="foto_Persona">
                     </div>
                     <div class="info">
 

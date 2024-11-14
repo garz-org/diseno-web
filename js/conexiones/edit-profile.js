@@ -15,19 +15,16 @@ $(document).ready(function () {
         formData.append("apellido", $("#apellido_Persona").val());
         formData.append("biografia", $("#biografia_Persona").val());
         formData.append("publico", $("#profile-privacy").is(":checked") ? 1 : 0);
+        formData.append('_method', 'PUT');
 
-        const hasFile = $("#media_Publicacion")[0].files.length > 0;
-        if (hasFile) {
+
+        if ($("#media_Publicacion")[0].files.length > 0) {
             formData.append("foto", $("#media_Publicacion")[0].files[0]);
-        } else {
-            formData.append("foto", null);
         }
-
-        console.log("Form Data:", formData);
 
         jQuery.ajax({
             url: apiUsuariosUrl + 'personas/' + id,
-            type: 'PUT',
+            type: 'POST',
             headers: {
                 "Accept": "application/json",
                 "Authorization": `Bearer ${localStorage.getItem("accessToken")}`
@@ -41,6 +38,10 @@ $(document).ready(function () {
             },
             error: function (error) {
                 console.log('Error:', error);
+
+                for (let [key, value] of formData.entries()) {
+                    console.log(key, value);
+                }
             }
         });
     });

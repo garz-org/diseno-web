@@ -16,15 +16,36 @@ $(document).ready(function () {
         },
 
         success: function (usuario) {
-            console.log(usuario);
-            localStorage.setItem("personaID", usuario.id);
-            let profileHTML = `
-                <a href="../pages/my-profile.html?id=${usuario.id}">
-                    <img src="../images/examples/pfp.png" id="foto">
-                    <span id="nombre">${usuario.name}</span>
-                </a>
-            `;
-            $(".my-profile").append(profileHTML);
+            jQuery.ajax({
+                url: apiUsuariosUrl + 'personas/' + usuario.id,
+                type: 'GET',
+                headers: {
+                    "Accept": "application/json",
+                    "Content-Type": "application/json",
+                    "Authorization": `Bearer ${token}`
+                },
+
+                success: function (info) {
+                    persona = info.persona;
+                    localStorage.setItem("personaID", persona.id);
+                    let profileHTML = `<a href="../pages/my-profile.html?id=${persona.id}">`
+
+                    if (!persona.foto) {
+                        profileHTML += `<img id="foto" src="../images/examples/pfp.png" alt="${publicacion.persona.nombre}">`
+                    } else {
+                        profileHTML += `<img id="foto" src="${perfilImagenes}${persona.foto}">`
+                    }
+
+                    profileHTML += `
+                        <span id="nombre">${persona.nombre}</span>
+                    </a>
+                    `;
+                    $(".my-profile").append(profileHTML);
+                },
+                error: function (error) {
+                    console.log('Error:', error);
+                }
+            });
         },
         error: function (error) {
             console.log('Error:', error);
