@@ -30,6 +30,8 @@
         "see-all": "Ver más",
         "join": "Unirse",
         "members": "Miembros",
+        "edit-group":"Editar grupo",
+        "leave-group":"Abandonar grupo",
         "popular-groups": "Grupos populares"
     },
     "events": {
@@ -45,7 +47,8 @@
         "friends": "Amigos",
         "groups": "Grupos",
         "events": "Eventos",
-        "members": "Miembros"
+        "members": "Miembros",
+        "add-friend":"Añadir amigo"
     },
     "create-post": {
         "recipe": "Receta",
