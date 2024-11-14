@@ -22,6 +22,7 @@ $(document).ready(function () {
 
             success: function (resultado) {
                 $(location).prop('href', '../pages/login.html');
+                alert("Se ha registrado exitosamente, por favor Inicie Sesión.");
             },
 
             error: function (resultado) {

@@ -89,7 +89,7 @@ $(document).ready(function () {
                         const extension = publicacion.archivo.split('.').pop().toLowerCase();
                         const isVideo = ['mp4', 'webm', 'ogg'].includes(extension);
                         const num = Math.floor(Math.random() * 4) + 1;
-                        const mediaSrc = isVideo ? `../../api-posts/public/imagenes/video/video${num}.png` : `../../api-posts/public/imagenes/${publicacion.archivo}`;
+                        const mediaSrc = isVideo ? `${postImagenes}video/video${num}.png` : `${postImagenes}${publicacion.archivo}`;
                     
                         postsHTML += `
                             <div class="post">

@@ -39,7 +39,7 @@ $(document).ready(function () {
                     postHTML += `
                         <div class="post-media">
                             <video id="publicacion_media_${publicacion.id}" controls width="100%">
-                                <source src="../../api-posts/public/imagenes/${publicacion.archivo}" type="video/${extension}">
+                                <source src="${postImagenes}/${publicacion.archivo}" type="video/${extension}">
                                 Tu navegador no soporta el video.
                             </video>
                         </div>
@@ -47,7 +47,7 @@ $(document).ready(function () {
                 } else if (['jpg', 'jpeg', 'png', 'gif', 'webp'].includes(extension)) {
                     postHTML += `
                         <div class="post-media">
-                            <img id="publicacion_media_${publicacion.id}" src="../../api-posts/public/imagenes/${publicacion.archivo}">
+                            <img id="publicacion_media_${publicacion.id}" src="${postImagenes}/${publicacion.archivo}">
                         </div>
                     `;
                 }
