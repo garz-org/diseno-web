@@ -407,12 +407,14 @@ img {
     border: .01em solid var(--hover-warm-white);
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
     gap: 10px;
 }
 
 
 .post img {
     width: 100%;
+    height: 100%;
     aspect-ratio: 1/1;
     object-fit: cover;
 }
