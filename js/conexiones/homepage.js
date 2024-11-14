@@ -9,13 +9,12 @@ function esperar(ms) {
 
 $(document).ready(function () {
     jQuery.ajax({
-        url : apiPostsUrl + 'publicaciones/',
+        url: apiPostsUrl + 'publicaciones/',
         type: 'GET',
         headers: {
             "Accept": "application/json",
             "Content-Type": "application/json",
         },
-
         success: function (resultado) {
             resultado.reverse();
             resultado.forEach(publicacion => {
@@ -40,8 +39,8 @@ $(document).ready(function () {
                     postHTML += `
                         <div class="post-media">
                             <video id="publicacion_media_${publicacion.id}" controls width="100%">
-                            <source src="../../api-posts/public/imagenes/${publicacion.archivo}" type="video/${extension}">
-                            Tu navegador no soporta el video.
+                                <source src="../../api-posts/public/imagenes/${publicacion.archivo}" type="video/${extension}">
+                                Tu navegador no soporta el video.
                             </video>
                         </div>
                     `;
@@ -49,6 +48,33 @@ $(document).ready(function () {
                     postHTML += `
                         <div class="post-media">
                             <img id="publicacion_media_${publicacion.id}" src="../../api-posts/public/imagenes/${publicacion.archivo}">
+                        </div>
+                    `;
+                }
+
+                if (publicacion.tipo === "Review") {
+                    postHTML += `
+                        <div class="location">
+                            <p><strong id="ubicacion_Review">Ubicación: ${publicacion.review.ubicacion}</strong></p>
+                        </div>
+
+                        <div class="caption">
+                            <p id="descripcion">
+                                ${publicacion.contenido}
+                            </p>
+                        </div>
+
+                        <div class="rating">
+                            ${[...Array(5)].map((_, i) => `
+                                <span ${i < publicacion.review.estrellas ? '' : 'style="color: #ccc;"'}>&#9733;</span>
+                            `).join('')}
+                            <span>(${publicacion.estrellas} de 5)</span>
+                        </div>
+                    `;
+                } else {
+                    postHTML += `
+                        <div class="caption">
+                            <p id="Publicacion_contenido_${publicacion.id}">${publicacion.contenido}</p>
                         </div>
                     `;
                 }
@@ -77,9 +103,6 @@ $(document).ready(function () {
                                     <path d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z"/>
                                 </svg>
                             </button>
-                        </div>
-                        <div class="caption">
-                            <p id="Publicacion_contenido_${publicacion.id}">${publicacion.contenido}</p>
                         </div>
                         <div class="post-info">
                             <span data-section="posts" data-value="see-comment">Ver comentarios</span>
