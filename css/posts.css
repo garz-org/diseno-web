@@ -1,3 +1,7 @@
+body{
+    min-height: 100vh;
+}
+
 nav {
     position: sticky;
     max-height: 100dvh;
@@ -313,7 +317,7 @@ button {
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     max-width: 500px;
     padding: 15px;
-    margin-top: 2em;
+    margin: 2em;
     justify-self: center;
     height: fit-content;
     width: fit-content;
