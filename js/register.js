@@ -12,7 +12,7 @@ $(document).ready(function () {
         }
 
         jQuery.ajax({
-            url: 'http://127.0.0.1:8000/api/user',
+            url: apiUsuariosUrl + 'user',
             type: 'POST',
             headers: {
                 "Accept": "application/json",

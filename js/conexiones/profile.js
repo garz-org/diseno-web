@@ -66,7 +66,8 @@ $(document).ready(function () {
         success: function (data) {
             console.log(data);
             const publicaciones = data.publicacion || [];
-
+            publicaciones.reverse();
+            
             if (publicaciones.length === 0) {
                 $('#posts-container').html('<p>No hay publicaciones disponibles para este usuario.</p>');
             } else {

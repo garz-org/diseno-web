@@ -1,83 +1,37 @@
 $(document).ready(function () {
-    jQuery.ajax({
-        url: 'http://localhost:8000/api/publicaciones',
-        type: 'GET',
-        headers: {
-            "Accept": "application/json",
-            "Content-Type": "application/json",
-        },
+    $("#submitButton").click(function (e) {
+        e.preventDefault();
 
-        success: function (resultado) {
-            console.log(resultado);
-        },
-
-        error: function (resultado) {
-
+        if ($("#media_Publicacion")[0].files.length === 0) {
+            alert("Por favor, sube una imagen antes de publicar.");
+            return;
         }
 
-    });
-
-    $("#submitButton").click(function () {
-        var data = {
-            "persona_id": $("#persona_id").val(),
-            "grupo_id": $("#grupo_id").val(),
-            "titulo": $("#titulo").val(),
-            "contenido": $("#contenido").val(),
-            "archivo": $("#archivo").val(),
-            "tipo": "Receta"
-        }
+        var formData = new FormData();
+        formData.append("persona_id", personaID);
+        formData.append("grupo_id", $("#grupo_Publicacion").text() === "Ninguno" ? null : $("#grupo_Publicacion").text());
+        formData.append("titulo", $("#title").val());
+        formData.append("contenido", $("#caption").val());
+        formData.append("archivo", $("#media_Publicacion")[0].files[0]);
+        formData.append("tipo", "Receta");
 
         jQuery.ajax({
-            url: 'http://localhost:8000/api/publicaciones',
+            url: apiPostsUrl + 'publicaciones',
             type: 'POST',
             headers: {
                 "Accept": "application/json",
-                "Content-Type": "application/json",
+                "Authorization": `Bearer ${localStorage.getItem("accessToken")}`
             },
-            data: JSON.stringify(data),
-
+            data: formData,
+            contentType: false,
+            processData: false,
             success: function (resultado) {
                 alert("Receta publicada exitosamente.");
             },
+            error: function (error) {
+                console.log('Error:', error);
+                console.log(formData);
+            }
         });
     });
-
-    $("#editButton").click(function () {
-        var publicacion_id = $("#publicacion_id").val();
-        var data = {
-            "titulo": $("#titulo").val(),
-            "contenido": $("#contenido").val(),
-        }
-
-        jQuery.ajax({
-            url: `http://localhost:8000/api/publicaciones/${publicacion}`,
-            type: 'PUT',
-            headers: {
-                "Accept": "application/json",
-                "Content-Type": "application/json",
-            },
-            data: JSON.stringify(data),
-
-            success: function (resultado) {
-                alert("Receta editada exitosamente.");
-            },
-        });
-    });
-
-    $("#deleteButton").click(function () {
-        var publicacion_id = $("#publicacion_id").val();
-
-        jQuery.ajax({
-            url: `http://localhost:8000/api/publicaciones/${publicacion}`,
-            type: 'DELETE',
-            headers: {
-                "Accept": "application/json",
-                "Content-Type": "application/json",
-            },
-
-            success: function (resultado) {
-                alert("Receta eliminada exitosamente.");
-            },
-        });
-    });
-});  
+});

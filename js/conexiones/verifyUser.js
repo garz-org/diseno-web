@@ -17,6 +17,7 @@ $(document).ready(function () {
 
         success: function (usuario) {
             console.log(usuario);
+            localStorage.setItem("personaID", usuario.id);
             let profileHTML = `
                 <a href="../pages/my-profile.html?id=${usuario.id}">
                     <img src="../images/examples/pfp.png" id="foto">

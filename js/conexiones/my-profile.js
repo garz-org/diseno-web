@@ -77,14 +77,14 @@ $(document).ready(function () {
         success: function (data) {
             console.log(data);
             const publicaciones = data.publicacion || [];
-
+            publicaciones.reverse();
             if (publicaciones.length === 0) {
                 $('#posts-container').html('<p>No hay publicaciones disponibles para este usuario.</p>');
             } else {
                 let postsHTML = `
                     <div class="posts-container">
                         <div class="posts">
-                    `
+                    `;
                     publicaciones.forEach(function (publicacion) {
                         const extension = publicacion.archivo.split('.').pop().toLowerCase();
                         const isVideo = ['mp4', 'webm', 'ogg'].includes(extension);

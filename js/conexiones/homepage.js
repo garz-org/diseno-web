@@ -1,7 +1,10 @@
 function calcularTiempo(fechaPublicacion) {
     const fecha = new Date(fechaPublicacion);
-
     return fecha.toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit', year: 'numeric' });
+}
+
+function esperar(ms) {
+    return new Promise(resolve => setTimeout(resolve, ms));
 }
 
 $(document).ready(function () {
@@ -60,7 +63,7 @@ $(document).ready(function () {
                             </button>
                             <button id="dislike">
                                 <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#423E37">
-                                    <path d="M240-840h400v520L360-40l-50-50q-7-7-11.5-19t-4.5-23v-14l44-174H120q-32 0-56-24t-24-56v-80q0-7 1.5-15t4.5-15l120-282q9-20 30-34t44-14Zm480 520v-520h160v520H720Z"/>
+                                    <path d="M240-640h400v520L360-40l-50-50q-7-7-11.5-19t-4.5-23v-14l44-174H120q-32 0-56-24t-24-56v-80q0-7 1.5-15t4.5-15l120-282q9-20 30-34t44-14Zm480 520v-520h160v520H720Z"/>
                                 </svg>
                             </button>
 
@@ -92,5 +95,42 @@ $(document).ready(function () {
         error: function (error) {
             console.log('Error:', error);
         }
+    });
+
+    esperar(1000).then(function() {
+        jQuery.ajax({
+            url : apiGruposUrl + 'personaGrupos/personas/' + personaID,
+            type: 'GET',
+            headers: {
+                "Accept": "application/json",
+                "Content-Type": "application/json",
+            },
+
+            success: function (resultado) {
+                if (resultado.personaGrupo && Array.isArray(resultado.personaGrupo)) {
+                    resultado.personaGrupo.reverse();
+                    resultado.personaGrupo.forEach(item => {
+                        let grupo = item.grupo;
+                        let groupsHTML = `
+                            <div class="group">
+                                <a href="../pages/group.html?gID=${grupo.id}">
+                                    <div class="group-info">
+                                        <img id="Grupo_foto" src="../images/examples/pfp.png" alt="${grupo.nombre}">
+                                        <span id="Grupo_nombre">${grupo.nombre}</span>
+                                    </div>
+                                </a>
+                            </div>
+                        `;
+                        $(".groups-section").append(groupsHTML);
+                    });
+                } else {
+                    console.log('No se encontró un arreglo de grupos:', resultado);
+                }
+            },
+            
+            error: function (error) {
+                console.log('Error:', error);
+            }
+        });
     });
 });
