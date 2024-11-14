@@ -395,17 +395,21 @@ img {
     grid-area: posts;
     padding: 1em;
     display: flex;
-    justify-content: center;
+    min-width: 100%;
+    min-height: 100%;
     align-items: center;
 }
 
 .posts {
+    min-width: 80%;
+    min-height: 100%;
     padding: .6em;
     border: .01em solid var(--hover-warm-white);
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
 }
+
 
 .post img {
     width: 100%;
