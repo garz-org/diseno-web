@@ -29,7 +29,8 @@
         "groups": "Your Groups",
         "see-all": "See more",
         "join": "Join",
-        "members": "Members"
+        "members": "Members",
+        "popular-groups": "Popular groups"
     },
     "events": {
         "events": "Your events",
