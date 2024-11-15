@@ -1,6 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-
     // MANIPULACION DE DRAG AND DROP E IMAGENES
 
     const dropzone = document.getElementById('dropzone');
