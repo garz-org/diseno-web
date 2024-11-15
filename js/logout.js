@@ -1,12 +1,11 @@
-
 $(document).ready(function(){  
     var token = localStorage.getItem("accessToken");
     if(token == null)
         $(location).prop('href', '../pages/login.html');
 
-    $("#botonCerrarSesion").click(function(){
+    $("#logout-btn").click(function(){
             jQuery.ajax({  
-                url: 'http://localhost:8000/api/logout',  
+                url: apiUsuariosUrl + 'logout',  
                 type: 'GET',
                 headers: {
                     "Accept" : "application/json",
@@ -15,7 +14,7 @@ $(document).ready(function(){
                 },
                 success: function(resultado) {  
                     localStorage.removeItem("accessToken");
-                    alert("Ta luego");
+                    alert("Se ha cerrado sesión exitosamente");
                     $(location).prop('href', '../pages/login.html');    
                 },
                 

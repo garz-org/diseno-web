@@ -1,7 +1,7 @@
 $(document).ready(function () {
     var token = localStorage.getItem("accessToken");
     if (token != null)
-        $(location).prop('href', '../pages/index.html');
+        $(location).prop('href', '../pages/homepage.html');
 
     $("#submitButton").click(function () {
         var data = {
@@ -12,7 +12,7 @@ $(document).ready(function () {
         }
 
         jQuery.ajax({
-            url: 'http://127.0.0.1:8000/api/user',
+            url: apiUsuariosUrl + 'user',
             type: 'POST',
             headers: {
                 "Accept": "application/json",
@@ -22,6 +22,7 @@ $(document).ready(function () {
 
             success: function (resultado) {
                 $(location).prop('href', '../pages/login.html');
+                alert("Se ha registrado exitosamente, por favor Inicie Sesión.");
             },
 
             error: function (resultado) {
