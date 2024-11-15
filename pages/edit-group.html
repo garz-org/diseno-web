@@ -9,6 +9,9 @@
     <link rel="stylesheet" href="../css/pineat-styles.css">
     <link rel="stylesheet" href="../css/edit-profile.css">
     <link rel="stylesheet" href="../css/dropzone.css">
+    <link rel="shortcut icon" href="../images/examples/pineatNPNG.png">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <script src="../js/conexiones/globals.js"></script>
     <title>PinEat</title>
 </head>
 
@@ -82,7 +85,8 @@
                                     d="M10 3H14C18.4183 3 22 6.58172 22 11C22 15.4183 18.4183 19 14 19V22.5C9 20.5 2 17.5 2 11C2 6.58172 5.58172 3 10 3ZM12 17H14C17.3137 17 20 14.3137 20 11C20 7.68629 17.3137 5 14 5H10C6.68629 5 4 7.68629 4 11C4 14.61 6.46208 16.9656 12 19.4798V17Z">
                                 </path>
                             </svg>
-                            <span data-section="sidebar" data-value="messages">Mensajes</span> <!--DIVIDIR EN GRUPOS Y DMS-->
+                            <span data-section="sidebar" data-value="messages">Mensajes</span>
+                            <!--DIVIDIR EN GRUPOS Y DMS-->
                         </a>
                     </li>
                     <li title="Notificaciones">
@@ -144,42 +148,45 @@
                 </div>
             </div>
             <div class="middle">
-                <div class="profile-edit-container">
-                    <h2>Editar Perfil</h2>
+                <div class="edit-container">
+                    <h2 data-section="edit-create" data-value="edit-group">Editar Perfil</h2>
 
-                    <form id="profile-form">
-
-
-                        <div class="data-input-container">
-                            <label>Foto de grupo</label>
-                            <div id="dropzone">
-                                <span>
-                                    Elige un archivo o arrastralo hasta aqui
-                                </span>
-                                <img id="media" alt="Media Preview" />
-                                <input type="file" id="media_Publicacion" style="display: none;" />
-                            </div>
+                    <div class="data-input-container">
+                        <label data-section="edit-create" data-value="profile-picture">Foto de grupo</label>
+                        <div id="dropzone">
+                            <span data-section="edit-create" data-value="drag-and-drop">
+                                Elige un archivo o arrastralo hasta aqui
+                            </span>
+                            <img id="media" alt="Media Preview" />
+                            <input type="file" id="media_Publicacion" style="display: none;" />
                         </div>
+                    </div>
 
-                        <div class="data-input-container">
-                            <button id="removeButton" style="display: none;">Eliminar imagen</button>
-                        </div>
+                    <div class="data-input-container">
+                        <button id="removeButton" style="display: none;" data-section="edit-create"
+                            data-value="delete">Eliminar imagen</button>
+                    </div>
 
 
-                        <div class="data-input-container">
-                            <label for="nombre_Grupo">Nombre</label>
-                            <input type="text" id="nombre_Grupo" placeholder="Nombre">
-                        </div>
+                    <div class="data-input-container">
+                        <label for="nombre_Grupo" data-section="edit-create" data-value="name">Nombre</label>
+                        <input type="text" id="nombre_Grupo">
+                    </div>
 
-                        <div class="data-input-container">
-                            <label for="descripcion_Grupo">Descripcion</label>
-                            <textarea id="descripcion_Grupo" rows="4"></textarea>
-                        </div>
+                    <div class="data-input-container">
+                        <label for="descripcion_Grupo" data-section="edit-create"
+                            data-value="description">Descripcion</label>
+                        <textarea id="descripcion_Grupo" rows="4"></textarea>
+                    </div>
 
-                        <button type="button" id="submitButton">Guardar cambios</button>
-                    </form>
+                    <button type="button" id="submitButton" data-section="edit-create" data-value="save-changes">Guardar
+                        cambios</button>
 
-                    <div id="confirmation-message">¡Perfil guardado exitosamente!</div>
+                    <div id="confirmation-message">
+                        <span data-section="edit-create" data-value="confirmation-message">
+                            ¡Perfil guardado exitosamente!
+                        </span>
+                    </div>
                     <!-- agregar .hidden normalmente, sacar .hidden cuando sea exitoso-->
                 </div>
 
