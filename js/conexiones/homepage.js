@@ -8,31 +8,42 @@ function esperar(ms) {
 }
 
 $(document).ready(function () {
-    jQuery.ajax({
-        url: apiPostsUrl + 'publicaciones/',
-        type: 'GET',
-        headers: {
-            "Accept": "application/json",
-            "Content-Type": "application/json",
-        },
-        success: function (resultado) {
-            resultado.reverse();
-            resultado.forEach(publicacion => {
-                const tiempo = calcularTiempo(publicacion.created_at);
+    esperar(1000).then(function () {
+        jQuery.ajax({
+            url: apiPostsUrl + 'publicaciones/',
+            type: 'GET',
+            headers: {
+                "Accept": "application/json",
+                "Content-Type": "application/json",
+            },
+            success: function (resultado) {
+                resultado.reverse();
+                resultado.forEach(publicacion => {
+                    const tiempo = calcularTiempo(publicacion.created_at);
 
-                let postHTML = `
+                    let postHTML = `
                     <div class="post-container">
                         <div class="post-header">
-                            <a href="profile.html?id=${publicacion.persona.id}">
-                                <div class="user-info">
                 `
-                if (!publicacion.persona.foto){
-                    postHTML += `<img id="foto_Persona" src="../images/examples/pfp.png" alt="${publicacion.persona.nombre}">`
-                } else {
-                    postHTML += `<img id="foto_Persona" src="${perfilImagenes}${publicacion.persona.foto}">`
-                }
+                    if (publicacion.persona.id == personaID) {
+                        postHTML += `
+                        <a href="my-profile.html?id=${publicacion.persona.id}">
+                            <div class="user-info">
+                    `
+                    } else {
+                        postHTML += `
+                        <a href="profile.html?id=${publicacion.persona.id}">
+                            <div class="user-info">
+                    `
+                    }
 
-                postHTML += `         
+                    if (!publicacion.persona.foto) {
+                        postHTML += `<img id="foto_Persona" src="../images/examples/pfp.png" alt="${publicacion.persona.nombre}">`
+                    } else {
+                        postHTML += `<img id="foto_Persona" src="${perfilImagenes}${publicacion.persona.foto}">`
+                    }
+
+                    postHTML += `         
                                     <span id="nombre">${publicacion.persona.nombre} ${publicacion.persona.apellido}</span>
                                 </div>
                             </a>
@@ -40,10 +51,10 @@ $(document).ready(function () {
                         </div>
                 `;
 
-                const extension = publicacion.archivo.split('.').pop().toLowerCase();
+                    const extension = publicacion.archivo.split('.').pop().toLowerCase();
 
-                if (['mp4', 'webm', 'ogg'].includes(extension)) {
-                    postHTML += `
+                    if (['mp4', 'webm', 'ogg'].includes(extension)) {
+                        postHTML += `
                         <div class="post-media">
                             <video id="publicacion_media_${publicacion.id}" controls width="100%">
                                 <source src="${postImagenes}/${publicacion.archivo}" type="video/${extension}">
@@ -51,16 +62,16 @@ $(document).ready(function () {
                             </video>
                         </div>
                     `;
-                } else if (['jpg', 'jpeg', 'png', 'gif', 'webp'].includes(extension)) {
-                    postHTML += `
+                    } else if (['jpg', 'jpeg', 'png', 'gif', 'webp'].includes(extension)) {
+                        postHTML += `
                         <div class="post-media">
                             <img id="publicacion_media_${publicacion.id}" src="${postImagenes}/${publicacion.archivo}">
                         </div>
                     `;
-                }
+                    }
 
-                if (publicacion.tipo === "Review") {
-                    postHTML += `
+                    if (publicacion.tipo === "Review") {
+                        postHTML += `
                         <div class="location">
                             <p><strong id="ubicacion_Review">Ubicación: ${publicacion.review.ubicacion}</strong></p>
                         </div>
@@ -78,15 +89,15 @@ $(document).ready(function () {
                             <span>(${publicacion.estrellas} de 5)</span>
                         </div>
                     `;
-                } else {
-                    postHTML += `
+                    } else {
+                        postHTML += `
                         <div class="caption">
                             <p id="Publicacion_contenido_${publicacion.id}">${publicacion.contenido}</p>
                         </div>
                     `;
-                }
+                    }
 
-                postHTML += `
+                    postHTML += `
                     <div class="post-footer">
                         <div class="interactions">
                             <button id="like">
@@ -131,17 +142,16 @@ $(document).ready(function () {
                     </div>
                 </div>
                 `;
-                $(".middle").append(postHTML);
-            });
-        },
-        error: function (error) {
-            console.log('Error:', error);
-        }
-    });
+                    $(".middle").append(postHTML);
+                });
+            },
+            error: function (error) {
+                console.log('Error:', error);
+            }
+        });
 
-    esperar(1000).then(function() {
         jQuery.ajax({
-            url : apiGruposUrl + 'personaGrupos/personas/' + personaID,
+            url: apiGruposUrl + 'personaGrupos/personas/' + personaID,
             type: 'GET',
             headers: {
                 "Accept": "application/json",
@@ -169,7 +179,7 @@ $(document).ready(function () {
                     console.log('No se encontró un arreglo de grupos:', resultado);
                 }
             },
-            
+
             error: function (error) {
                 console.log('Error:', error);
             }
