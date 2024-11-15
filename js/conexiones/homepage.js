@@ -7,6 +7,17 @@ function esperar(ms) {
     return new Promise(resolve => setTimeout(resolve, ms));
 }
 
+function copiarAlClipboard(id) {
+    const texto = document.getElementById(`textoACopiar_${id}`).value;
+
+    navigator.clipboard.writeText(texto).then(() => {
+        alert("Enlace copiado al portapapeles");
+    }).catch(err => {
+        console.error("Error al copiar: ", err);
+    });
+}
+
+
 $(document).ready(function () {
     esperar(1000).then(function () {
         jQuery.ajax({
@@ -126,7 +137,8 @@ $(document).ready(function () {
                                 </button>
                             </a>
 
-                            <button id="compartir">
+                            <input type="hidden" id="textoACopiar_${publicacion.id}" value="${frontEndUrl}pages/recipe.html?idP=${publicacion.id}&idU=${publicacion.persona.id}" readonly>
+                            <button id="compartir" onclick="copiarAlClipboard('${publicacion.id}')">
                                 <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
                                     width="24px" fill="#5f6368">
                                     <path
