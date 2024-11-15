@@ -12,21 +12,65 @@ $(document).ready(function () {
 
         success: function (data) {
             const persona = data.persona;
-            const userHTML = `
+            let userHTML = `
                 <div class="profile-header">
-                    <div class="photo">
-                        <img src="${perfilImagenes}${persona.foto}" id="foto_Persona">
-                    </div>
+                `
+            if (!persona.foto) {
+                userHTML += `
+                <div class="photo">
+                    <img id="foto_Persona" src="../images/examples/pfp.png" alt="${persona.nombre}">
+                </div>
+                `
+            } else {
+                userHTML += `
+                <img id="foto_Persona" src="${perfilImagenes}${persona.foto}">
+                `
+            }
+            userHTML += `
                     <div class="info">
 
                         <div class="user">
+                        `
+            if (persona.apellido != null) {
+                userHTML += `
                             <span id="nombre_Persona">${persona.nombre} ${persona.apellido}</span>
-                                <button id="add-friend-btn" data-section="profile" data-value="add-friend">Agregar Amigo</button>
+                            `
+            } else {
+                userHTML += `
+                            <span id="nombre_Persona">${persona.nombre}</span>
+                            `
+            }
+
+            userHTML += `
+                            <button id="add-friend-btn" data-section="profile" data-value="edit-profile">Agregar Amigo</button>
                         </div>
                         <div class="numbers">
                             <div>
-                                <span id="numero-posts">#</span>
-                                <span data-section="profile" data-value="posts">Publicaciones</span>
+                            <span id = "numero-posts" ></span>
+                            <span data-section="profile" data-value="posts" id="publicacionesName"></span>
+                            `
+
+            jQuery.ajax({
+                url: apiPostsUrl + 'publicaciones/contar/' + id,
+                type: 'GET',
+                headers: {
+                    "Accept": "application/json",
+                    "Content-Type": "application/json",
+                },
+                success: function (num) {
+                    $('#numero-posts').text(num.cantidad);
+                    if (parseInt(num.cantidad) === 1) {
+                        $('#publicacionesName').text("Publicación");
+                    } else {
+                        $('#publicacionesName').text("Publicaciones");
+                    }
+                },
+                error: function (error) {
+                    console.error('Error:', error);
+                }
+            });
+
+            userHTML += `
                             </div>
                             <div>
                                 <span id="numero-amigos">#</span>
@@ -42,12 +86,13 @@ $(document).ready(function () {
                                 <button id="events-btn" data-section="profile" data-value="events">Eventos</button>
 
                             </div>
-                        </div>
+                        </div >
 
-                        <div class="biografia_Persona"> ${persona.biografia} </div>
-                    </div>
-                </div>
+                <div class="biografia_Persona"> ${persona.biografia} </div>
+                    </div >
+                </div >
                 `;
+
             $(".profile-container").append(userHTML);
         },
         error: function (error) {

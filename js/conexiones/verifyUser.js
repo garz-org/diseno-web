@@ -31,7 +31,7 @@ $(document).ready(function () {
                     let profileHTML = `<a href="../pages/my-profile.html?id=${persona.id}">`
 
                     if (!persona.foto) {
-                        profileHTML += `<img id="foto" src="../images/examples/pfp.png" alt="${publicacion.persona.nombre}">`
+                        profileHTML += `<img id="foto" src="../images/examples/pfp.png" alt="${persona.nombre}">`
                     } else {
                         profileHTML += `<img id="foto" src="${perfilImagenes}${persona.foto}">`
                     }
