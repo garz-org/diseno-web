@@ -111,7 +111,7 @@ $(document).ready(function () {
                     postHTML += `
                     <div class="post-footer">
                         <div class="interactions">
-                            <button id="like">
+                            <button class="like" id="like_${publicacion.id}">
                                 <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
                                     width="24px" color="#423E37">
                                     <path
