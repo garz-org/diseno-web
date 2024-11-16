@@ -25,8 +25,19 @@ $(document).ready(function () {
                     const persona = data.persona;
                     let userHTML = `
                         <div class="user-info">
-                            <img src="../images/examples/pfp.png" id="foto_Persona" alt="Foto de perfil"
-                                class="user-profile-img">
+                        `
+                    if (!persona.foto) {
+                        userHTML += `
+                            <div class="photo">
+                                <img src="../images/examples/pfp.png" id="foto_Persona" alt="Foto de perfil" class="user-profile-img">
+                            </div>
+                        `
+                    } else {
+                        userHTML += `
+                            <img src="${perfilImagenes}${persona.foto}" id="foto_Persona" alt="Foto de perfil" class="user-profile-img">
+                        `
+                    }
+                    userHTML += `
                             <div class="user-name">
                                 <strong>${persona.nombre} ${persona.apellido}</strong>
                             </div>
