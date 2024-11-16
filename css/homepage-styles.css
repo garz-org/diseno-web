@@ -238,6 +238,11 @@ button {
 
         .post-footer {
             margin: 0 0 .9em .9em;
+
+            .active {
+                background-color: #007bff;
+                color: white;
+            }
         }
 
         .post-media {
