@@ -177,7 +177,7 @@ $(document).ready(function () {
                         let grupo = item.grupo;
                         let groupsHTML = `
                             <div class="group">
-                                <a href="../pages/group.html?gID=${grupo.id}">
+                                <a href="../pages/my-group.html?gID=${grupo.id}">
                                     <div class="group-info">
                                         <img id="Grupo_foto" src="../images/examples/pfp.png" alt="${grupo.nombre}">
                                         <span id="Grupo_nombre">${grupo.nombre}</span>
