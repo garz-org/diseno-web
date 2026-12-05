@@ -60,3 +60,13 @@ images/, fonts/   recursos gráficos y tipografía Poppins
 | [docker](https://github.com/garz-org/docker) | Entorno de desarrollo con Docker Compose |
 | [ansible](https://github.com/garz-org/ansible) | Aprovisionamiento del servidor |
 | [centOS7](https://github.com/garz-org/centOS7) | Configuración del servidor CentOS 7 |
+
+## Autores
+
+Proyecto del grupo **GARZ**, 3.º BH de la Escuela Superior de Informática (ESI, UTU), Uruguay, 2024.
+
+| Integrante | Rol | Trabajo principal |
+|---|---|---|
+| **Anna Mourelle** | Coordinadora (líder) | Infraestructura (Ansible, Docker), APIs, backoffice, frontend y base de datos |
+| **Zoé Cardoso** | Sub-coordinadora | Frontend |
+| **Gonzalo Gaite** | Miembro | Base de datos |
